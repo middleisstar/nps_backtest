@@ -1,0 +1,1207 @@
+﻿종목명,평가액 (억원),자산군 내 비중 (%), 지분율,ticker,marketSector,securityType,securityType2
+APPLE INC,"206,330",0.0491,0.0038,AAPL,Equity,Common Stock,Common Stock
+NVIDIA CORP,"179,476",0.0427,0.0037,NVDA,Equity,Common Stock,Common Stock
+MICROSOFT CORP,"165,005",0.0393,0.0036,MSFT,Equity,Common Stock,Common Stock
+AMAZON.COM INC,"102,937",0.0245,0.003,AMZN,Equity,Common Stock,Common Stock
+META PLATFORMS INC CLASS A,"76,354",0.0182,0.0041,META,Equity,Common Stock,Common Stock
+INVESCO MSCI USA ETF,"61,145",0.0146,0.5422,PBUS,Equity,ETP,Mutual Fund
+ALPHABET INC CL A,"58,817",0.014,0.0036,GOOGL,Equity,Common Stock,Common Stock
+ALPHABET INC CL C,"54,591",0.013,0.0036,GOOG,Equity,Common Stock,Common Stock
+BROADCOM INC,"53,505",0.0127,0.0033,AVGO,Equity,Common Stock,Common Stock
+TESLA INC,"52,499",0.0125,0.0027,TSLA,Equity,Common Stock,Common Stock
+TAIWAN SEMICONDUCTOR SP ADR,"41,272",0.0098,0.0027,TSM,Equity,ADR,Depositary Receipt
+ISHARES CORE S&P 500 ETF,"35,647",0.0085,0.0041,IVV,Equity,ETP,Mutual Fund
+JPMORGAN CHASE & CO,"34,384",0.0082,0.0035,JPM,Equity,Common Stock,Common Stock
+UNITEDHEALTH GROUP INC,"27,968",0.0067,0.0041,UNH,Equity,Common Stock,Common Stock
+VISA INC CLASS A SHARES,"26,488",0.0063,0.0033,V,Equity,Common Stock,Common Stock
+MASTERCARD INC   A,"26,150",0.0062,0.0037,MA,Equity,Common Stock,Common Stock
+NETFLIX INC,"25,065",0.006,0.0045,NFLX,Equity,Common Stock,Common Stock
+EXXON MOBIL CORP,"24,704",0.0059,0.0036,XOM,Equity,Common Stock,Common Stock
+ELI LILLY & CO,"23,688",0.0056,0.0022,LLY,Equity,Common Stock,Common Stock
+COSTCO WHOLESALE CORP,"19,434",0.0046,0.0033,COST,Equity,Common Stock,Common Stock
+BERKSHIRE HATHAWAY INC CL B,"18,556",0.0044,0.0021,BRK-B,Equity,Common Stock,Common Stock
+PROCTER & GAMBLE CO/THE,"18,398",0.0044,0.0032,PG,Equity,Common Stock,Common Stock
+NOVO NORDISK A/S B,"18,260",0.0043,0.0042,NVOH,Equity,ETP,Mutual Fund
+JOHNSON & JOHNSON,"17,801",0.0042,0.0035,JNJ,Equity,Common Stock,Common Stock
+SALESFORCE INC,"17,795",0.0042,0.0038,CRM,Equity,Common Stock,Common Stock
+ORACLE CORP,"16,982",0.004,0.0025,ORCL,Equity,Common Stock,Common Stock
+BANK OF AMERICA CORP,"16,606",0.004,0.0034,BAC,Equity,Common Stock,Common Stock
+INTUITIVE SURGICAL INC,"16,581",0.0039,0.006,ISRG,Equity,Common Stock,Common Stock
+BOOKING HOLDINGS INC,"16,329",0.0039,0.0069,BKNG,Equity,Common Stock,Common Stock
+WALMART INC,"15,936",0.0038,0.0015,WMT,Equity,Common Stock,Common Stock
+ASML HOLDING NV,"15,601",0.0037,0.0038,ASML,Equity,NY Reg Shrs,Depositary Receipt
+SERVICENOW INC,"15,250",0.0036,0.0047,NOW,Equity,Common Stock,Common Stock
+HOME DEPOT INC,"14,704",0.0035,0.0026,HD,Equity,Common Stock,Common Stock
+CISCO SYSTEMS INC,"14,646",0.0035,0.0042,CSCO,Equity,Common Stock,Common Stock
+HCA HEALTHCARE INC,"14,196",0.0034,0.0134,HCA,Equity,Common Stock,Common Stock
+ADOBE INC,"13,604",0.0032,0.0049,ADBE,Equity,Common Stock,Common Stock
+MERCK & CO. INC.,"12,718",0.003,0.0035,MRK,Equity,Common Stock,Common Stock
+ABBVIE INC,"12,214",0.0029,0.0026,ABBV,Equity,Common Stock,Common Stock
+CHEVRON CORP,"11,901",0.0028,0.0032,CVX,Equity,Common Stock,Common Stock
+ACCENTURE PLC CL A,"11,768",0.0028,0.0036,ACN,Equity,Common Stock,Common Stock
+SAP SE,"11,761",0.0028,0.0027,SAP,Equity,ADR,Depositary Receipt
+TJX COMPANIES INC,"11,456",0.0027,0.0058,TJX,Equity,Common Stock,Common Stock
+QUALCOMM INC,"11,409",0.0027,0.0046,QCOM,Equity,Common Stock,Common Stock
+COMCAST CORP CLASS A,"11,370",0.0027,0.0055,CMCSA,Equity,Common Stock,Common Stock
+THE CIGNA GROUP,"11,249",0.0027,0.0104,CI,Equity,Common Stock,Common Stock
+UNILEVER PLC,"11,136",0.0027,0.0054,UL,Equity,ADR,Depositary Receipt
+ING GROEP NV,"11,011",0.0026,0.0152,ING,Equity,ADR,Depositary Receipt
+WELLS FARGO & CO,"10,847",0.0026,0.0032,WFC,Equity,Common Stock,Common Stock
+CITIGROUP INC,"10,758",0.0026,0.0056,C,Equity,Common Stock,Common Stock
+COCA COLA CO/THE,"10,557",0.0025,0.0027,KO,Equity,Common Stock,Common Stock
+LINDE PLC,"10,466",0.0025,0.0036,LIN,Equity,Common Stock,Common Stock
+ADVANCED MICRO DEVICES,"10,342",0.0025,0.0036,AMD,Equity,Common Stock,Common Stock
+HSBC HOLDINGS PLC,"10,061",0.0024,0.004,HSBC,Equity,ADR,Depositary Receipt
+BOSTON SCIENTIFIC CORP,"10,019",0.0024,0.0052,BSX,Equity,Common Stock,Common Stock
+RTX CORP,"9,786",0.0023,0.0043,RTX,Equity,Common Stock,Common Stock
+PHILIP MORRIS INTERNATIONAL,"9,721",0.0023,0.0035,PM,Equity,Common Stock,Common Stock
+TEXAS INSTRUMENTS INC,"9,713",0.0023,0.0039,TXN,Equity,Common Stock,Common Stock
+AMERICAN EXPRESS CO,"9,656",0.0023,0.0032,AXP,Equity,Common Stock,Common Stock
+PEPSICO INC,"9,641",0.0023,0.0031,PEP,Equity,Common Stock,Common Stock
+GOLDMAN SACHS GROUP INC,"9,592",0.0023,0.0037,GS,Equity,Common Stock,Common Stock
+FISERV INC,"9,468",0.0023,0.0057,FI,Equity,Common Stock,Common Stock
+DANAHER CORP,"9,455",0.0023,0.0039,DHR,Equity,Common Stock,Common Stock
+APPLOVIN CORP CLASS A,"9,251",0.0022,0.0063,APP,Equity,Common Stock,Common Stock
+MORGAN STANLEY,"9,196",0.0022,0.0031,MS,Equity,Common Stock,Common Stock
+AUTOMATIC DATA PROCESSING,"9,074",0.0022,0.0052,ADP,Equity,Common Stock,Common Stock
+THERMO FISHER SCIENTIFIC INC,"8,960",0.0021,0.0031,TMO,Equity,Common Stock,Common Stock
+INTL BUSINESS MACHINES CORP,"8,902",0.0021,0.003,IBM,Equity,Common Stock,Common Stock
+ELEVANCE HEALTH INC,"8,742",0.0021,0.0071,ELV,Equity,Common Stock,Common Stock
+INTUIT INC,"8,647",0.0021,0.0034,INTU,Equity,Common Stock,Common Stock
+PFIZER INC,"8,614",0.0021,0.0039,PFE,Equity,Common Stock,Common Stock
+GENERAL ELECTRIC,"8,452",0.002,0.0032,GE,Equity,Common Stock,Common Stock
+ARISTA NETWORKS INC,"8,426",0.002,0.0041,ANET,Equity,Common Stock,Common Stock
+TOYOTA MOTOR CORP,"8,336",0.002,0.0018,TM,Equity,ADR,Depositary Receipt
+ABBOTT LABORATORIES,"8,248",0.002,0.0029,ABT,Equity,Common Stock,Common Stock
+ALIBABA GROUP HOLDING LTD,"8,187",0.0019,0.0028,BABA,Equity,ADR,Depositary Receipt
+AMPHENOL CORP CL A,"8,180",0.0019,0.0066,APH,Equity,Common Stock,Common Stock
+ASTRAZENECA PLC,"8,173",0.0019,0.0027,AZNH,Equity,ETP,Mutual Fund
+BLACKROCK INC,"8,110",0.0019,0.0033,BLK,Equity,Common Stock,Common Stock
+MERCADOLIBRE INC,"8,013",0.0019,0.0063,MELI,Equity,Common Stock,Common Stock
+VERIZON COMMUNICATIONS INC,"7,903",0.0019,0.0032,VZ,Equity,Common Stock,Common Stock
+STRYKER CORP,"7,867",0.0019,0.0039,SYK,Equity,Common Stock,Common Stock
+WALT DISNEY CO/THE,"7,649",0.0018,0.0026,DIS,Equity,Common Stock,Common Stock
+SHELL PLC,"7,616",0.0018,0.0028,SHEL,Equity,ADR,Depositary Receipt
+MARSH & MCLENNAN COS,"7,434",0.0018,0.0048,MMC,Equity,Common Stock,Common Stock
+SONY GROUP CORP,"7,405",0.0018,0.0038,SONY,Equity,ADR,Depositary Receipt
+S&P GLOBAL INC,"7,274",0.0017,0.0032,SPGI,Equity,Common Stock,Common Stock
+APPLIED MATERIALS INC,"7,253",0.0017,0.0038,AMAT,Equity,Common Stock,Common Stock
+CONOCOPHILLIPS,"7,226",0.0017,0.0039,COP,Equity,Common Stock,Common Stock
+PALANTIR TECHNOLOGIES INC A,"7,026",0.0017,0.0028,PLTR,Equity,Common Stock,Common Stock
+SUNCOR ENERGY INC,"6,884",0.0016,0.0107,SU,Equity,Common Stock,Common Stock
+NATWEST GROUP PLC,"6,875",0.0016,0.0115,NWG,Equity,ADR,Depositary Receipt
+FORTINET INC,"6,846",0.0016,0.0064,FTNT,Equity,Common Stock,Common Stock
+MEDTRONIC PLC,"6,757",0.0016,0.0045,MDT,Equity,Common Stock,Common Stock
+SCHWAB (CHARLES) CORP,"6,673",0.0016,0.0034,SCHW,Equity,Common Stock,Common Stock
+CINTAS CORP,"6,582",0.0016,0.0061,CTAS,Equity,Common Stock,Common Stock
+GENERAL DYNAMICS CORP,"6,569",0.0016,0.0063,GD,Equity,Common Stock,Common Stock
+GILEAD SCIENCES INC,"6,562",0.0016,0.0039,GILD,Equity,Common Stock,Common Stock
+PROGRESSIVE CORP,"6,510",0.0015,0.0032,PGR,Equity,Common Stock,Common Stock
+PDD HOLDINGS INC,"6,320",0.0015,0.0031,PDD,Equity,ADR,Depositary Receipt
+BLACKSTONE INC,"6,310",0.0015,0.0034,BX,Equity,Common Stock,Common Stock
+TRADE DESK INC/THE  CLASS A,"6,253",0.0015,0.0081,TTD,Equity,Common Stock,Common Stock
+AT&T INC,"6,216",0.0015,0.0026,T,Equity,Common Stock,Common Stock
+UBER TECHNOLOGIES INC,"6,128",0.0015,0.0033,UBER,Equity,Common Stock,Common Stock
+AMGEN INC,"6,104",0.0015,0.003,AMGN,Equity,Common Stock,Common Stock
+CATERPILLAR INC,"6,066",0.0014,0.0024,CAT,Equity,Common Stock,Common Stock
+BANK OF NOVA SCOTIA,"6,062",0.0014,0.0062,BNS,Equity,Common Stock,Common Stock
+CHIPOTLE MEXICAN GRILL INC,"6,039",0.0014,0.0051,CMG,Equity,Common Stock,Common Stock
+NIKE INC CL B,"5,989",0.0014,0.0046,NKE,Equity,Common Stock,Common Stock
+BHP GROUP LTD,"5,980",0.0014,0.0033,BHP,Equity,ADR,Depositary Receipt
+ROYAL BANK OF CANADA,"5,948",0.0014,0.0024,RY,Equity,Common Stock,Common Stock
+LAM RESEARCH CORP,"5,862",0.0014,0.0043,LRCX,Equity,Common Stock,Common Stock
+O REILLY AUTOMOTIVE INC,"5,860",0.0014,0.0004,ORLY,Equity,Common Stock,Common Stock
+NATIONAL GRID PLC,"5,860",0.0014,0.0068,NGG,Equity,ADR,Depositary Receipt
+PROLOGIS INC,"5,851",0.0014,0.0041,PLD,Equity,REIT,REIT
+CHUBB LTD,"5,851",0.0014,0.0036,CB,Equity,Common Stock,Common Stock
+BECTON DICKINSON AND CO,"5,712",0.0014,0.006,BDX,Equity,Common Stock,Common Stock
+MOTOROLA SOLUTIONS INC,"5,703",0.0014,0.005,MSI,Equity,Common Stock,Common Stock
+WORKDAY INC CLASS A,"5,698",0.0014,0.007,WDAY,Equity,Common Stock,Common Stock
+DEERE & CO,"5,686",0.0014,0.0034,DE,Equity,Common Stock,Common Stock
+NORTHROP GRUMMAN CORP,"5,657",0.0013,0.0057,NOC,Equity,Common Stock,Common Stock
+UBS GROUP AG REG,"5,641",0.0013,0.0038,UBS,Equity,Common Stock,Common Stock
+AUTODESK INC,"5,637",0.0013,0.0061,ADSK,Equity,Common Stock,Common Stock
+EQUINIX INC,"5,581",0.0013,0.0041,EQIX,Equity,REIT,REIT
+UNION PACIFIC CORP,"5,526",0.0013,0.0028,UNP,Equity,Common Stock,Common Stock
+HONEYWELL INTERNATIONAL INC,"5,476",0.0013,0.0026,HON,Equity,Common Stock,Common Stock
+NXP SEMICONDUCTORS NV,"5,474",0.0013,0.0071,NXPI,Equity,Common Stock,Common Stock
+CME GROUP INC,"5,449",0.0013,0.0044,CME,Equity,Common Stock,Common Stock
+SEA LTD ADR,"5,384",0.0013,0.0063,SE,Equity,ADR,Depositary Receipt
+EATON CORP PLC,"5,318",0.0013,0.0028,ETN,Equity,Common Stock,Common Stock
+ROSS STORES INC,"5,315",0.0013,0.0073,ROST,Equity,Common Stock,Common Stock
+AON PLC CLASS A,"5,268",0.0013,0.0046,AON,Equity,Common Stock,Common Stock
+FERRARI NV,"5,228",0.0012,0.0047,RACE,Equity,Common Stock,Common Stock
+LLOYDS BANKING GROUP PLC,"5,220",0.0012,0.0086,LYG,Equity,ADR,Depositary Receipt
+MARVELL TECHNOLOGY INC,"5,171",0.0012,0.0037,MRVL,Equity,Common Stock,Common Stock
+COLGATE PALMOLIVE CO,"5,122",0.0012,0.0047,CL,Equity,Common Stock,Common Stock
+ENBRIDGE INC,"5,084",0.0012,0.0037,ENB,Equity,Common Stock,Common Stock
+ANALOG DEVICES INC,"5,061",0.0012,0.0033,ADI,Equity,Common Stock,Common Stock
+VERTEX PHARMACEUTICALS INC,"5,052",0.0012,0.0033,VRTX,Equity,Common Stock,Common Stock
+T MOBILE US INC,"5,036",0.0012,0.0014,TMUS,Equity,Common Stock,Common Stock
+NEXTERA ENERGY INC,"5,034",0.0012,0.0023,NEE,Equity,Common Stock,Common Stock
+KLA CORP,"4,936",0.0012,0.004,KLAC,Equity,Common Stock,Common Stock
+ZOETIS INC,"4,935",0.0012,0.0046,ZTS,Equity,Common Stock,Common Stock
+FIDELITY NATIONAL INFO SERV,"4,884",0.0012,0.0078,FIS,Equity,Common Stock,Common Stock
+CUMMINS INC,"4,857",0.0012,0.0069,CMI,Equity,Common Stock,Common Stock
+PALO ALTO NETWORKS INC,"4,846",0.0012,0.0027,PANW,Equity,Common Stock,Common Stock
+BRISTOL MYERS SQUIBB CO,"4,795",0.0011,0.0028,BMY,Equity,Common Stock,Common Stock
+BOEING CO/THE,"4,787",0.0011,0.0024,BA,Equity,Common Stock,Common Stock
+GENERAL MOTORS CO,"4,729",0.0011,0.0063,GM,Equity,Common Stock,Common Stock
+GE VERNOVA INC,"4,721",0.0011,0.0036,GEV,Equity,Common Stock,Common Stock
+MICRON TECHNOLOGY INC,"4,708",0.0011,0.0034,MU,Equity,Common Stock,Common Stock
+INTEL CORP,"4,697",0.0011,0.0037,INTC,Equity,Common Stock,Common Stock
+CANADIAN NATL RAILWAY CO,"4,642",0.0011,0.005,CNI,Equity,Common Stock,Common Stock
+CADENCE DESIGN SYS INC,"4,634",0.0011,0.0038,CDNS,Equity,Common Stock,Common Stock
+TRANE TECHNOLOGIES PLC,"4,627",0.0011,0.0038,TT,Equity,Common Stock,Common Stock
+MCKESSON CORP,"4,571",0.0011,0.0044,MCK,Equity,Common Stock,Common Stock
+SHERWIN WILLIAMS CO/THE,"4,561",0.0011,0.0036,SHW,Equity,Common Stock,Common Stock
+JOHNSON CONTROLS INTERNATION,"4,528",0.0011,0.0059,JCI,Equity,Common Stock,Common Stock
+SPDR GOLD SHARES,"4,474",0.0011,0.0038,GLD,Equity,ETP,Mutual Fund
+CLOUDFLARE INC   CLASS A,"4,468",0.0011,0.0091,NET,Equity,Common Stock,Common Stock
+GSK PLC,"4,445",0.0011,0.0044,GSK,Equity,ADR,Depositary Receipt
+DATADOG INC   CLASS A,"4,444",0.0011,0.0066,DDOG,Equity,Common Stock,Common Stock
+SHOPIFY INC   CLASS A,"4,419",0.0011,0.0023,SHOP,Equity,Common Stock,Common Stock
+DELTA AIR LINES INC,"4,337",0.001,0.0075,DAL,Equity,Common Stock,Common Stock
+FREEPORT MCMORAN INC,"4,323",0.001,0.0054,FCX,Equity,Common Stock,Common Stock
+BRITISH AMERICAN TOBACCO PLC,"4,297",0.001,0.0037,BTI,Equity,ADR,Depositary Receipt
+SCHLUMBERGER LTD,"4,283",0.001,0.0056,SLB,Equity,Common Stock,Common Stock
+ATLASSIAN CORP CL A,"4,271",0.001,0.0072,TEAM,Equity,Common Stock,Common Stock
+FASTENAL CO,"4,167",0.001,0.0034,FAST,Equity,Common Stock,Common Stock
+AMERIPRISE FINANCIAL INC,"4,153",0.001,0.0056,AMP,Equity,Common Stock,Common Stock
+ALTRIA GROUP INC,"4,146",0.001,0.0032,MO,Equity,Common Stock,Common Stock
+BANK OF NEW YORK MELLON CORP,"4,125",0.001,0.0051,BK,Equity,Common Stock,Common Stock
+SEAGATE TECHNOLOGY HOLDINGS,"4,083",0.001,0.0152,STX,Equity,Common Stock,Common Stock
+BANCO SANTANDER SA,"4,033",0.001,0.004,SAN,Equity,ADR,Depositary Receipt
+SPOTIFY TECHNOLOGY SA,"4,032",0.001,0.003,SPOT,Equity,Common Stock,Common Stock
+SHOPIFY INC   CLASS A,"4,023",0.001,0.0021,SHOP,Equity,Common Stock,Common Stock
+STARBUCKS CORP,"3,954",0.0009,0.0026,SBUX,Equity,Common Stock,Common Stock
+PNC FINANCIAL SERVICES GROUP,"3,901",0.0009,0.0035,PNC,Equity,Common Stock,Common Stock
+MIZUHO FINANCIAL GROUP INC,"3,867",0.0009,0.0042,MFG,Equity,ADR,Depositary Receipt
+DUKE ENERGY CORP,"3,864",0.0009,0.0031,DUK,Equity,Common Stock,Common Stock
+TARGET CORP,"3,841",0.0009,0.0043,TGT,Equity,Common Stock,Common Stock
+COGNIZANT TECH SOLUTIONS A,"3,820",0.0009,0.0069,CTSH,Equity,Common Stock,Common Stock
+CRH PLC,"3,772",0.0009,0.0041,CRH,Equity,Common Stock,Common Stock
+BP PLC,"3,767",0.0009,0.0033,BP,Equity,ADR,Depositary Receipt
+PAYPAL HOLDINGS INC,"3,750",0.0009,0.0031,PYPL,Equity,Common Stock,Common Stock
+WILLIAMS COS INC,"3,749",0.0009,0.0039,WMB,Equity,Common Stock,Common Stock
+LENNOX INTERNATIONAL INC,"3,698",0.0009,0.0116,LII,Equity,Common Stock,Common Stock
+ISHARES MSCI SPAIN ETF,"3,694",0.0009,0.2697,EWP,Equity,ETP,Mutual Fund
+VERTIV HOLDINGS CO A,"3,686",0.0009,0.0058,VRT,Equity,Common Stock,Common Stock
+UNITED AIRLINES HOLDINGS INC,"3,683",0.0009,0.0079,UAL,Equity,Common Stock,Common Stock
+KKR & CO INC,"3,682",0.0009,0.0019,KKR,Equity,Common Stock,Common Stock
+LOCKHEED MARTIN CORP,"3,666",0.0009,0.0022,LMT,Equity,Common Stock,Common Stock
+INTERCONTINENTAL EXCHANGE IN,"3,644",0.0009,0.0029,ICE,Equity,Common Stock,Common Stock
+RIO TINTO PLC,"3,619",0.0009,0.0033,RIO,Equity,ADR,Depositary Receipt
+ARTHUR J GALLAGHER & CO,"3,582",0.0009,0.0034,AJG,Equity,Common Stock,Common Stock
+SIMON PROPERTY GROUP INC,"3,577",0.0009,0.0043,SPG,Equity,REIT,REIT
+SOUTHERN CO/THE,"3,567",0.0008,0.0027,SO,Equity,Common Stock,Common Stock
+GARTNER INC,"3,562",0.0008,0.0065,IT,Equity,Common Stock,Common Stock
+ECOLAB INC,"3,549",0.0008,0.0036,ECL,Equity,Common Stock,Common Stock
+ROYAL CARIBBEAN CRUISES LTD,"3,533",0.0008,0.0038,RCL,Equity,Common Stock,Common Stock
+UNITED PARCEL SERVICE CL B,"3,527",0.0008,0.0026,UPS,Equity,Common Stock,Common Stock
+EOG RESOURCES INC,"3,511",0.0008,0.0036,EOG,Equity,Common Stock,Common Stock
+HALLIBURTON CO,"3,501",0.0008,0.0102,HAL,Equity,Common Stock,Common Stock
+AUTOZONE INC,"3,458",0.0008,0.0044,AZO,Equity,Common Stock,Common Stock
+AMERICAN INTERNATIONAL GROUP,"3,440",0.0008,0.0056,AIG,Equity,Common Stock,Common Stock
+AIR PRODUCTS & CHEMICALS INC,"3,429",0.0008,0.0036,APD,Equity,Common Stock,Common Stock
+VALERO ENERGY CORP,"3,428",0.0008,0.0061,VLO,Equity,Common Stock,Common Stock
+ALIBABA GROUP HOLDING SP ADR,"3,414",0.0008,0.0011,BABA,Equity,ADR,Depositary Receipt
+COPART INC,"3,389",0.0008,0.0042,CPRT,Equity,Common Stock,Common Stock
+RESMED INC,"3,378",0.0008,0.0069,RMD,Equity,Common Stock,Common Stock
+AMERICAN TOWER CORP,"3,353",0.0008,0.0027,AMT,Equity,REIT,REIT
+PAYCHEX INC,"3,347",0.0008,0.0045,PAYX,Equity,Common Stock,Common Stock
+NETAPP INC,"3,328",0.0008,0.0097,NTAP,Equity,Common Stock,Common Stock
+WELLTOWER INC,"3,307",0.0008,0.0027,WELL,Equity,REIT,REIT
+US BANCORP,"3,304",0.0008,0.003,USB,Equity,Common Stock,Common Stock
+TORONTO DOMINION BANK,"3,285",0.0008,0.0024,TD,Equity,Common Stock,Common Stock
+PARKER HANNIFIN CORP,"3,285",0.0008,0.0027,PH,Equity,Common Stock,Common Stock
+BARCLAYS PLC,"3,272",0.0008,0.0047,BCS,Equity,ADR,Depositary Receipt
+CAN IMPERIAL BK OF COMMERCE,"3,267",0.0008,0.0037,CM,Equity,Common Stock,Common Stock
+KENVUE INC,"3,267",0.0008,0.0054,KVUE,Equity,Common Stock,Common Stock
+ROPER TECHNOLOGIES INC,"3,235",0.0008,0.0039,ROP,Equity,Common Stock,Common Stock
+CONSTELLATION ENERGY,"3,207",0.0008,0.0031,CEG,Equity,Common Stock,Common Stock
+EMERSON ELECTRIC CO,"3,207",0.0008,0.0031,EMR,Equity,Common Stock,Common Stock
+SYNOPSYS INC,"3,195",0.0008,0.0029,SNPS,Equity,Common Stock,Common Stock
+NEWMONT CORP,"3,173",0.0008,0.0052,NEM,Equity,Common Stock,Common Stock
+CVS HEALTH CORP,"3,171",0.0008,0.0038,CVS,Equity,Common Stock,Common Stock
+MANULIFE FINANCIAL CORP,"3,139",0.0007,0.0041,MFC,Equity,Common Stock,Common Stock
+3M CO,"3,133",0.0007,0.0031,MMM,Equity,Common Stock,Common Stock
+ASTRAZENECA PLC SPONS ADR,"3,121",0.0007,0.001,AZN,Equity,ADR,Depositary Receipt
+MARATHON PETROLEUM CORP,"3,102",0.0007,0.0049,MPC,Equity,Common Stock,Common Stock
+PUBLIC STORAGE,"3,073",0.0007,0.004,PSA,Equity,REIT,REIT
+CROWDSTRIKE HOLDINGS INC   A,"3,061",0.0007,0.0024,CRWD,Equity,Common Stock,Common Stock
+ENI SPA,"3,003",0.0007,0.0048,E,Equity,ADR,Depositary Receipt
+MONDELEZ INTERNATIONAL INC A,"3,003",0.0007,0.0026,MDLZ,Equity,Common Stock,Common Stock
+CHENIERE ENERGY INC,"2,978",0.0007,0.0043,LNG,Equity,Common Stock,Common Stock
+CANADIAN NATURAL RESOURCES,"2,970",0.0007,0.0031,CNQ,Equity,Common Stock,Common Stock
+EDWARDS LIFESCIENCES CORP,"2,968",0.0007,0.0046,EW,Equity,Common Stock,Common Stock
+TRANSDIGM GROUP INC,"2,966",0.0007,0.0028,TDG,Equity,Common Stock,Common Stock
+PACCAR INC,"2,940",0.0007,0.0037,PCAR,Equity,Common Stock,Common Stock
+OMNICOM GROUP,"2,931",0.0007,0.0119,OMC,Equity,Common Stock,Common Stock
+AFLAC INC,"2,903",0.0007,0.0035,AFL,Equity,Common Stock,Common Stock
+MASCO CORP,"2,896",0.0007,0.0129,MAS,Equity,Common Stock,Common Stock
+HP INC,"2,838",0.0007,0.0063,HPQ,Equity,Common Stock,Common Stock
+BANK OF MONTREAL,"2,825",0.0007,0.0027,BMO,Equity,Common Stock,Common Stock
+L3HARRIS TECHNOLOGIES INC,"2,817",0.0007,0.0049,LHX,Equity,Common Stock,Common Stock
+CSX CORP,"2,791",0.0007,0.0031,CSX,Equity,Common Stock,Common Stock
+FEDEX CORP,"2,790",0.0007,0.0028,FDX,Equity,Common Stock,Common Stock
+SEMPRA,"2,781",0.0007,0.0033,SRE,Equity,Common Stock,Common Stock
+ASML HOLDING NV NY REG SHS,"2,761",0.0007,0.0007,ASML,Equity,NY Reg Shrs,Depositary Receipt
+WASTE MANAGEMENT INC,"2,759",0.0007,0.0023,WM,Equity,Common Stock,Common Stock
+WILLIS TOWERS WATSON PLC,"2,753",0.0007,0.006,WTW,Equity,Common Stock,Common Stock
+TRUIST FINANCIAL CORP,"2,752",0.0007,0.0033,TFC,Equity,Common Stock,Common Stock
+KINDER MORGAN INC,"2,742",0.0007,0.0031,KMI,Equity,Common Stock,Common Stock
+CANADIAN PACIFIC KANSAS CITY,"2,734",0.0007,0.0028,CP,Equity,Common Stock,Common Stock
+ROBLOX CORP  CLASS A,"2,726",0.0006,0.0051,RBLX,Equity,Common Stock,Common Stock
+APOLLO GLOBAL MANAGEMENT INC,"2,712",0.0006,0.002,APO,Equity,Common Stock,Common Stock
+TRAVELERS COS INC/THE,"2,706",0.0006,0.0034,TRV,Equity,Common Stock,Common Stock
+TE CONNECTIVITY PLC,"2,694",0.0006,0.0043,TEL,Equity,Common Stock,Common Stock
+OLD DOMINION FREIGHT LINE,"2,688",0.0006,0.0049,ODFL,Equity,Common Stock,Common Stock
+ICICI BANK LTD,"2,671",0.0006,0.0017,IBN,Equity,ADR,Depositary Receipt
+WASTE CONNECTIONS INC,"2,667",0.0006,0.0041,WCN,Equity,Common Stock,Common Stock
+TRIP.COM GROUP LTD ADR,"2,663",0.0006,0.004,TCOM,Equity,ADR,Depositary Receipt
+KEURIG DR PEPPER INC,"2,650",0.0006,0.0041,KDP,Equity,Common Stock,Common Stock
+FAIR ISAAC CORP,"2,647",0.0006,0.0037,FICO,Equity,Common Stock,Common Stock
+NU HOLDINGS LTD/CAYMAN ISL A,"2,638",0.0006,0.0046,NU,Equity,Common Stock,Common Stock
+AIRBNB INC CLASS A,"2,638",0.0006,0.0032,ABNB,Equity,Common Stock,Common Stock
+REGENERON PHARMACEUTICALS,"2,636",0.0006,0.0024,REGN,Equity,Common Stock,Common Stock
+FERGUSON ENTERPRISES INC,"2,631",0.0006,0.0052,FERG,Equity,Common Stock,Common Stock
+T ROWE PRICE GROUP INC,"2,609",0.0006,0.0071,TROW,Equity,Common Stock,Common Stock
+HONDA MOTOR CO LTD,"2,592",0.0006,0.0034,HMC,Equity,ADR,Depositary Receipt
+CAPITAL ONE FINANCIAL CORP,"2,547",0.0006,0.0015,COF,Equity,Common Stock,Common Stock
+CARNIVAL CORP,"2,543",0.0006,0.0059,CCL,Equity,Common Stock,Common Stock
+DOMINION ENERGY INC,"2,542",0.0006,0.0038,D,Equity,Common Stock,Common Stock
+MARRIOTT INTERNATIONAL  CL A,"2,519",0.0006,0.0022,MAR,Equity,Common Stock,Common Stock
+HILTON WORLDWIDE HOLDINGS IN,"2,510",0.0006,0.0029,HLT,Equity,Common Stock,Common Stock
+ONEOK INC,"2,505",0.0006,0.0027,OKE,Equity,Common Stock,Common Stock
+RELX PLC,"2,502",0.0006,0.002,RELX,Equity,ADR,Depositary Receipt
+PHILLIPS 66,"2,493",0.0006,0.0037,PSX,Equity,Common Stock,Common Stock
+T ROWE PRICE GROWTH STOCK ETF,"2,484",0.0006,0.5478,TGRW,Equity,ETP,Mutual Fund
+MICROCHIP TECHNOLOGY INC,"2,484",0.0006,0.0055,MCHP,Equity,Common Stock,Common Stock
+ENTERGY CORP,"2,468",0.0006,0.0051,ETR,Equity,Common Stock,Common Stock
+CARRIER GLOBAL CORP,"2,460",0.0006,0.0029,CARR,Equity,Common Stock,Common Stock
+ILLINOIS TOOL WORKS,"2,437",0.0006,0.0022,ITW,Equity,Common Stock,Common Stock
+KROGER CO,"2,406",0.0006,0.004,KR,Equity,Common Stock,Common Stock
+ALLSTATE CORP,"2,405",0.0006,0.0032,ALL,Equity,Common Stock,Common Stock
+APTIV PLC,"2,388",0.0006,0.0123,APTV,Equity,Common Stock,Common Stock
+WEST PHARMACEUTICAL SERVICES,"2,385",0.0006,0.0069,WST,Equity,Common Stock,Common Stock
+BROOKFIELD CORP,"2,382",0.0006,0.0017,BN,Equity,Common Stock,Common Stock
+DEXCOM INC,"2,307",0.0005,0.0051,DXCM,Equity,Common Stock,Common Stock
+VANGUARD FTSE ALL WORLD EX US,"2,289",0.0005,0.0039,VEU,Equity,ETP,Mutual Fund
+FORD MOTOR CO,"2,277",0.0005,0.004,F,Equity,Common Stock,Common Stock
+DELL TECHNOLOGIES  C,"2,243",0.0005,0.0039,DELL,Equity,Common Stock,Common Stock
+ROCKWELL AUTOMATION INC,"2,212",0.0005,0.0047,ROK,Equity,Common Stock,Common Stock
+DARDEN RESTAURANTS INC,"2,210",0.0005,0.0069,DRI,Equity,Common Stock,Common Stock
+GODADDY INC   CLASS A,"2,206",0.0005,0.0053,GDDY,Equity,Common Stock,Common Stock
+OWENS CORNING,"2,204",0.0005,0.0103,OC,Equity,Common Stock,Common Stock
+SYSCO CORP,"2,185",0.0005,0.004,SYY,Equity,Common Stock,Common Stock
+DIGITAL REALTY TRUST INC,"2,185",0.0005,0.0025,DLR,Equity,REIT,REIT
+COUPANG INC,"2,181",0.0005,0.0041,CPNG,Equity,Common Stock,Common Stock
+WILLIAMS SONOMA INC,"2,180",0.0005,0.0065,WSM,Equity,Common Stock,Common Stock
+MSCI INC,"2,169",0.0005,0.0032,MSCI,Equity,Common Stock,Common Stock
+WATERS CORP,"2,155",0.0005,0.0066,WAT,Equity,Common Stock,Common Stock
+AMERICAN ELECTRIC POWER,"2,111",0.0005,0.0029,AEP,Equity,Common Stock,Common Stock
+P G & E CORP,"2,111",0.0005,0.0032,PCG,Equity,Common Stock,Common Stock
+SAMSARA INC CL A,"2,084",0.0005,0.0108,IOT,Equity,Common Stock,Common Stock
+HOWMET AEROSPACE INC,"2,083",0.0005,0.0032,HWM,Equity,Common Stock,Common Stock
+TKO GROUP HOLDINGS INC,"2,032",0.0005,0.0119,TKO,Equity,Common Stock,Common Stock
+DECKERS OUTDOOR CORP,"2,014",0.0005,0.0045,DECK,Equity,Common Stock,Common Stock
+NORTHERN TRUST CORP,"2,009",0.0005,0.0069,NTRS,Equity,Common Stock,Common Stock
+INFOSYS LTD,"1,999",0.0005,0.0015,INFY,Equity,ADR,Depositary Receipt
+UNITED RENTALS INC,"1,993",0.0005,0.003,URI,Equity,Common Stock,Common Stock
+LYONDELLBASELL INDU CL A,"1,991",0.0005,0.0057,LYB,Equity,Common Stock,Common Stock
+SYNCHRONY FINANCIAL,"1,982",0.0005,0.0054,SYF,Equity,Common Stock,Common Stock
+KIMBERLY CLARK CORP,"1,980",0.0005,0.0031,KMB,Equity,Common Stock,Common Stock
+DR HORTON INC,"1,962",0.0005,0.0031,DHI,Equity,Common Stock,Common Stock
+METLIFE INC,"1,948",0.0005,0.0024,MET,Equity,Common Stock,Common Stock
+HALEON PLC,"1,910",0.0005,0.0031,HLN,Equity,ADR,Depositary Receipt
+ILLUMINA INC,"1,902",0.0005,0.0061,ILMN,Equity,Common Stock,Common Stock
+DOORDASH INC   A,"1,898",0.0005,0.0019,DASH,Equity,Common Stock,Common Stock
+METTLER TOLEDO INTERNATIONAL,"1,875",0.0004,0.005,MTD,Equity,Common Stock,Common Stock
+IQVIA HOLDINGS INC,"1,875",0.0004,0.0038,IQV,Equity,Common Stock,Common Stock
+CANADIAN PACIFIC KANSAS CITY,"1,868",0.0004,0.0019,CP,Equity,Common Stock,Common Stock
+BEST BUY CO INC,"1,863",0.0004,0.007,BBY,Equity,Common Stock,Common Stock
+ENTEGRIS INC,"1,856",0.0004,0.0084,ENTG,Equity,Common Stock,Common Stock
+NORFOLK SOUTHERN CORP,"1,847",0.0004,0.0024,NSC,Equity,Common Stock,Common Stock
+TC ENERGY CORP,"1,834",0.0004,0.0026,TRP,Equity,Common Stock,Common Stock
+AVANTOR INC,"1,828",0.0004,0.0087,AVTR,Equity,Common Stock,Common Stock
+ARCH CAPITAL GROUP LTD,"1,804",0.0004,0.0035,ACGL,Equity,Common Stock,Common Stock
+REALTY INCOME CORP,"1,791",0.0004,0.0025,O,Equity,REIT,REIT
+ELECTRONIC ARTS INC,"1,784",0.0004,0.0033,EA,Equity,Common Stock,Common Stock
+ALCON INC,"1,778",0.0004,0.0029,ALC,Equity,Common Stock,Common Stock
+CDW CORP/DE,"1,744",0.0004,0.0052,CDW,Equity,Common Stock,Common Stock
+CORTEVA INC,"1,742",0.0004,0.003,CTVA,Equity,Common Stock,Common Stock
+HEWLETT PACKARD ENTERPRISE,"1,734",0.0004,0.0042,HPE,Equity,Common Stock,Common Stock
+LIVE NATION ENTERTAINMENT IN,"1,724",0.0004,0.0039,LYV,Equity,Common Stock,Common Stock
+CBRE GROUP INC   A,"1,720",0.0004,0.003,CBRE,Equity,Common Stock,Common Stock
+HUMANA INC,"1,711",0.0004,0.0038,HUM,Equity,Common Stock,Common Stock
+EXPEDITORS INTL WASH INC,"1,711",0.0004,0.0077,EXPD,Equity,Common Stock,Common Stock
+SBA COMMUNICATIONS CORP,"1,706",0.0004,0.0053,SBAC,Equity,REIT,REIT
+ZOOM COMMUNICATIONS INC,"1,686",0.0004,0.0054,ZM,Equity,Common Stock,Common Stock
+PPG INDUSTRIES INC,"1,678",0.0004,0.0042,PPG,Equity,Common Stock,Common Stock
+VISTRA CORP,"1,655",0.0004,0.0024,VST,Equity,Common Stock,Common Stock
+LENNAR CORP A,"1,652",0.0004,0.0036,LEN,Equity,Common Stock,Common Stock
+STATE STREET CORP,"1,649",0.0004,0.004,STT,Equity,Common Stock,Common Stock
+ELF BEAUTY INC,"1,649",0.0004,0.0159,ELF,Equity,Common Stock,Common Stock
+CARDINAL HEALTH INC,"1,645",0.0004,0.004,CAH,Equity,Common Stock,Common Stock
+NASDAQ INC,"1,637",0.0004,0.0025,NDAQ,Equity,Common Stock,Common Stock
+INFOSYS LTD SP ADR,"1,629",0.0004,0.0012,INFY,Equity,ADR,Depositary Receipt
+CROWN CASTLE INC,"1,623",0.0004,0.0028,CCI,Equity,REIT,REIT
+T ROWE PRICE DIVIDEND GROWTH E,"1,608",0.0004,0.1331,TDVG,Equity,ETP,Mutual Fund
+CENCORA INC,"1,596",0.0004,0.0025,COR,Equity,Common Stock,Common Stock
+EQUINOR ASA,"1,586",0.0004,0.0018,EQNR,Equity,ADR,Depositary Receipt
+SMC CORP,"1,576",0.0004,0.0042,SMC,Equity,Common Stock,Common Stock
+CONSTELLATION BRANDS INC A,"1,569",0.0004,0.0027,STZ,Equity,Common Stock,Common Stock
+YUM CHINA HOLDINGS INC,"1,565",0.0004,0.006,YUMC,Equity,Common Stock,Common Stock
+AGNICO EAGLE MINES LTD,"1,560",0.0004,0.0027,AEM,Equity,Common Stock,Common Stock
+VERISK ANALYTICS INC,"1,537",0.0004,0.0027,VRSK,Equity,Common Stock,Common Stock
+IDEX CORP,"1,529",0.0004,0.0066,IEX,Equity,Common Stock,Common Stock
+SHELL PLC,"1,523",0.0004,0.0006,SHEL,Equity,ADR,Depositary Receipt
+KRAFT HEINZ CO/THE,"1,522",0.0004,0.0028,KHC,Equity,Common Stock,Common Stock
+SNOWFLAKE INC,"1,519",0.0004,0.002,SNOW,Equity,Common Stock,Common Stock
+LULULEMON ATHLETICA INC,"1,512",0.0004,0.0023,LULU,Equity,Common Stock,Common Stock
+LPL FINANCIAL HOLDINGS INC,"1,469",0.0003,0.0038,LPLA,Equity,Common Stock,Common Stock
+SMITH (A.O.) CORP,"1,464",0.0003,0.0126,AOS,Equity,Common Stock,Common Stock
+BOOZ ALLEN HAMILTON HOLDINGS,"1,450",0.0003,0.0062,BAH,Equity,Common Stock,Common Stock
+CONSOLIDATED EDISON INC,"1,446",0.0003,0.0031,ED,Equity,Common Stock,Common Stock
+WW GRAINGER INC,"1,441",0.0003,0.0019,GWW,Equity,Common Stock,Common Stock
+TRANSUNION,"1,432",0.0003,0.0054,TRU,Equity,Common Stock,Common Stock
+TRIP.COM GROUP LTD,"1,427",0.0003,0.0021,TCOM,Equity,ADR,Depositary Receipt
+ARES MANAGEMENT CORP   A,"1,420",0.0003,0.0025,ARES,Equity,Common Stock,Common Stock
+SKYWORKS SOLUTIONS INC,"1,414",0.0003,0.0072,SWKS,Equity,Common Stock,Common Stock
+HUBSPOT INC,"1,412",0.0003,0.0026,HUBS,Equity,Common Stock,Common Stock
+ICICI BANK LTD SPON ADR,"1,399",0.0003,0.0009,IBN,Equity,ADR,Depositary Receipt
+CORNING INC,"1,387",0.0003,0.0023,GLW,Equity,Common Stock,Common Stock
+EBAY INC,"1,381",0.0003,0.0033,EBAY,Equity,Common Stock,Common Stock
+DIAMONDBACK ENERGY INC,"1,380",0.0003,0.002,FANG,Equity,Common Stock,Common Stock
+TAKEDA PHARMACEUTICAL CO LTD,"1,372",0.0003,0.0022,TAK,Equity,ADR,Depositary Receipt
+AMETEK INC,"1,366",0.0003,0.0022,AME,Equity,Common Stock,Common Stock
+NETEASE INC,"1,365",0.0003,0.0016,NTES,Equity,ADR,Depositary Receipt
+LITHIA MOTORS INC,"1,363",0.0003,0.01,LAD,Equity,Common Stock,Common Stock
+STELLANTIS NV,"1,363",0.0003,0.0025,STLA,Equity,Common Stock,Common Stock
+PINNACLE WEST CAPITAL,"1,362",0.0003,0.0092,PNW,Equity,Common Stock,Common Stock
+BIONTECH SE ADR,"1,358",0.0003,0.0034,BNTX,Equity,ADR,Depositary Receipt
+CHECK POINT SOFTWARE TECH,"1,355",0.0003,0.0046,CHKP,Equity,Common Stock,Common Stock
+VIATRIS INC,"1,350",0.0003,0.0063,VTRS,Equity,Common Stock,Common Stock
+MID AMERICA APARTMENT COMM,"1,350",0.0003,0.0051,MAA,Equity,REIT,REIT
+BAKER HUGHES CO,"1,331",0.0003,0.0022,BKR,Equity,Common Stock,Common Stock
+DOLLAR GENERAL CORP,"1,327",0.0003,0.0054,DG,Equity,Common Stock,Common Stock
+QUANTA SERVICES INC,"1,316",0.0003,0.0019,PWR,Equity,Common Stock,Common Stock
+AXALTA COATING SYSTEMS LTD,"1,315",0.0003,0.012,AXTA,Equity,Common Stock,Common Stock
+AERCAP HOLDINGS NV,"1,312",0.0003,0.0051,AER,Equity,Common Stock,Common Stock
+AXON ENTERPRISE INC,"1,301",0.0003,0.0019,AXON,Equity,Common Stock,Common Stock
+EMCOR GROUP INC,"1,284",0.0003,0.0043,EME,Equity,Common Stock,Common Stock
+BLOCK INC,"1,275",0.0003,0.0018,XYZ,Equity,Common Stock,Common Stock
+DEUTSCHE BANK AG REGISTERED,"1,272",0.0003,0.0026,DB,Equity,Common Stock,Common Stock
+JACOBS SOLUTIONS INC,"1,270",0.0003,0.0051,J,Equity,Common Stock,Common Stock
+CENTENE CORP,"1,257",0.0003,0.0028,CNC,Equity,Common Stock,Common Stock
+ORIX CORP,"1,244",0.0003,0.0034,IX,Equity,ADR,Depositary Receipt
+PULTEGROUP INC,"1,243",0.0003,0.0039,PHM,Equity,Common Stock,Common Stock
+COINBASE GLOBAL INC  CLASS A,"1,237",0.0003,0.0016,COIN,Equity,Common Stock,Common Stock
+NICE LTD SPON ADR,"1,237",0.0003,0.0078,NICE,Equity,ADR,Depositary Receipt
+CIENA CORP,"1,230",0.0003,0.007,CIEN,Equity,Common Stock,Common Stock
+TARGA RESOURCES CORP,"1,229",0.0003,0.0022,TRGP,Equity,Common Stock,Common Stock
+YUM  BRANDS INC,"1,228",0.0003,0.0022,YUM,Equity,Common Stock,Common Stock
+PRUDENTIAL FINANCIAL INC,"1,204",0.0003,0.002,PRU,Equity,Common Stock,Common Stock
+HARTFORD INSURANCE GROUP INC,"1,199",0.0003,0.0026,HIG,Equity,Common Stock,Common Stock
+EXELON CORP,"1,187",0.0003,0.0021,EXC,Equity,Common Stock,Common Stock
+CREDICORP LTD,"1,179",0.0003,0.0055,BAP,Equity,Common Stock,Common Stock
+REPUBLIC SERVICES INC,"1,178",0.0003,0.0013,RSG,Equity,Common Stock,Common Stock
+HERSHEY CO/THE,"1,178",0.0003,0.0032,HSY,Equity,Common Stock,Common Stock
+JD.COM INC ADR,"1,175",0.0003,0.0018,JD,Equity,ADR,Depositary Receipt
+ON SEMICONDUCTOR,"1,170",0.0003,0.003,ON,Equity,Common Stock,Common Stock
+TEVA PHARMACEUTICAL SP ADR,"1,168",0.0003,0.0031,TEVA,Equity,ADR,Depositary Receipt
+IDEXX LABORATORIES INC,"1,148",0.0003,0.0023,IDXX,Equity,Common Stock,Common Stock
+AMERICAN WATER WORKS CO INC,"1,144",0.0003,0.0032,AWK,Equity,Common Stock,Common Stock
+WABTEC CORP,"1,143",0.0003,0.0024,WAB,Equity,Common Stock,Common Stock
+NVR INC,"1,142",0.0003,0.0032,NVR,Equity,Common Stock,Common Stock
+CHARTER COMMUNICATIONS INC A,"1,140",0.0003,0.0017,CHTR,Equity,Common Stock,Common Stock
+REGIONS FINANCIAL CORP,"1,139",0.0003,0.0037,RF,Equity,Common Stock,Common Stock
+COSTAR GROUP INC,"1,135",0.0003,0.0026,CSGP,Equity,Common Stock,Common Stock
+INTERPUBLIC GROUP OF COS INC,"1,134",0.0003,0.0074,IPG,Equity,Common Stock,Common Stock
+TAKE TWO INTERACTIVE SOFTWRE,"1,134",0.0003,0.0023,TTWO,Equity,Common Stock,Common Stock
+AGILENT TECHNOLOGIES INC,"1,132",0.0003,0.002,A,Equity,Common Stock,Common Stock
+TD SYNNEX CORP,"1,130",0.0003,0.0079,SNX,Equity,Common Stock,Common Stock
+NRG ENERGY INC,"1,130",0.0003,0.0044,NRG,Equity,Common Stock,Common Stock
+VEEVA SYSTEMS INC CLASS A,"1,128",0.0003,0.0022,VEEV,Equity,Common Stock,Common Stock
+EXTRA SPACE STORAGE INC,"1,122",0.0003,0.0024,EXR,Equity,REIT,REIT
+PINTEREST INC  CLASS A,"1,119",0.0003,0.0044,PINS,Equity,Common Stock,Common Stock
+GAMING AND LEISURE PROPERTIE,"1,117",0.0003,0.0057,GLPI,Equity,REIT,REIT
+BEONE MEDICINES LTD ADR,"1,110",0.0003,0.0037,ONC,Equity,ADR,Depositary Receipt
+GENERAL MILLS INC,"1,104",0.0003,0.0022,GIS,Equity,Common Stock,Common Stock
+GARMIN LTD,"1,100",0.0003,0.0019,GRMN,Equity,Common Stock,Common Stock
+M & T BANK CORP,"1,095",0.0003,0.0025,MTB,Equity,Common Stock,Common Stock
+EQUITABLE HOLDINGS INC,"1,079",0.0003,0.0051,EQH,Equity,Common Stock,Common Stock
+NOMURA HOLDINGS INC,"1,077",0.0003,0.0039,NMR,Equity,ADR,Depositary Receipt
+REINSURANCE GROUP OF AMERICA,"1,076",0.0003,0.0052,RGA,Equity,Common Stock,Common Stock
+MONSTER BEVERAGE CORP,"1,072",0.0003,0.0014,MNST,Equity,Common Stock,Common Stock
+GEN DIGITAL INC,"1,069",0.0003,0.0043,GEN,Equity,Common Stock,Common Stock
+PURE STORAGE INC   CLASS A,"1,065",0.0003,0.0036,PSTG,Equity,Common Stock,Common Stock
+PERMIAN RESOURCES CORP,"1,057",0.0003,0.0071,PR,Equity,Common Stock,Common Stock
+MODERNA INC,"1,050",0.0002,0.0044,MRNA,Equity,Common Stock,Common Stock
+WESTERN DIGITAL CORP,"1,045",0.0002,0.0034,WDC,Equity,Common Stock,Common Stock
+MONOLITHIC POWER SYSTEMS INC,"1,043",0.0002,0.0025,MPWR,Equity,Common Stock,Common Stock
+ENPHASE ENERGY INC,"1,029",0.0002,0.0078,ENPH,Equity,Common Stock,Common Stock
+UNITED PARKS & RESORTS INC,"1,028",0.0002,0.0226,PRKS,Equity,Common Stock,Common Stock
+CITIZENS FINANCIAL GROUP,"1,009",0.0002,0.0036,CFG,Equity,Common Stock,Common Stock
+XCEL ENERGY INC,"1,008",0.0002,0.0018,XEL,Equity,Common Stock,Common Stock
+SNAP ON INC,"1,006",0.0002,0.0039,SNA,Equity,Common Stock,Common Stock
+RIVIAN AUTOMOTIVE INC A,"1,005",0.0002,0.0045,RIVN,Equity,Common Stock,Common Stock
+BROWN & BROWN INC,"1,005",0.0002,0.0021,BRO,Equity,Common Stock,Common Stock
+FLUTTER ENTERTAINMENT PLC DI,995,0.0002,0.0015,FLUT,Equity,Common Stock,Common Stock
+XYLEM INC,992,0.0002,0.0024,XYL,Equity,Common Stock,Common Stock
+LEIDOS HOLDINGS INC,992,0.0002,0.0036,LDOS,Equity,Common Stock,Common Stock
+PUBLIC SERVICE ENTERPRISE GP,986,0.0002,0.0016,PEG,Equity,Common Stock,Common Stock
+EQUIFAX INC,977,0.0002,0.0021,EFX,Equity,Common Stock,Common Stock
+OCCIDENTAL PETROLEUM CORP,973,0.0002,0.0014,OXY,Equity,Common Stock,Common Stock
+CBOE GLOBAL MARKETS INC,964,0.0002,0.0032,CBOE,Equity,Common Stock,Common Stock
+EXPEDIA GROUP INC,951,0.0002,0.0029,EXPE,Equity,Common Stock,Common Stock
+EQUITY RESIDENTIAL,945,0.0002,0.0024,EQR,Equity,REIT,REIT
+FORTIVE CORP,945,0.0002,0.0025,FTV,Equity,Common Stock,Common Stock
+VALE SA,942,0.0002,0.0016,VALE,Equity,ADR,Depositary Receipt
+FACTSET RESEARCH SYSTEMS INC,926,0.0002,0.0035,FDS,Equity,Common Stock,Common Stock
+ANGLOGOLD ASHANTI PLC,922,0.0002,0.0054,AU,Equity,Common Stock,Common Stock
+SUN LIFE FINANCIAL INC,903,0.0002,0.0018,SLF,Equity,Common Stock,Common Stock
+FLEX LTD,893,0.0002,0.0042,FLEX,Equity,Common Stock,Common Stock
+VICI PROPERTIES INC,888,0.0002,0.002,VICI,Equity,REIT,REIT
+GE HEALTHCARE TECHNOLOGY,888,0.0002,0.0017,GEHC,Equity,Common Stock,Common Stock
+EDISON INTERNATIONAL,887,0.0002,0.002,EIX,Equity,Common Stock,Common Stock
+ORANGE,876,0.0002,0.0022,OBT,Equity,Common Stock,Common Stock
+VODAFONE GROUP PLC,864,0.0002,0.0028,VOD,Equity,ADR,Depositary Receipt
+KEYSIGHT TECHNOLOGIES IN,862,0.0002,0.0021,KEYS,Equity,Common Stock,Common Stock
+DUN & BRADSTREET HOLDINGS IN,859,0.0002,0.0105,DNB,Equity,Common Stock,Common Stock
+SS&C TECHNOLOGIES HOLDINGS,855,0.0002,0.0031,SSNC,Equity,Common Stock,Common Stock
+FIFTH THIRD BANCORP,853,0.0002,0.0021,FITB,Equity,Common Stock,Common Stock
+OTIS WORLDWIDE CORP,852,0.0002,0.0016,OTIS,Equity,Common Stock,Common Stock
+INSULET CORP,850,0.0002,0.0031,PODD,Equity,Common Stock,Common Stock
+EXPAND ENERGY CORP,849,0.0002,0.0024,EXE,Equity,Common Stock,Common Stock
+KEYCORP,849,0.0002,0.0031,KEY,Equity,Common Stock,Common Stock
+NUCOR CORP,847,0.0002,0.0021,NUE,Equity,Common Stock,Common Stock
+ALNYLAM PHARMACEUTICALS INC,845,0.0002,0.0019,ALNY,Equity,Common Stock,Common Stock
+TRADEWEB MARKETS INC CLASS A,843,0.0002,0.0038,TW,Equity,Common Stock,Common Stock
+INVESCO LTD,842,0.0002,0.0073,IVZ,Equity,Common Stock,Common Stock
+NOKIA OYJ,839,0.0002,0.0024,NOK,Equity,ADR,Depositary Receipt
+STERIS PLC,838,0.0002,0.0028,STE,Equity,Common Stock,Common Stock
+ARCHER DANIELS MIDLAND CO,826,0.0002,0.0023,ADM,Equity,Common Stock,Common Stock
+DROPBOX INC CLASS A,822,0.0002,0.0091,DBX,Equity,Common Stock,Common Stock
+FRANKLIN RESOURCES INC,822,0.0002,0.0052,BEN,Equity,Common Stock,Common Stock
+ERICSSON (LM) TEL SP ADR,821,0.0002,0.0022,ERIC,Equity,ADR,Depositary Receipt
+INTERACTIVE BROKERS GRO CL A,805,0.0002,0.0007,IBKR,Equity,Common Stock,Common Stock
+DEVON ENERGY CORP,803,0.0002,0.0026,DVN,Equity,Common Stock,Common Stock
+EVEREST GROUP LTD,796,0.0002,0.0035,EG,Equity,Common Stock,Common Stock
+FORTIS INC,792,0.0002,0.0026,FTS,Equity,Common Stock,Common Stock
+EQT CORP,792,0.0002,0.002,EQT,Equity,Common Stock,Common Stock
+UNILEVER PLC,792,0.0002,0.0004,UL,Equity,ADR,Depositary Receipt
+AVALONBAY COMMUNITIES INC,790,0.0002,0.0017,AVB,Equity,REIT,REIT
+TAPESTRY INC,786,0.0002,0.0039,TPR,Equity,Common Stock,Common Stock
+WARNER MUSIC GROUP CORP CL A,784,0.0002,0.0118,WMG,Equity,Common Stock,Common Stock
+CENTERPOINT ENERGY INC,773,0.0002,0.0025,CNP,Equity,Common Stock,Common Stock
+DOCUSIGN INC,763,0.0002,0.0029,DOCU,Equity,Common Stock,Common Stock
+INGERSOLL RAND INC,762,0.0002,0.0014,IR,Equity,Common Stock,Common Stock
+VALE SA SP ADR,759,0.0002,0.0013,VALE,Equity,ADR,Depositary Receipt
+WR BERKLEY CORP,757,0.0002,0.0023,WRB,Equity,Common Stock,Common Stock
+IMPERIAL OIL LTD,756,0.0002,0.0016,IMO,Equity,Common Stock,Common Stock
+LOGITECH INTERNATIONAL REG,752,0.0002,0.0037,LOGI,Equity,Common Stock,Common Stock
+BUILDERS FIRSTSOURCE INC,751,0.0002,0.0032,BLDR,Equity,Common Stock,Common Stock
+LKQ CORP,744,0.0002,0.0053,LKQ,Equity,Common Stock,Common Stock
+CENOVUS ENERGY INC,744,0.0002,0.0018,CVE,Equity,Common Stock,Common Stock
+TEXAS PACIFIC LAND CORP,742,0.0002,0.002,TPL,Equity,Common Stock,Common Stock
+CF INDUSTRIES HOLDINGS INC,742,0.0002,0.0037,CF,Equity,Common Stock,Common Stock
+ZILLOW GROUP INC   C,734,0.0002,0.0037,Z,Equity,Common Stock,Common Stock
+ARAMARK,733,0.0002,0.0051,ARMK,Equity,Common Stock,Common Stock
+WOODSIDE ENERGY GROUP LTD,729,0.0002,0.0017,WDS,Equity,ADR,Depositary Receipt
+ARGENX SE,725,0.0002,0.0013,ARGX,Equity,ADR,Depositary Receipt
+HOLOGIC INC,723,0.0002,0.0031,HOLX,Equity,Common Stock,Common Stock
+SMURFIT WESTROCK PLC,721,0.0002,0.0017,SW,Equity,Common Stock,Common Stock
+CAMECO CORP,713,0.0002,0.0022,CCJ,Equity,Common Stock,Common Stock
+SMITH & NEPHEW PLC,707,0.0002,0.0044,SNN,Equity,ADR,Depositary Receipt
+NUTRIEN LTD,705,0.0002,0.0022,NTR,Equity,Common Stock,Common Stock
+DUPONT DE NEMOURS INC,705,0.0002,0.0015,DD,Equity,Common Stock,Common Stock
+TERADYNE INC,705,0.0002,0.0024,TER,Equity,Common Stock,Common Stock
+C.H. ROBINSON WORLDWIDE INC,701,0.0002,0.0039,CHRW,Equity,Common Stock,Common Stock
+HUNTINGTON BANCSHARES INC,698,0.0002,0.002,HBAN,Equity,Common Stock,Common Stock
+FIRST SOLAR INC,698,0.0002,0.0025,FSLR,Equity,Common Stock,Common Stock
+TYLER TECHNOLOGIES INC,688,0.0002,0.0019,TYL,Equity,Common Stock,Common Stock
+FRANCO NEVADA CORP,685,0.0002,0.0021,FNV,Equity,Common Stock,Common Stock
+TRACTOR SUPPLY COMPANY,683,0.0002,0.0017,TSCO,Equity,Common Stock,Common Stock
+BURLINGTON STORES INC,682,0.0002,0.0026,BURL,Equity,Common Stock,Common Stock
+PEMBINA PIPELINE CORP,676,0.0002,0.0021,PBA,Equity,Common Stock,Common Stock
+WEYERHAEUSER CO,675,0.0002,0.0022,WY,Equity,REIT,REIT
+AKAMAI TECHNOLOGIES INC,672,0.0002,0.0033,AKAM,Equity,Common Stock,Common Stock
+LEAR CORP,663,0.0002,0.0089,LEA,Equity,Common Stock,Common Stock
+FOMENTO ECONOMICO MEX SP ADR,662,0.0002,0.0025,FMX,Equity,ADR,Depositary Receipt
+CONAGRA BRANDS INC,661,0.0002,0.0034,CAG,Equity,Common Stock,Common Stock
+STANLEY BLACK & DECKER INC,660,0.0002,0.0036,SWK,Equity,Common Stock,Common Stock
+TELEDYNE TECHNOLOGIES INC,659,0.0002,0.0021,TDY,Equity,Common Stock,Common Stock
+PTC INC,656,0.0002,0.002,PTC,Equity,Common Stock,Common Stock
+SUPER MICRO COMPUTER INC,655,0.0002,0.0024,SMCI,Equity,Common Stock,Common Stock
+FIRSTENERGY CORP,655,0.0002,0.0019,FE,Equity,Common Stock,Common Stock
+FRESHPET INC,652,0.0002,0.0061,FRPT,Equity,Common Stock,Common Stock
+FIRST CITIZENS BCSHS   CL A,651,0.0002,0.0017,FCNCA,Equity,Common Stock,Common Stock
+DARLING INGREDIENTS INC,651,0.0002,0.0083,DAR,Equity,Common Stock,Common Stock
+UNIVERSAL HEALTH SERVICES B,650,0.0002,0.0043,UHS,Equity,Common Stock,Common Stock
+IRON MOUNTAIN INC,649,0.0002,0.0014,IRM,Equity,REIT,REIT
+WARNER BROS DISCOVERY INC,649,0.0002,0.0017,WBD,Equity,Common Stock,Common Stock
+COTERRA ENERGY INC,648,0.0002,0.0023,CTRA,Equity,Common Stock,Common Stock
+DOW INC,639,0.0002,0.0015,DOW,Equity,Common Stock,Common Stock
+GLOBAL PAYMENTS INC,638,0.0002,0.0016,GPN,Equity,Common Stock,Common Stock
+CARLISLE COS INC,638,0.0002,0.0027,CSL,Equity,Common Stock,Common Stock
+ESSEX PROPERTY TRUST INC,638,0.0002,0.0024,ESS,Equity,REIT,REIT
+VERISIGN INC,637,0.0002,0.0022,VRSN,Equity,Common Stock,Common Stock
+PACKAGING CORP OF AMERICA,637,0.0002,0.0021,PKG,Equity,Common Stock,Common Stock
+RAYMOND JAMES FINANCIAL INC,636,0.0002,0.0014,RJF,Equity,Common Stock,Common Stock
+ZEBRA TECHNOLOGIES CORP CL A,635,0.0002,0.0022,ZBRA,Equity,Common Stock,Common Stock
+MOLINA HEALTHCARE INC,635,0.0002,0.0027,MOH,Equity,Common Stock,Common Stock
+BIOGEN INC,626,0.0001,0.0019,BIIB,Equity,Common Stock,Common Stock
+FIDELITY NATIONAL FINANCIAL,626,0.0001,0.0028,FNF,Equity,Common Stock,Common Stock
+BAXTER INTERNATIONAL INC,622,0.0001,0.0028,BAX,Equity,Common Stock,Common Stock
+CHURCH & DWIGHT CO INC,619,0.0001,0.0016,CHD,Equity,Common Stock,Common Stock
+REGAL REXNORD CORP,619,0.0001,0.0041,RRX,Equity,Common Stock,Common Stock
+THOMSON REUTERS CORP,613,0.0001,0.0006,TRI,Equity,Common Stock,Common Stock
+MANHATTAN ASSOCIATES INC,610,0.0001,0.0025,MANH,Equity,Common Stock,Common Stock
+CINCINNATI FINANCIAL CORP,605,0.0001,0.0018,CINF,Equity,Common Stock,Common Stock
+MONGODB INC,605,0.0001,0.0022,MDB,Equity,Common Stock,Common Stock
+KONINKLIJKE PHILIPS NV,604,0.0001,0.0017,PHG,Equity,NY Reg Shrs,Depositary Receipt
+TEXTRON INC,604,0.0001,0.003,TXT,Equity,Common Stock,Common Stock
+GFL ENVIRONMENTAL INC SUB VT,602,0.0001,0.0026,GFL,Equity,Common Stock,Common Stock
+WHEATON PRECIOUS METALS CORP,598,0.0001,0.0016,WPM,Equity,Common Stock,Common Stock
+DTE ENERGY COMPANY,590,0.0001,0.0016,DTE,Equity,Common Stock,Common Stock
+BROADRIDGE FINANCIAL SOLUTIO,589,0.0001,0.0015,BR,Equity,Common Stock,Common Stock
+COCA COLA EUROPACIFIC PARTNE,588,0.0001,0.0011,CCEP,Equity,Common Stock,Common Stock
+ALEXANDRIA REAL ESTATE EQUIT,588,0.0001,0.0024,ARE,Equity,REIT,REIT
+DOVER CORP,586,0.0001,0.0016,DOV,Equity,Common Stock,Common Stock
+VERALTO CORP,585,0.0001,0.0016,VLTO,Equity,Common Stock,Common Stock
+TELEFONICA SA,584,0.0001,0.0017,TEF,Equity,ADR,Depositary Receipt
+VULCAN MATERIALS CO,583,0.0001,0.0012,VMC,Equity,Common Stock,Common Stock
+GUIDEWIRE SOFTWARE INC,582,0.0001,0.0028,GWRE,Equity,Common Stock,Common Stock
+ICON PLC,582,0.0001,0.0024,ICLR,Equity,Common Stock,Common Stock
+STEEL DYNAMICS INC,581,0.0001,0.0023,STLD,Equity,Common Stock,Common Stock
+ZIMMER BIOMET HOLDINGS INC,579,0.0001,0.0019,ZBH,Equity,Common Stock,Common Stock
+FOX CORP CLASS A,570,0.0001,0.0037,FOXA,Equity,Common Stock,Common Stock
+JOBY AVIATION INC,567,0.0001,0.006,JOBY,Equity,Common Stock,Common Stock
+SAP SE SPONSORED ADR,567,0.0001,0.0001,SAP,Equity,ADR,Depositary Receipt
+WHEATON PRECIOUS METALS CORP,566,0.0001,0.0015,WPM,Equity,Common Stock,Common Stock
+CGI INC,566,0.0001,0.0018,GIB,Equity,Common Stock,Common Stock
+CMS ENERGY CORP,563,0.0001,0.0019,CMS,Equity,Common Stock,Common Stock
+KELLANOVA,559,0.0001,0.0014,K,Equity,Common Stock,Common Stock
+TECHNIPFMC PLC,557,0.0001,0.0031,FTI,Equity,Common Stock,Common Stock
+STMICROELECTRONICS NV,555,0.0001,0.0016,STM,Equity,NY Reg Shrs,Depositary Receipt
+BUNGE GLOBAL SA,547,0.0001,0.0024,BG,Equity,Common Stock,Common Stock
+TYSON FOODS INC CL A,546,0.0001,0.0023,TSN,Equity,Common Stock,Common Stock
+RELIANCE INC,546,0.0001,0.0026,RS,Equity,Common Stock,Common Stock
+MARTIN MARIETTA MATERIALS,546,0.0001,0.0012,MLM,Equity,Common Stock,Common Stock
+ZSCALER INC,543,0.0001,0.0013,ZS,Equity,Common Stock,Common Stock
+SYMBOTIC INC,542,0.0001,0.0142,SYM,Equity,Common Stock,Common Stock
+MARKETAXESS HOLDINGS INC,533,0.0001,0.0043,MKTX,Equity,Common Stock,Common Stock
+COMMVAULT SYSTEMS INC,531,0.0001,0.0054,CVLT,Equity,Common Stock,Common Stock
+QUEST DIAGNOSTICS INC,530,0.0001,0.0021,DGX,Equity,Common Stock,Common Stock
+LABCORP HOLDINGS INC,527,0.0001,0.0019,LH,Equity,Common Stock,Common Stock
+SOUTHERN COPPER CORP,527,0.0001,0.0005,SCCO,Equity,Common Stock,Common Stock
+WIX.COM LTD,523,0.0001,0.003,WIX,Equity,Common Stock,Common Stock
+WATSCO INC,522,0.0001,0.0021,WSO,Equity,Common Stock,Common Stock
+ULTA BEAUTY INC,518,0.0001,0.0018,ULTA,Equity,Common Stock,Common Stock
+HYATT HOTELS CORP   CL A,518,0.0001,0.0054,H,Equity,Common Stock,Common Stock
+VAIL RESORTS INC,512,0.0001,0.005,MTN,Equity,Common Stock,Common Stock
+HF SINCLAIR CORP,511,0.0001,0.0053,DINO,Equity,Common Stock,Common Stock
+MARKEL GROUP INC,507,0.0001,0.0016,MKL,Equity,Common Stock,Common Stock
+WEC ENERGY GROUP INC,506,0.0001,0.0011,WEC,Equity,Common Stock,Common Stock
+LIBERTY MEDIA CORP FORMULA C,505,0.0001,0.0017,FWONK,Equity,Tracking Stk,Common Stock
+MCCORMICK & CO NON VTG SHRS,504,0.0001,0.0018,MKC,Equity,Common Stock,Common Stock
+ON HOLDING AG CLASS A,503,0.0001,0.0022,ONON,Equity,Common Stock,Common Stock
+BROOKFIELD ASSET MGMT A,495,0.0001,0.0004,BAM,Equity,Common Stock,Common Stock
+RPM INTERNATIONAL INC,495,0.0001,0.0021,RPM,Equity,Common Stock,Common Stock
+ESTEE LAUDER COMPANIES CL A,495,0.0001,0.0019,EL,Equity,Common Stock,Common Stock
+CORPAY INC,493,0.0001,0.0014,CPAY,Equity,Common Stock,Common Stock
+HEICO CORP CLASS A,492,0.0001,0.0021,HEI-A,Equity,Common Stock,Common Stock
+COOPER COS INC/THE,491,0.0001,0.0018,COO,Equity,Common Stock,Common Stock
+JABIL INC,488,0.0001,0.0021,JBL,Equity,Common Stock,Common Stock
+PPL CORP,486,0.0001,0.0014,PPL,Equity,Common Stock,Common Stock
+VENTAS INC,485,0.0001,0.0012,VTR,Equity,REIT,REIT
+CLOROX COMPANY,485,0.0001,0.0016,CLX,Equity,Common Stock,Common Stock
+GLOBAL E ONLINE LTD,481,0.0001,0.0035,GLBE,Equity,Common Stock,Common Stock
+LAS VEGAS SANDS CORP,478,0.0001,0.0009,LVS,Equity,Common Stock,Common Stock
+PRUDENTIAL PLC,475,0.0001,0.0016,PUK,Equity,ADR,Depositary Receipt
+RESTAURANT BRANDS INTERN,471,0.0001,0.0015,QSR,Equity,Common Stock,Common Stock
+HEICO CORP,468,0.0001,0.0024,HEI,Equity,Common Stock,Common Stock
+ASE TECHNOLOGY HOLDING  ADR,460,0.0001,0.0014,ASX,Equity,ADR,Depositary Receipt
+INTL FLAVORS & FRAGRANCES,455,0.0001,0.0014,IFF,Equity,Common Stock,Common Stock
+JACKSON FINANCIAL INC A,452,0.0001,0.0049,JXN,Equity,Common Stock,Common Stock
+ALBEMARLE CORP,449,0.0001,0.003,ALB,Equity,Common Stock,Common Stock
+HUBBELL INC,449,0.0001,0.0014,HUBB,Equity,Common Stock,Common Stock
+FERROVIAL SE,449,0.0001,0.001,FER,Equity,Common Stock,Common Stock
+PENTAIR PLC,448,0.0001,0.0018,PNR,Equity,Common Stock,Common Stock
+TELKOM INDONESIA PERSERO TBK,447,0.0001,0.0018,TLK,Equity,ADR,Depositary Receipt
+AMEREN CORPORATION,445,0.0001,0.0012,AEE,Equity,Common Stock,Common Stock
+AMERICAN FINANCIAL GROUP INC,441,0.0001,0.0026,AFG,Equity,Common Stock,Common Stock
+BALL CORP,433,0.0001,0.0019,BALL,Equity,Common Stock,Common Stock
+H WORLD GROUP LTD ADR,430,0.0001,0.0029,HTHT,Equity,ADR,Depositary Receipt
+MOLSON COORS BEVERAGE CO   B,421,0.0001,0.0026,TAP,Equity,Common Stock,Common Stock
+PRINCIPAL FINANCIAL GROUP,418,0.0001,0.0016,PFG,Equity,Common Stock,Common Stock
+UNITED MICROELECTRONICS CORP,417,0.0001,0.0017,UMC,Equity,ADR,Depositary Receipt
+NETEASE INC ADR,414,0.0001,0.0005,NTES,Equity,ADR,Depositary Receipt
+INVITATION HOMES INC,414,0.0001,0.0014,INVH,Equity,REIT,REIT
+PETROLEO BRASILEIRO SPON ADR,412,0.0001,0.0006,PBR,Equity,ADR,Depositary Receipt
+INTERNATIONAL PAPER CO,410,0.0001,0.001,IP,Equity,Common Stock,Common Stock
+ATMOS ENERGY CORP,409,0.0001,0.0013,ATO,Equity,Common Stock,Common Stock
+DRAFTKINGS INC CL A,408,0.0001,0.0015,DKNG,Equity,Common Stock,Common Stock
+PLANET FITNESS INC   CL A,408,0.0001,0.0034,PLNT,Equity,Common Stock,Common Stock
+ITAU UNIBANCO H SPON PRF ADR,408,0.0001,0.0011,ITUB,Equity,ADR,Depositary Receipt
+GLOBANT SA,408,0.0001,0.0029,GLOB,Equity,Common Stock,Common Stock
+EVERSOURCE ENERGY,406,0.0001,0.0013,ES,Equity,Common Stock,Common Stock
+RED ROCK RESORTS INC CLASS A,405,0.0001,0.0099,RRR,Equity,Common Stock,Common Stock
+INGREDION INC,405,0.0001,0.0031,INGR,Equity,Common Stock,Common Stock
+COREBRIDGE FINANCIAL INC,403,0.0001,0.0017,CRBG,Equity,Common Stock,Common Stock
+BWX TECHNOLOGIES INC,403,0.0001,0.0027,BWXT,Equity,Common Stock,Common Stock
+CHUNGHWA TELECOM CO LTD,401,0.0001,0.0009,CHT,Equity,ADR,Depositary Receipt
+UNITED THERAPEUTICS CORP,399,0.0001,0.0017,UTHR,Equity,Common Stock,Common Stock
+STRATEGIC EDUCATION INC,398,0.0001,0.012,STRA,Equity,Common Stock,Common Stock
+CRH PLC,397,0.0001,0.0004,CRH,Equity,Common Stock,Common Stock
+ALIGN TECHNOLOGY INC,393,0.0001,0.0018,ALGN,Equity,Common Stock,Common Stock
+CURTISS WRIGHT CORP,393,0.0001,0.002,CW,Equity,Common Stock,Common Stock
+BERKSHIRE HATHAWAY INC CL A,390,0.0001,0.0001,BRK-A,Equity,Common Stock,Common Stock
+BOEING CO/THE,381,0.0001,0.0037,BA,Equity,Common Stock,Common Stock
+TECK RESOURCES LTD CLS B,381,0.0001,0.0013,TECK,Equity,Common Stock,Common Stock
+GENUINE PARTS CO,381,0.0001,0.0016,GPC,Equity,Common Stock,Common Stock
+FORTUNE BRANDS INNOVATIONS I,379,0.0001,0.0031,FBIN,Equity,Common Stock,Common Stock
+KIMCO REALTY CORP,377,0.0001,0.0016,KIM,Equity,REIT,REIT
+MGIC INVESTMENT CORP,377,0.0001,0.0046,MTG,Equity,Common Stock,Common Stock
+F5 INC,376,0.0001,0.0018,FFIV,Equity,Common Stock,Common Stock
+AFFILIATED MANAGERS GROUP,372,0.0001,0.0048,AMG,Equity,Common Stock,Common Stock
+AMCOR PLC,368,0.0001,0.0012,AMCR,Equity,Common Stock,Common Stock
+KE HOLDINGS INC ADR,367,0.0001,0.0012,BEKE,Equity,ADR,Depositary Receipt
+WINGSTOP INC,363,0.0001,0.0031,WING,Equity,Common Stock,Common Stock
+NISOURCE INC,362,0.0001,0.0014,NI,Equity,Common Stock,Common Stock
+VIRTU FINANCIAL INC CLASS A,360,0.0001,0.008,VIRT,Equity,Common Stock,Common Stock
+TWILIO INC   A,358,0.0001,0.0015,TWLO,Equity,Common Stock,Common Stock
+SUN COMMUNITIES INC,355,0.0001,0.0015,SUI,Equity,REIT,REIT
+ACUITY INC,353,0.0001,0.0027,AYI,Equity,Common Stock,Common Stock
+NOV INC,353,0.0001,0.0044,NOV,Equity,Common Stock,Common Stock
+AMBEV SA,348,0.0001,0.0008,ABEV,Equity,ADR,Depositary Receipt
+KYNDRYL HOLDINGS INC,348,0.0001,0.003,KD,Equity,Common Stock,Common Stock
+OGE ENERGY CORP,345,0.0001,0.0028,OGE,Equity,Common Stock,Common Stock
+HEALTHPEAK PROPERTIES INC,340,0.0001,0.0016,DOC,Equity,REIT,REIT
+AVERY DENNISON CORP,339,0.0001,0.0016,AVY,Equity,Common Stock,Common Stock
+APTARGROUP INC,335,0.0001,0.0022,ATR,Equity,Common Stock,Common Stock
+REDDIT INC CL A,334,0.0001,0.0011,RDDT,Equity,Common Stock,Common Stock
+EXELIXIS INC,334,0.0001,0.0025,EXEL,Equity,Common Stock,Common Stock
+CELESTICA INC,332,0.0001,0.0021,CLS,Equity,Common Stock,Common Stock
+ALLIANT ENERGY CORP,331,0.0001,0.0015,LNT,Equity,Common Stock,Common Stock
+GOLD FIELDS LTD,328,0.0001,0.0019,GFI,Equity,ADR,Depositary Receipt
+CIRRUS LOGIC INC,327,0.0001,0.0044,CRUS,Equity,Common Stock,Common Stock
+CROCS INC,322,0.0001,0.0036,CROX,Equity,Common Stock,Common Stock
+ALCON INC,322,0.0001,0.0005,ALC,Equity,Common Stock,Common Stock
+PERFORMANCE FOOD GROUP CO,315,0.0001,0.0016,PFGC,Equity,Common Stock,Common Stock
+ANGLOGOLD ASHANTI PLC,314,0.0001,0.0019,AU,Equity,Common Stock,Common Stock
+TENCENT MUSIC ENTERTAINM ADR,314,0.0001,0.0026,TME,Equity,ADR,Depositary Receipt
+FLOWSERVE CORP,310,0.0001,0.0028,FLS,Equity,Common Stock,Common Stock
+BANCO BRADESCO ADR,308,0.0001,0.0021,BBD,Equity,ADR,Depositary Receipt
+M/I HOMES INC,305,0.0001,0.0058,MHO,Equity,Common Stock,Common Stock
+WIPRO LTD,298,0.0001,0.0005,WIT,Equity,ADR,Depositary Receipt
+LIGHT & WONDER INC,298,0.0001,0.0028,LNW,Equity,Common Stock,Common Stock
+HDFC BANK LTD ADR,288,0.0001,0.0001,HDB,Equity,ADR,Depositary Receipt
+WESTERN UNION CO,285,0.0001,0.0055,WU,Equity,Common Stock,Common Stock
+SLM CORP,282,0.0001,0.0033,SLM,Equity,Common Stock,Common Stock
+INCYTE CORP,282,0.0001,0.0014,INCY,Equity,Common Stock,Common Stock
+FIGS INC CLASS A,281,0.0001,0.02,FIGS,Equity,Common Stock,Common Stock
+KB HOME,281,0.0001,0.004,KBH,Equity,Common Stock,Common Stock
+BEONE MEDICINES LTD,278,0.0001,0.0009,ONC,Equity,ADR,Depositary Receipt
+RADIAN GROUP INC,275,0.0001,0.0044,RDN,Equity,Common Stock,Common Stock
+AES CORP,270,0.0001,0.002,AES,Equity,Common Stock,Common Stock
+AMBEV SA ADR,270,0.0001,0.0006,ABEV,Equity,ADR,Depositary Receipt
+DAVITA INC,266,0.0001,0.0016,DVA,Equity,Common Stock,Common Stock
+JAZZ PHARMACEUTICALS PLC,258,0.0001,0.0024,JAZZ,Equity,Common Stock,Common Stock
+PVH CORP,257,0.0001,0.0034,PVH,Equity,Common Stock,Common Stock
+NOBLE CORP PLC,253,0.0001,0.0035,NE,Equity,Common Stock,Common Stock
+TREEHOUSE FOODS INC,248,0.0001,0.0095,THS,Equity,Common Stock,Common Stock
+CHEWY INC  CLASS A,248,0.0001,0.0026,CHWY,Equity,Common Stock,Common Stock
+ROYAL GOLD INC,244,0.0001,0.0019,RGLD,Equity,Common Stock,Common Stock
+KANZHUN LTD   ADR,242,0.0001,0.003,BZ,Equity,ADR,Depositary Receipt
+TOLL BROTHERS INC,241,0.0001,0.0013,TOL,Equity,Common Stock,Common Stock
+FIRST INDUSTRIAL REALTY TR,240,0.0001,0.0025,FR,Equity,REIT,REIT
+REPLIGEN CORP,238,0.0001,0.002,RGEN,Equity,Common Stock,Common Stock
+SERVICE CORP INTERNATIONAL,238,0.0001,0.0014,SCI,Equity,Common Stock,Common Stock
+RALPH LAUREN CORP,237,0.0001,0.0018,RL,Equity,Common Stock,Common Stock
+BOOT BARN HOLDINGS INC,231,0.0001,0.0034,BOOT,Equity,Common Stock,Common Stock
+ASSURANT INC,230,0.0001,0.0014,AIZ,Equity,Common Stock,Common Stock
+JM SMUCKER CO/THE,229,0.0001,0.0013,SJM,Equity,Common Stock,Common Stock
+EMBRAER SA,229,0.0001,0.0023,ERJ,Equity,ADR,Depositary Receipt
+MAXIMUS INC,228,0.0001,0.0037,MMS,Equity,Common Stock,Common Stock
+ANTERO RESOURCES CORP,228,0.0001,0.0014,AR,Equity,Common Stock,Common Stock
+CANADIAN NATURAL RESOURCES,227,0.0001,0.0002,CNQ,Equity,Common Stock,Common Stock
+BANCO DE CHILE,227,0.0001,0.0013,BCH,Equity,ADR,Depositary Receipt
+ENERGIZER HOLDINGS INC,227,0.0001,0.0061,ENR,Equity,Common Stock,Common Stock
+TAYLOR MORRISON HOME CORP,218,0.0001,0.0024,TMHC,Equity,Common Stock,Common Stock
+STIFEL FINANCIAL CORP,216,0.0001,0.0013,SF,Equity,Common Stock,Common Stock
+BOISE CASCADE CO,215,0.0001,0.0033,BCC,Equity,Common Stock,Common Stock
+ALLISON TRANSMISSION HOLDING,215,0.0001,0.0016,ALSN,Equity,Common Stock,Common Stock
+HEALTHEQUITY INC,209,0,0.0017,HQY,Equity,Common Stock,Common Stock
+AGCO CORP,208,0,0.002,AGCO,Equity,Common Stock,Common Stock
+KODIAK GAS SERVICES INC,208,0,0.0039,KGS,Equity,Common Stock,Common Stock
+TERNIUM SA SPONSORED ADR,207,0,0.0024,TX,Equity,ADR,Depositary Receipt
+ALLY FINANCIAL INC,205,0,0.0013,ALLY,Equity,Common Stock,Common Stock
+PEGASYSTEMS INC,202,0,0.0009,PEGA,Equity,Common Stock,Common Stock
+BIRKENSTOCK HOLDING PLC,200,0,0.0013,BIRK,Equity,Common Stock,Common Stock
+SYLVAMO CORP,198,0,0.0042,SLVM,Equity,Common Stock,Common Stock
+BENTLEY SYSTEMS INC CLASS B,197,0,0.001,BSY,Equity,Common Stock,Common Stock
+JEFFERIES FINANCIAL GROUP IN,196,0,0.0008,JEF,Equity,Common Stock,Common Stock
+AMDOCS LTD,196,0,0.0014,DOX,Equity,Common Stock,Common Stock
+CEMEX SAB SPONS ADR PART CER,196,0,0.0016,CX,Equity,ADR,Depositary Receipt
+BLUE OWL CAPITAL INC,195,0,0.0009,OWL,Equity,Common Stock,Common Stock
+TERRENO REALTY CORP,194,0,0.0022,TRNO,Equity,REIT,REIT
+IPG PHOTONICS CORP,194,0,0.0043,IPGP,Equity,Common Stock,Common Stock
+SUZANO SA,193,0,0.001,SUZ,Equity,ADR,Depositary Receipt
+EASTGROUP PROPERTIES INC,189,0,0.0015,EGP,Equity,REIT,REIT
+NOVA LTD,188,0,0.0022,NVMI,Equity,Common Stock,Common Stock
+CYTOKINETICS INC,186,0,0.0023,CYTK,Equity,Common Stock,Common Stock
+RITHM CAPITAL CORP,186,0,0.0022,RITM,Equity,REIT,REIT
+KBR INC,186,0,0.0017,KBR,Equity,Common Stock,Common Stock
+DENTSPLY SIRONA INC,185,0,0.0033,XRAY,Equity,Common Stock,Common Stock
+KIRBY CORP,184,0,0.0021,KEX,Equity,Common Stock,Common Stock
+NVENT ELECTRIC PLC,183,0,0.0011,NVT,Equity,Common Stock,Common Stock
+CARPENTER TECHNOLOGY,182,0,0.0015,CRS,Equity,Common Stock,Common Stock
+OVINTIV INC,180,0,0.0012,OVV,Equity,Common Stock,Common Stock
+DUOLINGO,179,0,0.001,DUOL,Equity,Common Stock,Common Stock
+MERIT MEDICAL SYSTEMS INC,178,0,0.0021,MMSI,Equity,Common Stock,Common Stock
+CACI INTERNATIONAL INC  CL A,176,0,0.0013,CACI,Equity,Common Stock,Common Stock
+PROCORE TECHNOLOGIES INC,176,0,0.0011,PCOR,Equity,Common Stock,Common Stock
+GENMAB A/S,176,0,0.0009,GMAB,Equity,ADR,Depositary Receipt
+CROWN HOLDINGS INC,175,0,0.0012,CCK,Equity,Common Stock,Common Stock
+NUTRIEN LTD,175,0,0.0005,NTR,Equity,Common Stock,Common Stock
+NNN REIT INC,174,0,0.0015,NNN,Equity,REIT,REIT
+MAKEMYTRIP LTD,174,0,0.0012,MMYT,Equity,Common Stock,Common Stock
+DYNATRACE INC,174,0,0.0007,DT,Equity,Common Stock,Common Stock
+ARROW ELECTRONICS INC,174,0,0.002,ARW,Equity,Common Stock,Common Stock
+TENET HEALTHCARE CORP,172,0,0.001,THC,Equity,Common Stock,Common Stock
+ASSURED GUARANTY LTD,171,0,0.0026,AGO,Equity,Common Stock,Common Stock
+ARMSTRONG WORLD INDUSTRIES,171,0,0.0019,AWI,Equity,Common Stock,Common Stock
+SMURFIT WESTROCK PLC,170,0,0.0004,SW,Equity,Common Stock,Common Stock
+JANUS HENDERSON GROUP PLC,170,0,0.0017,JHG,Equity,Common Stock,Common Stock
+SEI INVESTMENTS COMPANY,169,0,0.0011,SEIC,Equity,Common Stock,Common Stock
+AVNET INC,168,0,0.0026,AVT,Equity,Common Stock,Common Stock
+CAL MAINE FOODS INC,164,0,0.0022,CALM,Equity,Common Stock,Common Stock
+BRITISH AMERICAN TOB SP ADR,163,0,0.0001,BTI,Equity,ADR,Depositary Receipt
+BOX INC CLASS A,163,0,0.0024,BOX,Equity,Common Stock,Common Stock
+MGM RESORTS INTERNATIONAL,163,0,0.0012,MGM,Equity,Common Stock,Common Stock
+CHART INDUSTRIES INC,162,0,0.0013,GTLS,Equity,Common Stock,Common Stock
+BXP INC,162,0,0.0009,BXP,Equity,REIT,REIT
+CARVANA CO,161,0,0.0004,CVNA,Equity,Common Stock,Common Stock
+WILLSCOT HOLDINGS CORP,161,0,0.0018,WSC,Equity,Common Stock,Common Stock
+PENUMBRA INC,160,0,0.0012,PEN,Equity,Common Stock,Common Stock
+ONTO INNOVATION INC,160,0,0.0013,ONTO,Equity,Common Stock,Common Stock
+TECK RESOURCES LTD CLS B,157,0,0.0005,TECK,Equity,Common Stock,Common Stock
+MACERICH CO/THE,156,0,0.0021,MAC,Equity,REIT,REIT
+VIPSHOP HOLDINGS LTD   ADR,156,0,0.0018,VIPS,Equity,ADR,Depositary Receipt
+AEGON LTD,155,0,0.0011,AEG,Equity,NY Reg Shrs,Depositary Receipt
+AUTOLIV INC,153,0,0.0014,ALV,Equity,Common Stock,Common Stock
+BIO RAD LABORATORIES A,150,0,0.0014,BIO,Equity,Common Stock,Common Stock
+QORVO INC,150,0,0.0016,QRVO,Equity,Common Stock,Common Stock
+RENAISSANCERE HOLDINGS LTD,149,0,0.0008,RNR,Equity,Common Stock,Common Stock
+DOUGLAS EMMETT INC,147,0,0.0032,DEI,Equity,REIT,REIT
+TRIMBLE INC,146,0,0.0006,TRMB,Equity,Common Stock,Common Stock
+HARMONY GOLD MINING CO LTD,146,0,0.002,HMY,Equity,ADR,Depositary Receipt
+SASOL LTD,144,0,0.0035,SSL,Equity,ADR,Depositary Receipt
+GAP INC/THE,144,0,0.0011,GAP,Equity,Common Stock,Common Stock
+YUM CHINA HOLDINGS INC,142,0,0.0005,YUMC,Equity,Common Stock,Common Stock
+CHEMOURS CO/THE,142,0,0.0038,CC,Equity,Common Stock,Common Stock
+TELKOM INDONESIA PERSERO ADR,141,0,0.0006,TLK,Equity,ADR,Depositary Receipt
+OPEN TEXT CORP,140,0,0.0013,OTEX,Equity,Common Stock,Common Stock
+FIRST HORIZON CORP,139,0,0.0009,FHN,Equity,Common Stock,Common Stock
+GILDAN ACTIVEWEAR INC,137,0,0.0013,GIL,Equity,Common Stock,Common Stock
+TEXAS ROADHOUSE INC,136,0,0.0008,TXRH,Equity,Common Stock,Common Stock
+ARM HOLDINGS PLC ADR,136,0,0.0001,ARM,Equity,ADR,Depositary Receipt
+AMKOR TECHNOLOGY INC,134,0,0.0014,AMKR,Equity,Common Stock,Common Stock
+AUTOHOME INC ADR,134,0,0.003,ATHM,Equity,ADR,Depositary Receipt
+NEXSTAR MEDIA GROUP INC,133,0,0.0019,NXST,Equity,Common Stock,Common Stock
+MERITAGE HOMES CORP,131,0,0.0008,MTH,Equity,Common Stock,Common Stock
+ETSY INC,131,0,0.0016,ETSY,Equity,Common Stock,Common Stock
+EQUITY LIFESTYLE PROPERTIES,130,0,0.0007,ELS,Equity,REIT,REIT
+CNH INDUSTRIAL NV,130,0,0.0006,CNH,Equity,Common Stock,Common Stock
+ADT INC,130,0,0.0016,ADT,Equity,Common Stock,Common Stock
+TERADATA CORP,127,0,0.0029,TDC,Equity,Common Stock,Common Stock
+JSC KASPI.KZ ADR,127,0,0.0005,KSPI,Equity,ADR,Depositary Receipt
+XP INC   CLASS A,127,0,0.0017,XP,Equity,Common Stock,Common Stock
+ALBERTSONS COS INC   CLASS A,126,0,0.0008,ACI,Equity,Common Stock,Common Stock
+WARRIOR MET COAL INC,125,0,0.003,HCC,Equity,Common Stock,Common Stock
+RYDER SYSTEM INC,125,0,0.0013,R,Equity,Common Stock,Common Stock
+SHARKNINJA INC,124,0,0.0006,SN,Equity,Common Stock,Common Stock
+ZTO EXPRESS CAYMAN INC,124,0,0.0007,ZTO,Equity,ADR,Depositary Receipt
+SAIA INC,124,0,0.0007,SAIA,Equity,Common Stock,Common Stock
+UFP INDUSTRIES INC,124,0,0.0012,UFPI,Equity,Common Stock,Common Stock
+NEWMARKET CORP,123,0,0.0017,NEU,Equity,Common Stock,Common Stock
+CORCEPT THERAPEUTICS INC,122,0,0.0016,CORT,Equity,Common Stock,Common Stock
+TREX COMPANY INC,119,0,0.0011,TREX,Equity,Common Stock,Common Stock
+TAL EDUCATION GROUP  ADR,118,0,0.0017,TAL,Equity,ADR,Depositary Receipt
+ACADEMY SPORTS & OUTDOORS IN,117,0,0.0021,ASO,Equity,Common Stock,Common Stock
+COCA COLA FEMSA SAB DE CV,117,0,0.0019,KOF,Equity,ADR,Depositary Receipt
+CYBERARK SOFTWARE LTD/ISRAEL,117,0,0.0005,CYBR,Equity,Common Stock,Common Stock
+STAG INDUSTRIAL INC,116,0,0.0013,STAG,Equity,REIT,REIT
+AMERICA MOVIL SAB DE CV,116,0,0.0002,AMX,Equity,ADR,Depositary Receipt
+LIBERTY GLOBAL LTD A,115,0,0.0035,LBTYA,Equity,Common Stock,Common Stock
+OKTA INC,115,0,0.0006,OKTA,Equity,Common Stock,Common Stock
+MAPLEBEAR INC,114,0,0.0007,CART,Equity,Common Stock,Common Stock
+BILIBILI INC SPONSORED ADR,113,0,0.0012,BILI,Equity,ADR,Depositary Receipt
+MUELLER INDUSTRIES INC,112,0,0.0009,MLI,Equity,Common Stock,Common Stock
+CELANESE CORP,111,0,0.001,CE,Equity,Common Stock,Common Stock
+BRIXMOR PROPERTY GROUP INC,110,0,0.0009,BRX,Equity,REIT,REIT
+SOUTHWEST AIRLINES CO,109,0,0.0004,LUV,Equity,Common Stock,Common Stock
+GENPACT LTD,108,0,0.001,G,Equity,Common Stock,Common Stock
+ZTO EXPRESS CAYMAN INC ADR,108,0,0.0006,ZTO,Equity,ADR,Depositary Receipt
+YELP INC,107,0,0.003,YELP,Equity,Common Stock,Common Stock
+IRIDIUM COMMUNICATIONS INC,107,0,0.0023,IRDM,Equity,Common Stock,Common Stock
+ARGENX SE,106,0,0.0002,ARGX,Equity,ADR,Depositary Receipt
+GRUPO AEROPORTUARIO PAC ADR,106,0,0.001,PAC,Equity,ADR,Depositary Receipt
+KINROSS GOLD CORP,104,0,0.0006,KGC,Equity,Common Stock,Common Stock
+GLOBALFOUNDRIES INC,103,0,0.0003,GFS,Equity,Common Stock,Common Stock
+ARCBEST CORP,102,0,0.0032,ARCB,Equity,Common Stock,Common Stock
+BORGWARNER INC,101,0,0.001,BWA,Equity,Common Stock,Common Stock
+ZIONS BANCORP NA,101,0,0.0009,ZION,Equity,Common Stock,Common Stock
+SCIENCE APPLICATIONS INTE,100,0,0.0013,SAIC,Equity,Common Stock,Common Stock
+EPAM SYSTEMS INC,99,0,0.0005,EPAM,Equity,Common Stock,Common Stock
+PARK HOTELS & RESORTS INC,94,0,0.0023,PK,Equity,REIT,REIT
+CHARLES RIVER LABORATORIES,94,0,0.0007,CRL,Equity,Common Stock,Common Stock
+SURGERY PARTNERS INC,94,0,0.0024,SGRY,Equity,Common Stock,Common Stock
+GFL ENVIRONMENTAL INC SUB VT,94,0,0.0004,GFL,Equity,Common Stock,Common Stock
+SHUTTERSTOCK INC,93,0,0.0059,SSTK,Equity,Common Stock,Common Stock
+PHOTRONICS INC,93,0,0.0044,PLAB,Equity,Common Stock,Common Stock
+ARCOSA INC,92,0,0.0013,ACA,Equity,Common Stock,Common Stock
+TELEFONICA BRASIL S.A.,91,0,0.0003,VIV,Equity,ADR,Depositary Receipt
+BROOKFIELD ASSET MGMT A,91,0,0.0001,BAM,Equity,Common Stock,Common Stock
+EASTMAN CHEMICAL CO,91,0,0.0006,EMN,Equity,Common Stock,Common Stock
+SCORPIO TANKERS INC,90,0,0.0025,STNG,Equity,Common Stock,Common Stock
+ASHLAND INC,90,0,0.0019,ASH,Equity,Common Stock,Common Stock
+BANCO SANTANDER CHILE,89,0,0.0007,BSAC,Equity,ADR,Depositary Receipt
+WHIRLPOOL CORP,89,0,0.0009,WHR,Equity,Common Stock,Common Stock
+NATIONAL STORAGE AFFILIATES,88,0,0.0021,NSA,Equity,REIT,REIT
+ASTERA LABS INC,88,0,0.0003,ALAB,Equity,Common Stock,Common Stock
+NATIONAL FUEL GAS CO,87,0,0.0011,NFG,Equity,Common Stock,Common Stock
+TURKCELL ILETISIM HIZMET AS,87,0,0.001,TKC,Equity,ADR,Depositary Receipt
+SENTINELONE INC  CLASS A,87,0,0.0008,S,Equity,Common Stock,Common Stock
+GRAND CANYON EDUCATION INC,85,0,0.0012,LOPE,Equity,Common Stock,Common Stock
+REVVITY INC,85,0,0.0004,RVTY,Equity,Common Stock,Common Stock
+CORE & MAIN INC CLASS A,85,0,0.0006,CNM,Equity,Common Stock,Common Stock
+B2GOLD CORP,85,0,0.0018,BTG,Equity,Common Stock,Common Stock
+WPP PLC,85,0,0.0005,WPP,Equity,ADR,Depositary Receipt
+MATCH GROUP INC,85,0,0.0007,MTCH,Equity,Common Stock,Common Stock
+VICTORY CAPITAL HOLDING   A,83,0,0.0013,VCTR,Equity,Common Stock,Common Stock
+ROGERS COMMUNICATIONS INC B,83,0,0.0004,RCI,Equity,Common Stock,Common Stock
+ORGANON & CO,83,0,0.0015,OGN,Equity,Common Stock,Common Stock
+ARGENX SE  ADR,82,0,0.0001,ARGX,Equity,ADR,Depositary Receipt
+TC ENERGY CORP,82,0,0.0001,TRP,Equity,Common Stock,Common Stock
+LATTICE SEMICONDUCTOR CORP,81,0,0.0007,LSCC,Equity,Common Stock,Common Stock
+CLEAN HARBORS INC,81,0,0.0004,CLH,Equity,Common Stock,Common Stock
+OSHKOSH CORP,81,0,0.0009,OSK,Equity,Common Stock,Common Stock
+PENSKE AUTOMOTIVE GROUP INC,80,0,0.0005,PAG,Equity,Common Stock,Common Stock
+DOXIMITY INC CLASS A,80,0,0.0007,DOCS,Equity,Common Stock,Common Stock
+RLI CORP,79,0,0.0004,RLI,Equity,Common Stock,Common Stock
+UNUM GROUP,77,0,0.0004,UNM,Equity,Common Stock,Common Stock
+UPWORK INC,77,0,0.0024,UPWK,Equity,Common Stock,Common Stock
+COCA COLA FEMSA SAB SP ADR,77,0,0.0013,KOF,Equity,ADR,Depositary Receipt
+BANCO BRADESCO S.A.,77,0,0.0006,BBD,Equity,ADR,Depositary Receipt
+HOST HOTELS & RESORTS INC,77,0,0.0004,HST,Equity,REIT,REIT
+NIO INC ADR,77,0,0.0006,NIO,Equity,ADR,Depositary Receipt
+NUTANIX INC   A,76,0,0.0003,NTNX,Equity,Common Stock,Common Stock
+MANPOWERGROUP INC,76,0,0.0019,MAN,Equity,Common Stock,Common Stock
+BANCO BILBAO VIZCAYA SP ADR,75,0,0.0001,BBVA,Equity,ADR,Depositary Receipt
+EDGEWELL PERSONAL CARE CO,75,0,0.0032,EPC,Equity,Common Stock,Common Stock
+HARLEY DAVIDSON INC,74,0,0.0014,HOG,Equity,Common Stock,Common Stock
+NATIONAL STORAGE REIT,74,0,0.0025,NSA,Equity,REIT,REIT
+APA CORP,72,0,0.0006,APA,Equity,Common Stock,Common Stock
+ALAMOS GOLD INC CLASS A,72,0,0.0006,AGI,Equity,Common Stock,Common Stock
+EVERGY INC,70,0,0.0003,EVRG,Equity,Common Stock,Common Stock
+ADTALEM GLOBAL EDUCATION INC,70,0,0.0015,ATGE,Equity,Common Stock,Common Stock
+TELEFLEX INC,70,0,0.0006,TFX,Equity,Common Stock,Common Stock
+LEGEND BIOTECH CORP ADR,69,0,0.0008,LEGN,Equity,ADR,Depositary Receipt
+AUTONATION INC,69,0,0.0007,AN,Equity,Common Stock,Common Stock
+COHERENT CORP,68,0,0.0003,COHR,Equity,Common Stock,Common Stock
+NOVO NORDISK A/S SPONS ADR,68,0,0,NVO,Equity,ADR,Depositary Receipt
+GXO LOGISTICS INC,68,0,0.0009,GXO,Equity,Common Stock,Common Stock
+SILICON MOTION TECHNOL ADR,68,0,0.0025,SIMO,Equity,ADR,Depositary Receipt
+TENARIS SA,68,0,0.0002,TS,Equity,ADR,Depositary Receipt
+KILROY REALTY CORP,67,0,0.001,KRC,Equity,REIT,REIT
+ESAB CORP,67,0,0.0006,ESAB,Equity,Common Stock,Common Stock
+POPULAR INC,66,0,0.0007,BPOP,Equity,Common Stock,Common Stock
+UNITED MICROELECTRON SP ADR,65,0,0.0003,UMC,Equity,ADR,Depositary Receipt
+CAN IMPERIAL BK OF COMMERCE,64,0,0.0001,CM,Equity,Common Stock,Common Stock
+TIM SA,64,0,0.0008,TIMB,Equity,ADR,Depositary Receipt
+MAGNA INTERNATIONAL INC,64,0,0.0004,MGA,Equity,Common Stock,Common Stock
+ONEMAIN HOLDINGS INC,63,0,0.0007,OMF,Equity,Common Stock,Common Stock
+DAQO NEW ENERGY CORP ADR,63,0,0.0033,DQ,Equity,ADR,Depositary Receipt
+RINGCENTRAL INC CLASS A,63,0,0.0015,RNG,Equity,Common Stock,Common Stock
+BRADY CORPORATION   CL A,63,0,0.0013,BRC,Equity,Common Stock,Common Stock
+SIBANYE STILLWATER LTD,63,0,0.0019,SBSW,Equity,ADR,Depositary Receipt
+WYNN RESORTS LTD,63,0,0.0005,WYNN,Equity,Common Stock,Common Stock
+GRUPO AEROPORTUARIO SUR ADR,62,0,0.0006,ASR,Equity,ADR,Depositary Receipt
+COPA HOLDINGS SA CLASS A,61,0,0.0016,CPA,Equity,Common Stock,Common Stock
+CARLYLE GROUP INC/THE,60,0,0.0002,CG,Equity,Common Stock,Common Stock
+RB GLOBAL INC,60,0,0.0002,RBA,Equity,Common Stock,Common Stock
+GLOBAL SHIP LEASE INC CL A,59,0,0.0052,GSL,Equity,Common Stock,Common Stock
+SOUTH BOW CORP,58,0,0.0008,SOBO,Equity,Common Stock,Common Stock
+QUIMICA Y MINERA CHIL SP ADR,58,0,0.0008,SQM,Equity,ADR,Depositary Receipt
+NCR ATLEOS CORP,57,0,0.0015,NATL,Equity,Common Stock,Common Stock
+AMN HEALTHCARE SERVICES INC,56,0,0.0042,AMN,Equity,Common Stock,Common Stock
+TFI INTERNATIONAL INC,55,0,0.0003,TFII,Equity,Common Stock,Common Stock
+DANAOS CORP,54,0,0.0025,DAC,Equity,Common Stock,Common Stock
+ULTRAPAR PARTICIPACOES SA,54,0,0.0013,UGP,Equity,ADR,Depositary Receipt
+AXCELIS TECHNOLOGIES INC,54,0,0.0016,ACLS,Equity,Common Stock,Common Stock
+GUESS? INC,54,0,0.005,GES,Equity,Common Stock,Common Stock
+BROOKFIELD RENEWABLE CORP,53,0,0.0009,BEPC,Equity,Common Stock,Common Stock
+GRAPHIC PACKAGING HOLDING CO,53,0,0.0004,GPK,Equity,Common Stock,Common Stock
+SALLY BEAUTY HOLDINGS INC,53,0,0.0034,SBH,Equity,Common Stock,Common Stock
+ATKORE INC,52,0,0.0013,ATKR,Equity,Common Stock,Common Stock
+NEXTRACKER INC CL A,52,0,0.0007,NXT,Equity,Common Stock,Common Stock
+SPROUT SOCIAL INC   CLASS A,52,0,0.0022,SPT,Equity,Common Stock,Common Stock
+VARONIS SYSTEMS INC,52,0,0.0007,VRNS,Equity,Common Stock,Common Stock
+ENACT HOLDINGS INC,51,0,0.0007,ACT,Equity,Common Stock,Common Stock
+SNAP INC A,51,0,0.0002,SNAP,Equity,Common Stock,Common Stock
+ADP,51,0,0.0003,ADP,Equity,Common Stock,Common Stock
+HIMAX TECHNOLOGIES INC ADR,51,0,0.0025,HIMX,Equity,ADR,Depositary Receipt
+MATSON INC,51,0,0.0008,MATX,Equity,Common Stock,Common Stock
+INTERFACE INC,50,0,0.0024,TILE,Equity,Common Stock,Common Stock
+LOEWS CORP,50,0,0.0002,L,Equity,Common Stock,Common Stock
+LATAM AIRLINES GROUP SA,50,0,0.0004,LTM,Equity,ADR,Depositary Receipt
+CIA DE MINAS BUENAVENTUR ADR,49,0,0.0011,BVN,Equity,ADR,Depositary Receipt
+ENEL CHILE SA,49,0,0.0008,ENIC,Equity,ADR,Depositary Receipt
+AMERICAN ASSETS TRUST INC,48,0,0.002,AAT,Equity,REIT,REIT
+CENOVUS ENERGY INC,48,0,0.0001,CVE,Equity,Common Stock,Common Stock
+LAUREATE EDUCATION INC,48,0,0.0012,LAUR,Equity,Common Stock,Common Stock
+BARCLAYS PLC SPONS ADR,48,0,0.0001,BCS,Equity,ADR,Depositary Receipt
+MONDAY.COM LTD,47,0,0.0003,MNDY,Equity,Common Stock,Common Stock
+PERRIGO CO PLC,47,0,0.0009,PRGO,Equity,Common Stock,Common Stock
+SOLVENTUM CORP,46,0,0.0003,SOLV,Equity,Common Stock,Common Stock
+STONECO LTD A,45,0,0.0015,STNE,Equity,Common Stock,Common Stock
+NEBIUS GROUP NV,45,0,0.0005,NBIS,Equity,Common Stock,Common Stock
+GROCERY OUTLET HOLDING CORP,43,0,0.0019,GO,Equity,Common Stock,Common Stock
+LINCOLN NATIONAL CORP,43,0,0.0005,LNC,Equity,Common Stock,Common Stock
+QUALYS INC,43,0,0.0006,QLYS,Equity,Common Stock,Common Stock
+GRAB HOLDINGS LTD   CL A,41,0,0.0002,GRAB,Equity,Common Stock,Common Stock
+PLDT INC,41,0,0.0006,PHI,Equity,ADR,Depositary Receipt
+CAMDEN PROPERTY TRUST,41,0,0.0002,CPT,Equity,REIT,REIT
+WYNDHAM HOTELS & RESORTS INC,39,0,0.0003,WH,Equity,Common Stock,Common Stock
+PROSPERITY BANCSHARES INC,39,0,0.0004,PB,Equity,Common Stock,Common Stock
+ALLEGRO MICROSYSTEMS INC,39,0,0.0007,ALGM,Equity,Common Stock,Common Stock
+FULL TRUCK ALLIANCE  SPN ADR,38,0,0.0003,YMM,Equity,ADR,Depositary Receipt
+MASTERBRAND INC,38,0,0.0014,MBC,Equity,Common Stock,Common Stock
+COSAN SA,37,0,0.001,CSAN,Equity,ADR,Depositary Receipt
+GENWORTH FINANCIAL INC,37,0,0.0009,GNW,Equity,Common Stock,Common Stock
+KEMPER CORP,37,0,0.0006,KMPR,Equity,Common Stock,Common Stock
+CAPRI HOLDINGS LTD,36,0,0.001,CPRI,Equity,Common Stock,Common Stock
+STERLING INFRASTRUCTURE INC,36,0,0.0005,STRL,Equity,Common Stock,Common Stock
+CHORD ENERGY CORP,36,0,0.0004,CHRD,Equity,Common Stock,Common Stock
+BELLRING BRANDS INC,35,0,0.0002,BRBR,Equity,Common Stock,Common Stock
+POTLATCHDELTIC CORP,35,0,0.0008,PCH,Equity,REIT,REIT
+GITLAB INC CL A,34,0,0.0003,GTLB,Equity,Common Stock,Common Stock
+ENERSYS,33,0,0.0006,ENS,Equity,Common Stock,Common Stock
+DXC TECHNOLOGY CO,32,0,0.0006,DXC,Equity,Common Stock,Common Stock
+NEWELL BRANDS INC,32,0,0.0005,NWL,Equity,Common Stock,Common Stock
+ADMA BIOLOGICS INC,32,0,0.0005,ADMA,Equity,Common Stock,Common Stock
+ALPHA METALLURGICAL RESOURCE,32,0,0.0008,AMR,Equity,Common Stock,Common Stock
+KLAVIYO INC A,32,0,0.0005,KVYO,Equity,Common Stock,Common Stock
+HUNTSMAN CORP,32,0,0.0007,HUN,Equity,Common Stock,Common Stock
+PRIMO BRANDS CORP,31,0,0.0002,PRMB,Equity,Common Stock,Common Stock
+LAMB WESTON HOLDINGS INC,31,0,0.0002,LW,Equity,Common Stock,Common Stock
+WERNER ENTERPRISES INC,31,0,0.001,WERN,Equity,Common Stock,Common Stock
+CENTURY COMMUNITIES INC,31,0,0.0009,CCS,Equity,Common Stock,Common Stock
+ORASURE TECHNOLOGIES INC,30,0,0.0077,OSUR,Equity,Common Stock,Common Stock
+ZOOMINFO TECHNOLOGIES INC,30,0,0.0006,GTM,Equity,Common Stock,Common Stock
+BOYD GAMING CORP,30,0,0.0004,BYD,Equity,Common Stock,Common Stock
+RIO TINTO PLC SPON ADR,30,0,0,RIO,Equity,ADR,Depositary Receipt
+RUSH STREET INTERACTIVE INC,30,0,0.0015,RSI,Equity,Common Stock,Common Stock
+DOUBLEVERIFY HOLDINGS INC,30,0,0.0006,DV,Equity,Common Stock,Common Stock
+INTERNATIONAL MONEY EXPRESS,29,0,0.0032,IMXI,Equity,Common Stock,Common Stock
+ENCOMPASS HEALTH CORP,29,0,0.0002,EHC,Equity,Common Stock,Common Stock
+AMERICAN WOODMARK CORP,29,0,0.0017,AMWD,Equity,Common Stock,Common Stock
+NEW YORK TIMES CO A,29,0,0.0002,NYT,Equity,Common Stock,Common Stock
+FOX CORP CLASS B,29,0,0.0002,FOX,Equity,Common Stock,Common Stock
+CLEARWAY ENERGY INC A,29,0,0.0023,CWEN-A,Equity,Common Stock,Common Stock
+FORESTAR GROUP INC,28,0,0.0015,FOR,Equity,Common Stock,Common Stock
+MINISO GROUP HOLDING LTD ADR,28,0,0.0003,MNSO,Equity,ADR,Depositary Receipt
+SM ENERGY CO,28,0,0.0004,SM,Equity,Common Stock,Common Stock
+TORO CO,28,0,0.0002,TTC,Equity,Common Stock,Common Stock
+PHINIA INC,28,0,0.001,PHIN,Equity,Common Stock,Common Stock
+MINISO GROUP HOLDING LTD,27,0,0.0002,MNSO,Equity,ADR,Depositary Receipt
+AIR LEASE CORP,27,0,0.0003,AL,Equity,Common Stock,Common Stock
+UL SOLUTIONS INC   CLASS A,26,0,0.0006,ULS,Equity,Common Stock,Common Stock
+ESSENT GROUP LTD,26,0,0.0003,ESNT,Equity,Common Stock,Common Stock
+GLORY LTD,26,0,0.0018,CHR,Equity,Common Stock,Common Stock
+XPENG INC   ADR,26,0,0.0002,XPEV,Equity,ADR,Depositary Receipt
+H&R BLOCK INC,26,0,0.0002,HRB,Equity,Common Stock,Common Stock
+SPDR S&P BIOTECH ETF,26,0,0.0003,XBI,Equity,ETP,Mutual Fund
+TG THERAPEUTICS INC,25,0,0.0004,TGTX,Equity,Common Stock,Common Stock
+CIA SIDERURGICA NACIONAL SA,25,0,0.0009,SID,Equity,ADR,Depositary Receipt
+CONCENTRIX CORP,25,0,0.0006,CNXC,Equity,Common Stock,Common Stock
+TENNANT CO,25,0,0.0011,TNC,Equity,Common Stock,Common Stock
+BIOMARIN PHARMACEUTICAL INC,25,0,0.0001,BMRN,Equity,Common Stock,Common Stock
+CIMPRESS PLC,24,0,0.0009,CMPR,Equity,Common Stock,Common Stock
+INDEPENDENT BANK CORP/MA,24,0,0.0005,INDB,Equity,Common Stock,Common Stock
+TEEKAY TANKERS LTD CLASS A,24,0,0.0014,TNK,Equity,Common Stock,Common Stock
+ROBERT HALF INC,24,0,0.0002,RHI,Equity,Common Stock,Common Stock
+PERELLA WEINBERG PARTNERS,24,0,0.0011,PWP,Equity,Common Stock,Common Stock
+WORTHINGTON STEEL INC,23,0,0.001,WS,Equity,Common Stock,Common Stock
+VISHAY INTERTECHNOLOGY INC,23,0,0.0008,VSH,Equity,Common Stock,Common Stock
+GOODYEAR TIRE & RUBBER CO,23,0,0.0006,GT,Equity,Common Stock,Common Stock
+PAR PACIFIC HOLDINGS INC,23,0,0.0019,PARR,Equity,Common Stock,Common Stock
+SHOALS TECHNOLOGIES GROUP  A,23,0,0.0017,SHLS,Equity,Common Stock,Common Stock
+AVEPOINT INC,23,0,0.0005,AVPT,Equity,Common Stock,Common Stock
+CHESAPEAKE UTILITIES CORP,23,0,0.0005,CPK,Equity,Common Stock,Common Stock
+H.B. FULLER CO.,23,0,0.0004,FUL,Equity,Common Stock,Common Stock
+COLUMBIA BANKING SYSTEM INC,22,0,0.0003,COLB,Equity,Common Stock,Common Stock
+WEBSTER FINANCIAL CORP,22,0,0.0002,WBS,Equity,Common Stock,Common Stock
+KOHLS CORP,22,0,0.001,KSS,Equity,Common Stock,Common Stock
+PIPER SANDLER COS,22,0,0.0003,PIPR,Equity,Common Stock,Common Stock
+BRUNSWICK CORP,22,0,0.0003,BC,Equity,Common Stock,Common Stock
+STRIDE INC,22,0,0.0003,LRN,Equity,Common Stock,Common Stock
+INTER & CO INC   CL A,22,0,0.0011,INTR,Equity,Common Stock,Common Stock
+NICE LTD,22,0,0.0001,NICE,Equity,ADR,Depositary Receipt
+ESSENTIAL UTILITIES INC,22,0,0.0001,WTRG,Equity,Common Stock,Common Stock
+SMITH & NEPHEW PLC  SPON ADR,21,0,0.0001,SNN,Equity,ADR,Depositary Receipt
+ALAMO GROUP INC,21,0,0.0006,ALG,Equity,Common Stock,Common Stock
+XEROX HOLDINGS CORP,21,0,0.0013,XRX,Equity,Common Stock,Common Stock
+SEMTECH CORP,21,0,0.0003,SMTC,Equity,Common Stock,Common Stock
+AGILITY,21,0,0.0007,THY,Equity,ETP,Mutual Fund
+POOL CORP,21,0,0.0001,POOL,Equity,Common Stock,Common Stock
+CENTRAL PACIFIC FINANCIAL CO,21,0,0.0018,CPF,Equity,Common Stock,Common Stock
+NEUROCRINE BIOSCIENCES INC,21,0,0.0001,NBIX,Equity,Common Stock,Common Stock
+FTAI AVIATION LTD,21,0,0.0001,FTAI,Equity,Common Stock,Common Stock
+JACK HENRY & ASSOCIATES INC,20,0,0.0001,JKHY,Equity,Common Stock,Common Stock
+AMERICOLD REALTY TRUST INC,20,0,0.0002,COLD,Equity,REIT,REIT
+SENSIENT TECHNOLOGIES CORP,20,0,0.0005,SXT,Equity,Common Stock,Common Stock
+RYMAN HOSPITALITY PROPERTIES,20,0,0.0002,RHP,Equity,REIT,REIT
+BAIDU INC  SPON ADR,20,0,0.0001,BIDU,Equity,ADR,Depositary Receipt
+SEACOAST BANKING CORP/FL,20,0,0.0006,SBCF,Equity,Common Stock,Common Stock
+WESCO INTERNATIONAL INC,20,0,0.0002,WCC,Equity,Common Stock,Common Stock
+SIMILARWEB LTD,20,0,0.0012,SMWB,Equity,Common Stock,Common Stock
+US FOODS HOLDING CORP,20,0,0.0001,USFD,Equity,Common Stock,Common Stock
+INTERPARFUMS INC,20,0,0.0003,IPAR,Equity,Common Stock,Common Stock
+ROKU INC,20,0,0.0001,ROKU,Equity,Common Stock,Common Stock
+CUSHMAN & WAKEFIELD PLC,20,0,0.0004,CWK,Equity,Common Stock,Common Stock
+FIRST AMERICAN FINANCIAL,20,0,0.0002,FAF,Equity,Common Stock,Common Stock
+TRAVEL   LEISURE CO,20,0,0.0004,TNL,Equity,Common Stock,Common Stock
+CULLEN/FROST BANKERS INC,19,0,0.0002,CFR,Equity,Common Stock,Common Stock
+POWERFLEET INC,19,0,0.0015,AIOT,Equity,Common Stock,Common Stock
+GREEN BRICK PARTNERS INC,19,0,0.0005,GRBK,Equity,Common Stock,Common Stock
+ENSIGN GROUP INC/THE,19,0,0.0002,ENSG,Equity,Common Stock,Common Stock
+ALARM.COM HOLDINGS INC,19,0,0.0004,ALRM,Equity,Common Stock,Common Stock
+CAREDX INC,19,0,0.0011,CDNA,Equity,Common Stock,Common Stock
+FOX FACTORY HOLDING CORP,18,0,0.001,FOXF,Equity,Common Stock,Common Stock
+MORNINGSTAR INC,18,0,0.0001,MORN,Equity,Common Stock,Common Stock
+DIODES INC,18,0,0.0004,DIOD,Equity,Common Stock,Common Stock
+REXFORD INDUSTRIAL REALTY IN,18,0,0.0001,REXR,Equity,REIT,REIT
+QUAKER CHEMICAL CORPORATION,18,0,0.0005,KWR,Equity,Common Stock,Common Stock
+CARGURUS INC,18,0,0.0004,CARG,Equity,Common Stock,Common Stock
+FMC CORP,18,0,0.0002,FMC,Equity,Common Stock,Common Stock
+HUNTINGTON INGALLS INDUSTRIE,18,0,0.0002,HII,Equity,Common Stock,Common Stock
+LIMBACH HOLDINGS INC,18,0,0.0012,LMB,Equity,Common Stock,Common Stock
+PATTERSON UTI ENERGY INC,18,0,0.0004,PTEN,Equity,Common Stock,Common Stock
+GLACIER BANCORP INC,18,0,0.0002,GBCI,Equity,Common Stock,Common Stock
+GREIF INC CL A,18,0,0.0007,GEF,Equity,Common Stock,Common Stock
+NETSTREIT CORP,18,0,0.001,NTST,Equity,REIT,REIT
+ADVANCED DRAINAGE SYSTEMS IN,17,0,0.0001,WMS,Equity,Common Stock,Common Stock
+RADNET INC,17,0,0.0002,RDNT,Equity,Common Stock,Common Stock
+AAR CORP,17,0,0.0005,AIR,Equity,Common Stock,Common Stock
+HOME BANCSHARES INC,17,0,0.0002,HOMB,Equity,Common Stock,Common Stock
+COHEN & STEERS INC,17,0,0.0002,CNS,Equity,Common Stock,Common Stock
+SCANSOURCE INC,17,0,0.0011,SCSC,Equity,Common Stock,Common Stock
+VF CORP,17,0,0.0001,VFC,Equity,Common Stock,Common Stock
+ATRICURE INC,16,0,0.0007,ATRC,Equity,Common Stock,Common Stock
+RYERSON HOLDING CORP,16,0,0.0019,RYI,Equity,Common Stock,Common Stock
+WIPRO LTD ADR,16,0,0,WIT,Equity,ADR,Depositary Receipt
+SONOCO PRODUCTS CO,16,0,0.0002,SON,Equity,Common Stock,Common Stock
+HAMILTON LANE INC CLASS A,16,0,0.0002,HLNE,Equity,Common Stock,Common Stock
+LEMAITRE VASCULAR INC,16,0,0.0005,LMAT,Equity,Common Stock,Common Stock
+MSC INDUSTRIAL DIRECT CO A,16,0,0.0003,MSM,Equity,Common Stock,Common Stock
+MODINE MANUFACTURING CO,16,0,0.0002,MOD,Equity,Common Stock,Common Stock
+GOODRX HOLDINGS INC CLASS A,16,0,0.0023,GDRX,Equity,Common Stock,Common Stock
+IDACORP INC,16,0,0.0002,IDA,Equity,Common Stock,Common Stock
+KINSALE CAPITAL GROUP INC,16,0,0.0001,KNSL,Equity,Common Stock,Common Stock
+HAFNIA LTD,16,0,0.0004,HAFN,Equity,Common Stock,Common Stock
+ROBINHOOD MARKETS INC   A,16,0,0,HOOD,Equity,Common Stock,Common Stock
+CECO ENVIRONMENTAL CORP,15,0,0.001,CECO,Equity,Common Stock,Common Stock
+HELLO GROUP INC  SPN ADR,15,0,0.0011,MOMO,Equity,ADR,Depositary Receipt
+SPROUTS FARMERS MARKET INC,15,0,0.0001,SFM,Equity,Common Stock,Common Stock
+KALTURA INC,15,0,0.0031,KLTR,Equity,Common Stock,Common Stock
+NATERA INC,15,0,0,NTRA,Equity,Common Stock,Common Stock
+ULTRAGENYX PHARMACEUTICAL IN,15,0,0.0003,RARE,Equity,Common Stock,Common Stock
+SONY GROUP CORP   SP ADR,15,0,0,SONY,Equity,ADR,Depositary Receipt
+CRITEO SA SPON ADR,15,0,0.0005,CRTO,Equity,ADR,Depositary Receipt
+MAGNERA CORP,15,0,0.0016,MAGN,Equity,Common Stock,Common Stock
+VALMONT INDUSTRIES,15,0,0.0002,VMI,Equity,Common Stock,Common Stock
+ENOVIS CORP,15,0,0.0004,ENOV,Equity,Common Stock,Common Stock
+HEALTHCARE REALTY TRUST INC,15,0,0.0002,HR,Equity,REIT,REIT
+STANDEX INTERNATIONAL CORP,15,0,0.0004,SXI,Equity,Common Stock,Common Stock
+LANDSTAR SYSTEM INC,15,0,0.0002,LSTR,Equity,Common Stock,Common Stock
+SCHNEIDER NATIONAL INC CL B,15,0,0.0004,SNDR,Equity,Common Stock,Common Stock
+CRA INTERNATIONAL INC,15,0,0.0008,CRAI,Equity,Common Stock,Common Stock
+WINTRUST FINANCIAL CORP,14,0,0.0001,WTFC,Equity,Common Stock,Common Stock
+NPK INTERNATIONAL INC,14,0,0.0015,NPKI,Equity,Common Stock,Common Stock
+CHURCHILL DOWNS INC,14,0,0.0001,CHDN,Equity,Common Stock,Common Stock
+TETRA TECH INC,14,0,0.0001,TTEK,Equity,Common Stock,Common Stock
+SEALED AIR CORP,14,0,0.0002,SEE,Equity,Common Stock,Common Stock
+DELUXE CORP,14,0,0.001,DLX,Equity,Common Stock,Common Stock
+MATADOR RESOURCES CO,14,0,0.0001,MTDR,Equity,Common Stock,Common Stock
+CALAVO GROWERS INC,14,0,0.0021,CVGW,Equity,Common Stock,Common Stock
+THOR INDUSTRIES INC,14,0,0.0002,THO,Equity,Common Stock,Common Stock
+BW LPG LTD,14,0,0.0005,BWLP,Equity,Common Stock,Common Stock
+FRESENIUS MEDICAL CARE AG,14,0,0.0001,FMS,Equity,ADR,Depositary Receipt
+SKYWARD SPECIALTY INSURANCE,14,0,0.0005,SKWD,Equity,Common Stock,Common Stock
+NORTHEAST BANK,14,0,0.0012,NBN,Equity,Common Stock,Common Stock
+LIGAND PHARMACEUTICALS,14,0,0.0004,LGND,Equity,Common Stock,Common Stock
+UIPATH INC   CLASS A,13,0,0.0002,PATH,Equity,Common Stock,Common Stock
+HA SUSTAINABLE INFRASTRUCTUR,13,0,0.0003,HASI,Equity,Common Stock,Common Stock
+ARGAN INC,13,0,0.0005,AGX,Equity,Common Stock,Common Stock
+AGREE REALTY CORP,13,0,0.0001,ADC,Equity,REIT,REIT
+COMFORT SYSTEMS USA INC,13,0,0.0001,FIX,Equity,Common Stock,Common Stock
+DORIAN LPG LTD,13,0,0.0009,LPG,Equity,Common Stock,Common Stock
+LUMENTUM HOLDINGS INC,13,0,0.0002,LITE,Equity,Common Stock,Common Stock
+GENIUS SPORTS LTD,13,0,0.0004,GENI,Equity,Common Stock,Common Stock
+BROOKFIELD INFRASTRUCTURE A,13,0,0.0002,BIPC,Equity,Common Stock,Common Stock
+PORTLAND GENERAL ELECTRIC CO,13,0,0.0002,POR,Equity,Common Stock,Common Stock
+NATURAL GAS SERVICES GROUP,13,0,0.0026,NGS,Equity,Common Stock,Common Stock
+CUBESMART,13,0,0.0001,CUBE,Equity,REIT,REIT
+LINCOLN EDUCATIONAL SERVICES,13,0,0.0017,LINC,Equity,Common Stock,Common Stock
+STEPAN CO,13,0,0.0006,SCL,Equity,Common Stock,Common Stock
+STAR BULK CARRIERS CORP,13,0,0.0005,SBLK,Equity,Common Stock,Common Stock
+CELLEBRITE DI LTD,13,0,0.0002,CLBT,Equity,Common Stock,Common Stock
+INVESTAR HOLDING CORP,12,0,0.0039,ISTR,Equity,Common Stock,Common Stock
+TOWER SEMICONDUCTOR LTD,12,0,0.0001,TSEM,Equity,Common Stock,Common Stock
+TOAST INC CLASS A,12,0,0,TOST,Equity,Common Stock,Common Stock
+AMALGAMATED FINANCIAL CORP,12,0,0.0008,AMAL,Equity,Common Stock,Common Stock
+BLEND LABS INC A,12,0,0.0008,BLND,Equity,Common Stock,Common Stock
+MEDPACE HOLDINGS INC,12,0,0.0001,MEDP,Equity,Common Stock,Common Stock
+H2O AMERICA,12,0,0.0005,HTO,Equity,Common Stock,Common Stock
+POWER INTEGRATIONS INC,12,0,0.0002,POWI,Equity,Common Stock,Common Stock
+LITTELFUSE INC,12,0,0.0001,LFUS,Equity,Common Stock,Common Stock
+HANOVER INSURANCE GROUP INC/,12,0,0.0001,THG,Equity,Common Stock,Common Stock
+CHEMED CORP,12,0,0.0001,CHE,Equity,Common Stock,Common Stock
+KULICKE & SOFFA INDUSTRIES,12,0,0.0003,KLIC,Equity,Common Stock,Common Stock
+MAREX GROUP PLC,12,0,0.0004,MRX,Equity,Common Stock,Common Stock
+MUELLER WATER PRODUCTS INC A,12,0,0.0002,MWA,Equity,Common Stock,Common Stock
+MEDIAALPHA INC CLASS A,12,0,0.0013,MAX,Equity,Common Stock,Common Stock
+SWEETGREEN INC   CLASS A,12,0,0.0002,SG,Equity,Common Stock,Common Stock
+NORDSON CORP,12,0,0.0001,NDSN,Equity,Common Stock,Common Stock
+BGC GROUP INC A,11,0,0.0002,BGC,Equity,Common Stock,Common Stock
+JOYY INC ADR,11,0,0.0005,JOYY,Equity,ADR,Depositary Receipt
+ALKAMI TECHNOLOGY INC,11,0,0.0002,ALKT,Equity,Common Stock,Common Stock
+ARDMORE SHIPPING CORP,11,0,0.0015,ASC,Equity,Common Stock,Common Stock
+TOPBUILD CORP,11,0,0.0001,BLD,Equity,Common Stock,Common Stock
+PRIMERICA INC,11,0,0.0001,PRI,Equity,Common Stock,Common Stock
+VAALCO ENERGY INC,11,0,0.0017,EGY,Equity,Common Stock,Common Stock
+BREAD FINANCIAL HOLDINGS INC,11,0,0.0003,BFH,Equity,Common Stock,Common Stock
+HEXCEL CORP,11,0,0.0001,HXL,Equity,Common Stock,Common Stock
+FIRST BANCORP PUERTO RICO,11,0,0.0002,FBP,Equity,Common Stock,Common Stock
+AMNEAL PHARMACEUTICALS INC,11,0,0.0003,AMRX,Equity,Common Stock,Common Stock
+SUN COUNTRY AIRLINES HOLDING,11,0,0.001,SNCY,Equity,Common Stock,Common Stock
+MASIMO CORP,11,0,0.0001,MASI,Equity,Common Stock,Common Stock
+SPIRE INC,11,0,0.0002,SR,Equity,Common Stock,Common Stock
+SENSATA TECHNOLOGIES HOLDING,11,0,0.0002,ST,Equity,Common Stock,Common Stock
+SEZZLE INC,11,0,0.0001,SEZL,Equity,Common Stock,Common Stock
+UNIVERSAL DISPLAY CORP,11,0,0.0001,OLED,Equity,Common Stock,Common Stock
+CAPITAL CITY BANK GROUP INC,10,0,0.0011,CCBG,Equity,Common Stock,Common Stock
+INDEPENDENT BANK CORP   MICH,10,0,0.001,IBCP,Equity,Common Stock,Common Stock
+NORTHERN OIL AND GAS INC,10,0,0.0002,NOG,Equity,Common Stock,Common Stock
+OFG BANCORP,10,0,0.0004,OFG,Equity,Common Stock,Common Stock
+ENTERPRISE FINANCIAL SERVICE,10,0,0.0003,EFSC,Equity,Common Stock,Common Stock
+UNIFIRST CORP/MA,10,0,0.0003,UNF,Equity,Common Stock,Common Stock
+EVERCORE INC   A,10,0,0.0001,EVR,Equity,Common Stock,Common Stock
+VIMEO INC,10,0,0.0007,VMEO,Equity,Common Stock,Common Stock
+COGNEX CORP,10,0,0.0001,CGNX,Equity,Common Stock,Common Stock
+U.S. PHYSICAL THERAPY INC,10,0,0.0005,USPH,Equity,Common Stock,Common Stock

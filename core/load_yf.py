@@ -1,0 +1,50 @@
+from typing import Iterable, Dict, List, Tuple
+import pandas as pd
+import yfinance as yf
+
+FIELDS = ["open", "high", "low", "close", "volume"]
+
+def _fetch_one(ticker: str, start: str, end: str, auto_adjust: bool=False) -> pd.DataFrame:
+    data = yf.download(ticker, start=start, end=end, auto_adjust=auto_adjust, progress=False, threads=False)
+    if data is None or data.empty:
+        raise RuntimeError(f"No data for {ticker}")
+    df = data.rename(columns={"Open":"open","High":"high","Low":"low","Close":"close","Volume":"volume"})[FIELDS]
+    df.index.name = "date"
+    return df.astype(float).sort_index()
+
+def _to_multiindex(df_dict: Dict[str, pd.DataFrame]) -> pd.DataFrame:
+    frames = []
+    for tic, ohlcv in df_dict.items():
+        sub = ohlcv[FIELDS].copy()
+        sub.columns = pd.MultiIndex.from_product([FIELDS, [tic]], names=["field","ticker"])
+        frames.append(sub)
+    prices = pd.concat(frames, axis=1).sort_index()
+    fields = pd.Index(FIELDS, name="field")
+    tickers = pd.Index(sorted(prices.columns.get_level_values(1).unique()), name="ticker")
+    return prices.reindex(pd.MultiIndex.from_product([fields, tickers], names=["field","ticker"]), axis=1)
+
+def _align_union(prices: pd.DataFrame) -> pd.DataFrame:
+    idx = pd.Index([])
+    for f in prices.columns.get_level_values(0).unique():
+        idx = idx.union(prices.xs(f, level=0, axis=1).index)
+    return prices.reindex(idx).sort_index()
+
+def load_from_yfinance(
+    tickers: Iterable[str], start: str, end: str, auto_adjust: bool=False
+) -> Tuple[pd.DataFrame, List[str]]:
+    df_dict: Dict[str, pd.DataFrame] = {}
+    failed: List[str] = []
+
+    for tic in tickers:
+        try:
+            df_dict[tic] = _fetch_one(tic, start, end, auto_adjust=auto_adjust)
+        except Exception as e:
+            print(f"[WARN] failed to fetch {tic}: {e}")
+            failed.append(tic)
+
+    if not df_dict:
+        raise RuntimeError("모든 티커 다운로드 실패")
+
+    prices = _to_multiindex(df_dict)
+    prices = _align_union(prices)
+    return prices, failed

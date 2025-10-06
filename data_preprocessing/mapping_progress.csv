@@ -1,0 +1,3161 @@
+﻿name_key,ticker,micCode,marketSector,securityType,securityType2
+APPLE INC,AAPL,,Equity,Common Stock,Common Stock
+NVIDIA CORP,NVDA,,Equity,Common Stock,Common Stock
+MICROSOFT CORP,MSFT,,Equity,Common Stock,Common Stock
+AMAZON.COM INC,AMZN,,Equity,Common Stock,Common Stock
+META PLATFORMS INC CLASS A,META,,Equity,Common Stock,Common Stock
+INVESCO MSCI USA ETF,PBUS,,Equity,ETP,Mutual Fund
+ALPHABET INC CL A,GOOGL,,Equity,Common Stock,Common Stock
+ALPHABET INC CL C,GOOG,,Equity,Common Stock,Common Stock
+BROADCOM INC,AVGO,,Equity,Common Stock,Common Stock
+TESLA INC,TSLA,,Equity,Common Stock,Common Stock
+TAIWAN SEMICONDUCTOR SP ADR,TSM,,Equity,ADR,Depositary Receipt
+ISHARES CORE S&P 500 ETF,IVV,,Equity,ETP,Mutual Fund
+JPMORGAN CHASE & CO,JPM,,Equity,Common Stock,Common Stock
+TAIWAN SEMICONDUCTOR MANUFAC,,,,,
+UNITEDHEALTH GROUP INC,UNH,,Equity,Common Stock,Common Stock
+VISA INC CLASS A SHARES,V,,Equity,Common Stock,Common Stock
+MASTERCARD INC   A,MA,,Equity,Common Stock,Common Stock
+NETFLIX INC,NFLX,,Equity,Common Stock,Common Stock
+EXXON MOBIL CORP,XOM,,Equity,Common Stock,Common Stock
+ELI LILLY & CO,LLY,,Equity,Common Stock,Common Stock
+COSTCO WHOLESALE CORP,COST,,Equity,Common Stock,Common Stock
+BERKSHIRE HATHAWAY INC CL B,BRK/B,,Equity,Common Stock,Common Stock
+PROCTER & GAMBLE CO/THE,PG,,Equity,Common Stock,Common Stock
+NOVO NORDISK A/S B,NVOH,,Equity,ETP,Mutual Fund
+TENCENT HOLDINGS LTD,,,,,
+JOHNSON & JOHNSON,JNJ,,Equity,Common Stock,Common Stock
+SALESFORCE INC,CRM,,Equity,Common Stock,Common Stock
+ORACLE CORP,ORCL,,Equity,Common Stock,Common Stock
+ROCHE HOLDING AG GENUSSCHEIN,,,,,
+BANK OF AMERICA CORP,BAC,,Equity,Common Stock,Common Stock
+INTUITIVE SURGICAL INC,ISRG,,Equity,Common Stock,Common Stock
+BOOKING HOLDINGS INC,BKNG,,Equity,Common Stock,Common Stock
+WALMART INC,WMT,,Equity,Common Stock,Common Stock
+ASML HOLDING NV,ASML,,Equity,NY Reg Shrs,Depositary Receipt
+SERVICENOW INC,NOW,,Equity,Common Stock,Common Stock
+HOME DEPOT INC,HD,,Equity,Common Stock,Common Stock
+CISCO SYSTEMS INC,CSCO,,Equity,Common Stock,Common Stock
+HCA HEALTHCARE INC,HCA,,Equity,Common Stock,Common Stock
+ADOBE INC,ADBE,,Equity,Common Stock,Common Stock
+MERCK & CO. INC.,MRK,,Equity,Common Stock,Common Stock
+ABBVIE INC,ABBV,,Equity,Common Stock,Common Stock
+NOVARTIS AG REG,,,,,
+CHEVRON CORP,CVX,,Equity,Common Stock,Common Stock
+ACCENTURE PLC CL A,ACN,,Equity,Common Stock,Common Stock
+SAP SE,SAP,,Equity,ADR,Depositary Receipt
+INVESCO MSCI USA UCITS ETF,,,,,
+COMPASS GROUP PLC,,,,,
+TJX COMPANIES INC,TJX,,Equity,Common Stock,Common Stock
+QUALCOMM INC,QCOM,,Equity,Common Stock,Common Stock
+COMCAST CORP CLASS A,CMCSA,,Equity,Common Stock,Common Stock
+THE CIGNA GROUP,CI,,Equity,Common Stock,Common Stock
+UNILEVER PLC,UL,,Equity,ADR,Depositary Receipt
+ING GROEP NV,ING,,Equity,ADR,Depositary Receipt
+WELLS FARGO & CO,WFC,,Equity,Common Stock,Common Stock
+LVMH MOET HENNESSY LOUIS VUI,,,,,
+CITIGROUP INC,C,,Equity,Common Stock,Common Stock
+HITACHI LTD,,,,,
+SIEMENS AG REG,,,,,
+BNP PARIBAS,,,,,
+COCA COLA CO/THE,KO,,Equity,Common Stock,Common Stock
+LINDE PLC,LIN,,Equity,Common Stock,Common Stock
+NESTLE SA REG,,,,,
+ADVANCED MICRO DEVICES,AMD,,Equity,Common Stock,Common Stock
+KEYENCE CORP,,,,,
+HSBC HOLDINGS PLC,HSBC,,Equity,ADR,Depositary Receipt
+BOSTON SCIENTIFIC CORP,BSX,,Equity,Common Stock,Common Stock
+RTX CORP,RTX,,Equity,Common Stock,Common Stock
+PHILIP MORRIS INTERNATIONAL,PM,,Equity,Common Stock,Common Stock
+TEXAS INSTRUMENTS INC,TXN,,Equity,Common Stock,Common Stock
+AMERICAN EXPRESS CO,AXP,,Equity,Common Stock,Common Stock
+PEPSICO INC,PEP,,Equity,Common Stock,Common Stock
+GOLDMAN SACHS GROUP INC,GS,,Equity,Common Stock,Common Stock
+FISERV INC,FI,,Equity,Common Stock,Common Stock
+DANAHER CORP,DHR,,Equity,Common Stock,Common Stock
+APPLOVIN CORP CLASS A,APP,,Equity,Common Stock,Common Stock
+MORGAN STANLEY,MS,,Equity,Common Stock,Common Stock
+SUMITOMO MITSUI FINANCIAL GR,,,,,
+AUTOMATIC DATA PROCESSING,ADP,,Equity,Common Stock,Common Stock
+THERMO FISHER SCIENTIFIC INC,TMO,,Equity,Common Stock,Common Stock
+INTL BUSINESS MACHINES CORP,IBM,,Equity,Common Stock,Common Stock
+ELEVANCE HEALTH INC,ELV,,Equity,Common Stock,Common Stock
+INTUIT INC,INTU,,Equity,Common Stock,Common Stock
+PFIZER INC,PFE,,Equity,Common Stock,Common Stock
+NEXT FUNDS TOPIX EXCHANGE TRAD,,,,,
+GENERAL ELECTRIC,GE,,Equity,Common Stock,Common Stock
+ARISTA NETWORKS INC,ANET,,Equity,Common Stock,Common Stock
+MEITUAN CLASS B,,,,,
+DBS GROUP HOLDINGS LTD,,,,,
+TOYOTA MOTOR CORP,TM,,Equity,ADR,Depositary Receipt
+MOODY S CORP,,,,,
+ABBOTT LABORATORIES,ABT,,Equity,Common Stock,Common Stock
+ALIBABA GROUP HOLDING LTD,BABA,,Equity,ADR,Depositary Receipt
+AMPHENOL CORP CL A,APH,,Equity,Common Stock,Common Stock
+ASTRAZENECA PLC,AZNH,,Equity,ETP,Mutual Fund
+BLACKROCK INC,BLK,,Equity,Common Stock,Common Stock
+ISHARES S&P/TSX 60 INDEX ETF,,,,,
+MERCADOLIBRE INC,MELI,,Equity,Common Stock,Common Stock
+VERIZON COMMUNICATIONS INC,VZ,,Equity,Common Stock,Common Stock
+STRYKER CORP,SYK,,Equity,Common Stock,Common Stock
+MITSUBISHI UFJ FINANCIAL GRO,,,,,
+WALT DISNEY CO/THE,DIS,,Equity,Common Stock,Common Stock
+SHELL PLC,SHEL,,Equity,ADR,Depositary Receipt
+AMUNDI CAC 40 UCITS ETF,,,,,
+MARSH & MCLENNAN COS,MMC,,Equity,Common Stock,Common Stock
+SANOFI,SNYH,,Equity,ETP,Mutual Fund
+SONY GROUP CORP,SONY,,Equity,ADR,Depositary Receipt
+S&P GLOBAL INC,SPGI,,Equity,Common Stock,Common Stock
+APPLIED MATERIALS INC,AMAT,,Equity,Common Stock,Common Stock
+CONOCOPHILLIPS,COP,,Equity,Common Stock,Common Stock
+PALANTIR TECHNOLOGIES INC A,PLTR,,Equity,Common Stock,Common Stock
+MCDONALD S CORP,,,,,
+SUNCOR ENERGY INC,SU,,Equity,Common Stock,Common Stock
+NATWEST GROUP PLC,NWG,,Equity,ADR,Depositary Receipt
+FORTINET INC,FTNT,,Equity,Common Stock,Common Stock
+MEDTRONIC PLC,MDT,,Equity,Common Stock,Common Stock
+SCHWAB (CHARLES) CORP,SCHW,,Equity,Common Stock,Common Stock
+CINTAS CORP,CTAS,,Equity,Common Stock,Common Stock
+GENERAL DYNAMICS CORP,GD,,Equity,Common Stock,Common Stock
+GILEAD SCIENCES INC,GILD,,Equity,Common Stock,Common Stock
+TOTALENERGIES SE,TTEH,,Equity,ETP,Mutual Fund
+PROGRESSIVE CORP,PGR,,Equity,Common Stock,Common Stock
+SCHNEIDER ELECTRIC SE,,,,,
+RECRUIT HOLDINGS CO LTD,,,,,
+PDD HOLDINGS INC,PDD,,Equity,ADR,Depositary Receipt
+BLACKSTONE INC,BX,,Equity,Common Stock,Common Stock
+TRADE DESK INC/THE  CLASS A,TTD,,Equity,Common Stock,Common Stock
+AT&T INC,T,,Equity,Common Stock,Common Stock
+UBER TECHNOLOGIES INC,UBER,,Equity,Common Stock,Common Stock
+AMGEN INC,AMGN,,Equity,Common Stock,Common Stock
+CATERPILLAR INC,CAT,,Equity,Common Stock,Common Stock
+BANK OF NOVA SCOTIA,BNS,,Equity,Common Stock,Common Stock
+CHIPOTLE MEXICAN GRILL INC,CMG,,Equity,Common Stock,Common Stock
+AIRBUS SE,,,,,
+NIKE INC CL B,NKE,,Equity,Common Stock,Common Stock
+BHP GROUP LTD,BHP,,Equity,ADR,Depositary Receipt
+ROYAL BANK OF CANADA,RY,,Equity,Common Stock,Common Stock
+LOWE S COS INC,,,,,
+LAM RESEARCH CORP,LRCX,,Equity,Common Stock,Common Stock
+O REILLY AUTOMOTIVE INC,ORLY,,Equity,Common Stock,Common Stock
+NATIONAL GRID PLC,NGG,,Equity,ADR,Depositary Receipt
+PROLOGIS INC,PLD,,Equity,REIT,REIT
+CHUBB LTD,CB,,Equity,Common Stock,Common Stock
+ABB LTD REG,,,,,
+AIA GROUP LTD,,,,,
+BECTON DICKINSON AND CO,BDX,,Equity,Common Stock,Common Stock
+MOTOROLA SOLUTIONS INC,MSI,,Equity,Common Stock,Common Stock
+WORKDAY INC CLASS A,WDAY,,Equity,Common Stock,Common Stock
+DEERE & CO,DE,,Equity,Common Stock,Common Stock
+NORTHROP GRUMMAN CORP,NOC,,Equity,Common Stock,Common Stock
+UBS GROUP AG REG,UBS,,Equity,Common Stock,Common Stock
+AUTODESK INC,ADSK,,Equity,Common Stock,Common Stock
+EQUINIX INC,EQIX,,Equity,REIT,REIT
+UNION PACIFIC CORP,UNP,,Equity,Common Stock,Common Stock
+HONEYWELL INTERNATIONAL INC,HON,,Equity,Common Stock,Common Stock
+NXP SEMICONDUCTORS NV,NXPI,,Equity,Common Stock,Common Stock
+CME GROUP INC,CME,,Equity,Common Stock,Common Stock
+INDUSTRIA DE DISENO TEXTIL,,,,,
+SEA LTD ADR,SE,,Equity,ADR,Depositary Receipt
+COMMONWEALTH BANK OF AUSTRAL,,,,,
+EATON CORP PLC,ETN,,Equity,Common Stock,Common Stock
+ROSS STORES INC,ROST,,Equity,Common Stock,Common Stock
+AON PLC CLASS A,AON,,Equity,Common Stock,Common Stock
+FERRARI NV,RACE,,Equity,Common Stock,Common Stock
+LLOYDS BANKING GROUP PLC,LYG,,Equity,ADR,Depositary Receipt
+IBERDROLA SA,,,,,
+MARVELL TECHNOLOGY INC,MRVL,,Equity,Common Stock,Common Stock
+T ROWE PRICE US EQUITY RESEARC,,,,,
+COLGATE PALMOLIVE CO,CL,,Equity,Common Stock,Common Stock
+ENBRIDGE INC,ENB,,Equity,Common Stock,Common Stock
+ANALOG DEVICES INC,ADI,,Equity,Common Stock,Common Stock
+VERTEX PHARMACEUTICALS INC,VRTX,,Equity,Common Stock,Common Stock
+HERMES INTERNATIONAL,,,,,
+T MOBILE US INC,TMUS,,Equity,Common Stock,Common Stock
+NEXTERA ENERGY INC,NEE,,Equity,Common Stock,Common Stock
+SHIN ETSU CHEMICAL CO LTD,,,,,
+HDFC BANK LIMITED,,,,,
+KLA CORP,KLAC,,Equity,Common Stock,Common Stock
+ZOETIS INC,ZTS,,Equity,Common Stock,Common Stock
+FIDELITY NATIONAL INFO SERV,FIS,,Equity,Common Stock,Common Stock
+CUMMINS INC,CMI,,Equity,Common Stock,Common Stock
+PALO ALTO NETWORKS INC,PANW,,Equity,Common Stock,Common Stock
+BRISTOL MYERS SQUIBB CO,BMY,,Equity,Common Stock,Common Stock
+BOEING CO/THE,BA,,Equity,Common Stock,Common Stock
+GENERAL MOTORS CO,GM,,Equity,Common Stock,Common Stock
+GE VERNOVA INC,GEV,,Equity,Common Stock,Common Stock
+MICRON TECHNOLOGY INC,MU,,Equity,Common Stock,Common Stock
+INTEL CORP,INTC,,Equity,Common Stock,Common Stock
+UNITED OVERSEAS BANK LTD,,,,,
+CANADIAN NATL RAILWAY CO,CNI,,Equity,Common Stock,Common Stock
+CADENCE DESIGN SYS INC,CDNS,,Equity,Common Stock,Common Stock
+TRANE TECHNOLOGIES PLC,TT,,Equity,Common Stock,Common Stock
+CSL LTD,,,,,
+MCKESSON CORP,MCK,,Equity,Common Stock,Common Stock
+SHERWIN WILLIAMS CO/THE,SHW,,Equity,Common Stock,Common Stock
+JOHNSON CONTROLS INTERNATION,JCI,,Equity,Common Stock,Common Stock
+ADYEN NV,,,,,
+BAYERISCHE MOTOREN WERKE AG,,,,,
+SPDR GOLD SHARES,GLD,,Equity,ETP,Mutual Fund
+CHINA CONSTRUCTION BANK H,,,,,
+CLOUDFLARE INC   CLASS A,NET,,Equity,Common Stock,Common Stock
+ALLIANZ SE REG,,,,,
+GSK PLC,GSK,,Equity,ADR,Depositary Receipt
+TOKYO ELECTRON LTD,,,,,
+DATADOG INC   CLASS A,DDOG,,Equity,Common Stock,Common Stock
+SHOPIFY INC   CLASS A,SHOP,,Equity,Common Stock,Common Stock
+3I GROUP PLC,,,,,
+BAE SYSTEMS PLC,,,,,
+DELTA AIR LINES INC,DAL,,Equity,Common Stock,Common Stock
+FREEPORT MCMORAN INC,FCX,,Equity,Common Stock,Common Stock
+DAIMLER TRUCK HOLDING AG,,,,,
+BRITISH AMERICAN TOBACCO PLC,BTI,,Equity,ADR,Depositary Receipt
+SCHLUMBERGER LTD,SLB,,Equity,Common Stock,Common Stock
+DIAGEO PLC,DEOH,,Equity,ETP,Mutual Fund
+ATLASSIAN CORP CL A,TEAM,,Equity,Common Stock,Common Stock
+ISHARES CORE DAX UCITS ETF DE,,,,,
+FASTENAL CO,FAST,,Equity,Common Stock,Common Stock
+AMERIPRISE FINANCIAL INC,AMP,,Equity,Common Stock,Common Stock
+ALTRIA GROUP INC,MO,,Equity,Common Stock,Common Stock
+BANK OF NEW YORK MELLON CORP,BK,,Equity,Common Stock,Common Stock
+SEAGATE TECHNOLOGY HOLDINGS,STX,,Equity,Common Stock,Common Stock
+ALIMENTATION COUCHE TARD INC,,,,,
+UNICREDIT SPA,,,,,
+BANCO SANTANDER SA,SAN,,Equity,ADR,Depositary Receipt
+SPOTIFY TECHNOLOGY SA,SPOT,,Equity,Common Stock,Common Stock
+ESSILORLUXOTTICA,,,,,
+DANONE,,,,,
+PING AN INSURANCE GROUP CO H,,,,,
+STARBUCKS CORP,SBUX,,Equity,Common Stock,Common Stock
+CIE FINANCIERE RICHEMO A REG,,,,,
+PNC FINANCIAL SERVICES GROUP,PNC,,Equity,Common Stock,Common Stock
+MIZUHO FINANCIAL GROUP INC,MFG,,Equity,ADR,Depositary Receipt
+DUKE ENERGY CORP,DUK,,Equity,Common Stock,Common Stock
+DEUTSCHE TELEKOM AG REG,,,,,
+TARGET CORP,TGT,,Equity,Common Stock,Common Stock
+ATLAS COPCO AB A SHS,,,,,
+COGNIZANT TECH SOLUTIONS A,CTSH,,Equity,Common Stock,Common Stock
+HENKEL AG & CO KGAA VOR PREF,,,,,
+CRH PLC,CRH,,Equity,Common Stock,Common Stock
+BP PLC,BP,,Equity,ADR,Depositary Receipt
+VINCI SA,,,,,
+PAYPAL HOLDINGS INC,PYPL,,Equity,Common Stock,Common Stock
+WILLIAMS COS INC,WMB,,Equity,Common Stock,Common Stock
+LONDON STOCK EXCHANGE GROUP,,,,,
+LENNOX INTERNATIONAL INC,LII,,Equity,Common Stock,Common Stock
+ISHARES MSCI SPAIN ETF,EWP,,Equity,ETP,Mutual Fund
+VERTIV HOLDINGS CO A,VRT,,Equity,Common Stock,Common Stock
+UNITED AIRLINES HOLDINGS INC,UAL,,Equity,Common Stock,Common Stock
+KKR & CO INC,KKR,,Equity,Common Stock,Common Stock
+LOCKHEED MARTIN CORP,LMT,,Equity,Common Stock,Common Stock
+INTERCONTINENTAL EXCHANGE IN,ICE,,Equity,Common Stock,Common Stock
+RIO TINTO PLC,RIO,,Equity,ADR,Depositary Receipt
+ARTHUR J GALLAGHER & CO,AJG,,Equity,Common Stock,Common Stock
+SIMON PROPERTY GROUP INC,SPG,,Equity,REIT,REIT
+BANCO BILBAO VIZCAYA ARGENTA,,,,,
+SOUTHERN CO/THE,SO,,Equity,Common Stock,Common Stock
+GARTNER INC,IT,,Equity,Common Stock,Common Stock
+HEINEKEN NV,,,,,
+ECOLAB INC,ECL,,Equity,Common Stock,Common Stock
+ROYAL CARIBBEAN CRUISES LTD,RCL,,Equity,Common Stock,Common Stock
+UNITED PARCEL SERVICE CL B,UPS,,Equity,Common Stock,Common Stock
+EOG RESOURCES INC,EOG,,Equity,Common Stock,Common Stock
+HALLIBURTON CO,HAL,,Equity,Common Stock,Common Stock
+AUTOZONE INC,AZO,,Equity,Common Stock,Common Stock
+MITSUI & CO LTD,,,,,
+AMERICAN INTERNATIONAL GROUP,AIG,,Equity,Common Stock,Common Stock
+AIR PRODUCTS & CHEMICALS INC,APD,,Equity,Common Stock,Common Stock
+EXPERIAN PLC,,,,,
+VALERO ENERGY CORP,VLO,,Equity,Common Stock,Common Stock
+ALIBABA GROUP HOLDING SP ADR,BABA,,Equity,ADR,Depositary Receipt
+COPART INC,CPRT,,Equity,Common Stock,Common Stock
+HESS CORP,HES,,Equity,Common Stock,Common Stock
+INFINEON TECHNOLOGIES AG,,,,,
+RESMED INC,RMD,,Equity,Common Stock,Common Stock
+AMERICAN TOWER CORP,AMT,,Equity,REIT,REIT
+PAYCHEX INC,PAYX,,Equity,Common Stock,Common Stock
+ENEL SPA,,,,,
+NETAPP INC,NTAP,,Equity,Common Stock,Common Stock
+WELLTOWER INC,WELL,,Equity,REIT,REIT
+US BANCORP,USB,,Equity,Common Stock,Common Stock
+TORONTO DOMINION BANK,TD,,Equity,Common Stock,Common Stock
+PARKER HANNIFIN CORP,PH,,Equity,Common Stock,Common Stock
+INTESA SANPAOLO,,,,,
+BARCLAYS PLC,BCS,,Equity,ADR,Depositary Receipt
+CAN IMPERIAL BK OF COMMERCE,CM,,Equity,Common Stock,Common Stock
+KENVUE INC,KVUE,,Equity,Common Stock,Common Stock
+ROPER TECHNOLOGIES INC,ROP,,Equity,Common Stock,Common Stock
+CONSTELLATION ENERGY,CEG,,Equity,Common Stock,Common Stock
+EMERSON ELECTRIC CO,EMR,,Equity,Common Stock,Common Stock
+SYNOPSYS INC,SNPS,,Equity,Common Stock,Common Stock
+MUENCHENER RUECKVERSICHERUNG,,,,,
+NEWMONT CORP,NEM,,Equity,Common Stock,Common Stock
+CVS HEALTH CORP,CVS,,Equity,Common Stock,Common Stock
+MANULIFE FINANCIAL CORP,MFC,,Equity,Common Stock,Common Stock
+3M CO,MMM,,Equity,Common Stock,Common Stock
+ASTRAZENECA PLC SPONS ADR,AZN,,Equity,ADR,Depositary Receipt
+ZURICH INSURANCE GROUP AG,,,,,
+MARATHON PETROLEUM CORP,MPC,,Equity,Common Stock,Common Stock
+RELIANCE INDUSTRIES LTD,,,,,
+PUBLIC STORAGE,PSA,,Equity,REIT,REIT
+CROWDSTRIKE HOLDINGS INC   A,CRWD,,Equity,Common Stock,Common Stock
+ENI SPA,E,,Equity,ADR,Depositary Receipt
+MONDELEZ INTERNATIONAL INC A,MDLZ,,Equity,Common Stock,Common Stock
+MEDIATEK INC,,,,,
+CHENIERE ENERGY INC,LNG,,Equity,Common Stock,Common Stock
+CANADIAN NATURAL RESOURCES,CNQ,,Equity,Common Stock,Common Stock
+EDWARDS LIFESCIENCES CORP,EW,,Equity,Common Stock,Common Stock
+TRANSDIGM GROUP INC,TDG,,Equity,Common Stock,Common Stock
+MERCEDES BENZ GROUP AG,,,,,
+PACCAR INC,PCAR,,Equity,Common Stock,Common Stock
+HOYA CORP,,,,,
+OMNICOM GROUP,OMC,,Equity,Common Stock,Common Stock
+FAST RETAILING CO LTD,,,,,
+NATIONAL AUSTRALIA BANK LTD,,,,,
+TOKIO MARINE HOLDINGS INC,,,,,
+AFLAC INC,AFL,,Equity,Common Stock,Common Stock
+MASCO CORP,MAS,,Equity,Common Stock,Common Stock
+HP INC,HPQ,,Equity,Common Stock,Common Stock
+BANK OF MONTREAL,BMO,,Equity,Common Stock,Common Stock
+L3HARRIS TECHNOLOGIES INC,LHX,,Equity,Common Stock,Common Stock
+CSX CORP,CSX,,Equity,Common Stock,Common Stock
+FEDEX CORP,FDX,,Equity,Common Stock,Common Stock
+SEMPRA,SRE,,Equity,Common Stock,Common Stock
+ITOCHU CORP,,,,,
+ASML HOLDING NV NY REG SHS,ASML,,Equity,NY Reg Shrs,Depositary Receipt
+WASTE MANAGEMENT INC,WM,,Equity,Common Stock,Common Stock
+WILLIS TOWERS WATSON PLC,WTW,,Equity,Common Stock,Common Stock
+TRUIST FINANCIAL CORP,TFC,,Equity,Common Stock,Common Stock
+KINDER MORGAN INC,KMI,,Equity,Common Stock,Common Stock
+CANADIAN PACIFIC KANSAS CITY,CP,,Equity,Common Stock,Common Stock
+TESCO PLC,,,,,
+ROBLOX CORP  CLASS A,RBLX,,Equity,Common Stock,Common Stock
+APOLLO GLOBAL MANAGEMENT INC,APO,,Equity,Common Stock,Common Stock
+TRAVELERS COS INC/THE,TRV,,Equity,Common Stock,Common Stock
+WESTPAC BANKING CORP,WBK,,Equity,ADR,Depositary Receipt
+TE CONNECTIVITY PLC,TEL,,Equity,Common Stock,Common Stock
+OLD DOMINION FREIGHT LINE,ODFL,,Equity,Common Stock,Common Stock
+ICICI BANK LTD,IBN,,Equity,ADR,Depositary Receipt
+WASTE CONNECTIONS INC,WCN,,Equity,Common Stock,Common Stock
+TRIP.COM GROUP LTD ADR,TCOM,,Equity,ADR,Depositary Receipt
+NINTENDO CO LTD,,,,,
+KEURIG DR PEPPER INC,KDP,,Equity,Common Stock,Common Stock
+FAIR ISAAC CORP,FICO,,Equity,Common Stock,Common Stock
+INVESTOR AB B SHS,,,,,
+NU HOLDINGS LTD/CAYMAN ISL A,NU,,Equity,Common Stock,Common Stock
+AIRBNB INC CLASS A,ABNB,,Equity,Common Stock,Common Stock
+REGENERON PHARMACEUTICALS,REGN,,Equity,Common Stock,Common Stock
+AXA SA,,,,,
+FERGUSON ENTERPRISES INC,FERG,,Equity,Common Stock,Common Stock
+KDDI CORP,,,,,
+T ROWE PRICE GROUP INC,TROW,,Equity,Common Stock,Common Stock
+L OREAL,,,,,
+MITSUBISHI CORP,,,,,
+HONDA MOTOR CO LTD,HMC,,Equity,ADR,Depositary Receipt
+PROSUS NV,,,,,
+SOFTBANK GROUP CORP,,,,,
+CAPITAL ONE FINANCIAL CORP,COF,,Equity,Common Stock,Common Stock
+CARNIVAL CORP,CCL,,Equity,Common Stock,Common Stock
+DOMINION ENERGY INC,D,,Equity,Common Stock,Common Stock
+SAFRAN SA,,,,,
+MARRIOTT INTERNATIONAL  CL A,MAR,,Equity,Common Stock,Common Stock
+HILTON WORLDWIDE HOLDINGS IN,HLT,,Equity,Common Stock,Common Stock
+ONEOK INC,OKE,,Equity,Common Stock,Common Stock
+RELX PLC,RELX,,Equity,ADR,Depositary Receipt
+RHEINMETALL AG,,,,,
+PUBLICIS GROUPE,,,,,
+PHILLIPS 66,PSX,,Equity,Common Stock,Common Stock
+WOLTERS KLUWER,,,,,
+STANDARD CHARTERED PLC,,,,,
+T ROWE PRICE GROWTH STOCK ETF,TGRW,,Equity,ETP,Mutual Fund
+MICROCHIP TECHNOLOGY INC,MCHP,,Equity,Common Stock,Common Stock
+HOLCIM LTD,,,,,
+LEGRAND SA,,,,,
+ENTERGY CORP,ETR,,Equity,Common Stock,Common Stock
+CARRIER GLOBAL CORP,CARR,,Equity,Common Stock,Common Stock
+ILLINOIS TOOL WORKS,ITW,,Equity,Common Stock,Common Stock
+KROGER CO,KR,,Equity,Common Stock,Common Stock
+ALLSTATE CORP,ALL,,Equity,Common Stock,Common Stock
+HON HAI PRECISION INDUSTRY,,,,,
+UCB SA,,,,,
+APTIV PLC,APTV,,Equity,Common Stock,Common Stock
+WEST PHARMACEUTICAL SERVICES,WST,,Equity,Common Stock,Common Stock
+BROOKFIELD CORP,BN,,Equity,Common Stock,Common Stock
+GLENCORE PLC,,,,,
+CONSTELLATION SOFTWARE INC,,,,,
+PERNOD RICARD SA,,,,,
+DEXCOM INC,DXCM,,Equity,Common Stock,Common Stock
+VANGUARD FTSE ALL WORLD EX US,VEU,,Equity,ETP,Mutual Fund
+FORD MOTOR CO,F,,Equity,Common Stock,Common Stock
+DAIICHI SANKYO CO LTD,,,,,
+HONG KONG EXCHANGES & CLEAR,,,,,
+KASIKORNBANK PCL FOREIGN,,,,,
+ROLLS ROYCE HOLDINGS PLC,,,,,
+DELL TECHNOLOGIES  C,DELL,,Equity,Common Stock,Common Stock
+ROCKWELL AUTOMATION INC,ROK,,Equity,Common Stock,Common Stock
+DARDEN RESTAURANTS INC,DRI,,Equity,Common Stock,Common Stock
+GODADDY INC   CLASS A,GDDY,,Equity,Common Stock,Common Stock
+OWENS CORNING,OC,,Equity,Common Stock,Common Stock
+SYSCO CORP,SYY,,Equity,Common Stock,Common Stock
+DIGITAL REALTY TRUST INC,DLR,,Equity,REIT,REIT
+COUPANG INC,CPNG,,Equity,Common Stock,Common Stock
+WILLIAMS SONOMA INC,WSM,,Equity,Common Stock,Common Stock
+MSCI INC,MSCI,,Equity,Common Stock,Common Stock
+MITSUBISHI HEAVY INDUSTRIES,,,,,
+CONTEMPORARY AMPEREX TECHN A,,,,,
+WATERS CORP,WAT,,Equity,Common Stock,Common Stock
+CAPGEMINI SE,,,,,
+MITSUBISHI ELECTRIC CORP,,,,,
+AL RAJHI BANK,,,,,
+AMERICAN ELECTRIC POWER,AEP,,Equity,Common Stock,Common Stock
+P G & E CORP,PCG,,Equity,Common Stock,Common Stock
+SAMSARA INC CL A,IOT,,Equity,Common Stock,Common Stock
+HOWMET AEROSPACE INC,HWM,,Equity,Common Stock,Common Stock
+ANHEUSER BUSCH INBEV SA/NV,BUDH,,Equity,ETP,Mutual Fund
+XIAOMI CORP CLASS B,,,,,
+TKO GROUP HOLDINGS INC,TKO,,Equity,Common Stock,Common Stock
+DECKERS OUTDOOR CORP,DECK,,Equity,Common Stock,Common Stock
+NORTHERN TRUST CORP,NTRS,,Equity,Common Stock,Common Stock
+INFOSYS LTD,INFY,,Equity,ADR,Depositary Receipt
+LONZA GROUP AG REG,,,,,
+UNITED RENTALS INC,URI,,Equity,Common Stock,Common Stock
+LYONDELLBASELL INDU CL A,LYB,,Equity,Common Stock,Common Stock
+SYNCHRONY FINANCIAL,SYF,,Equity,Common Stock,Common Stock
+KIMBERLY CLARK CORP,KMB,,Equity,Common Stock,Common Stock
+TATA CONSULTANCY SVCS LTD,,,,,
+DR HORTON INC,DHI,,Equity,Common Stock,Common Stock
+METLIFE INC,MET,,Equity,Common Stock,Common Stock
+JULIUS BAER GROUP LTD,,,,,
+HALEON PLC,HLN,,Equity,ADR,Depositary Receipt
+ILLUMINA INC,ILMN,,Equity,Common Stock,Common Stock
+DOORDASH INC   A,DASH,,Equity,Common Stock,Common Stock
+WESFARMERS LTD,,,,,
+ADIDAS AG,,,,,
+METTLER TOLEDO INTERNATIONAL,MTD,,Equity,Common Stock,Common Stock
+IQVIA HOLDINGS INC,IQV,,Equity,Common Stock,Common Stock
+BEST BUY CO INC,BBY,,Equity,Common Stock,Common Stock
+ENTEGRIS INC,ENTG,,Equity,Common Stock,Common Stock
+NORFOLK SOUTHERN CORP,NSC,,Equity,Common Stock,Common Stock
+TC ENERGY CORP,TRP,,Equity,Common Stock,Common Stock
+AVANTOR INC,AVTR,,Equity,Common Stock,Common Stock
+FUJITSU LIMITED,,,,,
+ARCH CAPITAL GROUP LTD,ACGL,,Equity,Common Stock,Common Stock
+DHL GROUP,,,,,
+REALTY INCOME CORP,O,,Equity,REIT,REIT
+BASF SE,,,,,
+ELECTRONIC ARTS INC,EA,,Equity,Common Stock,Common Stock
+ALCON INC,ALC,,Equity,Common Stock,Common Stock
+FANUC CORP,,,,,
+CDW CORP/DE,CDW,,Equity,Common Stock,Common Stock
+CORTEVA INC,CTVA,,Equity,Common Stock,Common Stock
+RIO TINTO LTD,,,,,
+HEWLETT PACKARD ENTERPRISE,HPE,,Equity,Common Stock,Common Stock
+LIVE NATION ENTERTAINMENT IN,LYV,,Equity,Common Stock,Common Stock
+CBRE GROUP INC   A,CBRE,,Equity,Common Stock,Common Stock
+HUMANA INC,HUM,,Equity,Common Stock,Common Stock
+EXPEDITORS INTL WASH INC,EXPD,,Equity,Common Stock,Common Stock
+SBA COMMUNICATIONS CORP,SBAC,,Equity,REIT,REIT
+KWEICHOW MOUTAI CO LTD A,,,,,
+TECHTRONIC INDUSTRIES CO LTD,,,,,
+ZOOM COMMUNICATIONS INC,ZM,,Equity,Common Stock,Common Stock
+PPG INDUSTRIES INC,PPG,,Equity,Common Stock,Common Stock
+KUAISHOU TECHNOLOGY,,,,,
+OVERSEA CHINESE BANKING CORP,,,,,
+VISTRA CORP,VST,,Equity,Common Stock,Common Stock
+LENNAR CORP A,LEN,,Equity,Common Stock,Common Stock
+STATE STREET CORP,STT,,Equity,Common Stock,Common Stock
+ELF BEAUTY INC,ELF,,Equity,Common Stock,Common Stock
+CARDINAL HEALTH INC,CAH,,Equity,Common Stock,Common Stock
+NASDAQ INC,NDAQ,,Equity,Common Stock,Common Stock
+KOMATSU LTD,,,,,
+INFOSYS LTD SP ADR,INFY,,Equity,ADR,Depositary Receipt
+CANON INC,,,,,
+CROWN CASTLE INC,CCI,,Equity,REIT,REIT
+GIVAUDAN REG,,,,,
+BANK CENTRAL ASIA TBK PT,,,,,
+T ROWE PRICE DIVIDEND GROWTH E,TDVG,,Equity,ETP,Mutual Fund
+TITAN CO LTD,,,,,
+CENCORA INC,COR,,Equity,Common Stock,Common Stock
+COMPAGNIE DE SAINT GOBAIN,,,,,
+EQUINOR ASA,EQNR,,Equity,ADR,Depositary Receipt
+SMC CORP,SMC,,Equity,Common Stock,Common Stock
+CONSTELLATION BRANDS INC A,STZ,,Equity,Common Stock,Common Stock
+YUM CHINA HOLDINGS INC,YUMC,,Equity,Common Stock,Common Stock
+AGNICO EAGLE MINES LTD,AEM,,Equity,Common Stock,Common Stock
+DISCOVER FINANCIAL SERVICES,,,,,
+NEC CORP,,,,,
+IMPERIAL BRANDS PLC,,,,,
+VERISK ANALYTICS INC,VRSK,,Equity,Common Stock,Common Stock
+VOLVO AB B SHS,,,,,
+IDEX CORP,IEX,,Equity,Common Stock,Common Stock
+KRAFT HEINZ CO/THE,KHC,,Equity,Common Stock,Common Stock
+SNOWFLAKE INC,SNOW,,Equity,Common Stock,Common Stock
+DICK S SPORTING GOODS INC,,,,,
+MS&AD INSURANCE GROUP HOLDIN,,,,,
+LULULEMON ATHLETICA INC,LULU,,Equity,Common Stock,Common Stock
+CAIXABANK SA,,,,,
+SAUDI ARABIAN OIL CO,,,,,
+BHARTI AIRTEL LTD,,,,,
+SOMPO HOLDINGS INC,,,,,
+LPL FINANCIAL HOLDINGS INC,LPLA,,Equity,Common Stock,Common Stock
+SMITH (A.O.) CORP,AOS,,Equity,Common Stock,Common Stock
+JD.COM INC CLASS A,,,,,
+BOOZ ALLEN HAMILTON HOLDINGS,BAH,,Equity,Common Stock,Common Stock
+CONSOLIDATED EDISON INC,ED,,Equity,Common Stock,Common Stock
+SEVEN & I HOLDINGS CO LTD,,,,,
+WW GRAINGER INC,GWW,,Equity,Common Stock,Common Stock
+TRANSUNION,TRU,,Equity,Common Stock,Common Stock
+TRIP.COM GROUP LTD,TCOM,,Equity,ADR,Depositary Receipt
+ARES MANAGEMENT CORP   A,ARES,,Equity,Common Stock,Common Stock
+BRAMBLES LTD,,,,,
+SKYWORKS SOLUTIONS INC,SWKS,,Equity,Common Stock,Common Stock
+KONINKLIJKE AHOLD DELHAIZE N,,,,,
+HUBSPOT INC,HUBS,,Equity,Common Stock,Common Stock
+DAIWA HOUSE INDUSTRY CO LTD,,,,,
+E.ON SE,,,,,
+ICICI BANK LTD SPON ADR,IBN,,Equity,ADR,Depositary Receipt
+CORNING INC,GLW,,Equity,Common Stock,Common Stock
+EBAY INC,EBAY,,Equity,Common Stock,Common Stock
+DIAMONDBACK ENERGY INC,FANG,,Equity,Common Stock,Common Stock
+IND & COMM BK OF CHINA H,,,,,
+ANZ GROUP HOLDINGS LTD,,,,,
+TAKEDA PHARMACEUTICAL CO LTD,TAK,,Equity,ADR,Depositary Receipt
+AMETEK INC,AME,,Equity,Common Stock,Common Stock
+BAIDU INC CLASS A,,,,,
+NETEASE INC,NTES,,Equity,ADR,Depositary Receipt
+LITHIA MOTORS INC,LAD,,Equity,Common Stock,Common Stock
+STELLANTIS NV,STLA,,Equity,Common Stock,Common Stock
+PINNACLE WEST CAPITAL,PNW,,Equity,Common Stock,Common Stock
+NORDEA BANK ABP,,,,,
+SECOM CO LTD,,,,,
+BIONTECH SE ADR,BNTX,,Equity,ADR,Depositary Receipt
+SUMITOMO CORP,,,,,
+CHECK POINT SOFTWARE TECH,CHKP,,Equity,Common Stock,Common Stock
+VIATRIS INC,VTRS,,Equity,Common Stock,Common Stock
+MID AMERICA APARTMENT COMM,MAA,,Equity,REIT,REIT
+BAKER HUGHES CO,BKR,,Equity,Common Stock,Common Stock
+DOLLAR GENERAL CORP,DG,,Equity,Common Stock,Common Stock
+GOODMAN GROUP,,,,,
+QUANTA SERVICES INC,PWR,,Equity,Common Stock,Common Stock
+AXALTA COATING SYSTEMS LTD,AXTA,,Equity,Common Stock,Common Stock
+AMADEUS IT GROUP SA,,,,,
+AERCAP HOLDINGS NV,AER,,Equity,Common Stock,Common Stock
+AXON ENTERPRISE INC,AXON,,Equity,Common Stock,Common Stock
+MAHINDRA & MAHINDRA LTD,,,,,
+NTT INC,,,,,
+EMCOR GROUP INC,EME,,Equity,Common Stock,Common Stock
+DELTA ELECTRONICS INC,,,,,
+BLOCK INC,XYZ,,Equity,Common Stock,Common Stock
+DEUTSCHE BANK AG REGISTERED,DB,,Equity,Common Stock,Common Stock
+JACOBS SOLUTIONS INC,J,,Equity,Common Stock,Common Stock
+MACQUARIE GROUP LTD,,,,,
+CENTENE CORP,CNC,,Equity,Common Stock,Common Stock
+MICROSTRATEGY INC CL A,,,,,
+ORIX CORP,IX,,Equity,ADR,Depositary Receipt
+PULTEGROUP INC,PHM,,Equity,Common Stock,Common Stock
+COINBASE GLOBAL INC  CLASS A,COIN,,Equity,Common Stock,Common Stock
+NICE LTD SPON ADR,NICE,,Equity,ADR,Depositary Receipt
+CIENA CORP,CIEN,,Equity,Common Stock,Common Stock
+TARGA RESOURCES CORP,TRGP,,Equity,Common Stock,Common Stock
+YUM  BRANDS INC,YUM,,Equity,Common Stock,Common Stock
+ANSYS INC,,,,,
+MONCLER SPA,,,,,
+SOCIETE GENERALE SA,SOCIE112,,Equity,Index WRT,Warrant
+PRUDENTIAL FINANCIAL INC,PRU,,Equity,Common Stock,Common Stock
+HARTFORD INSURANCE GROUP INC,HIG,,Equity,Common Stock,Common Stock
+OLYMPUS CORP,,,,,
+EXELON CORP,EXC,,Equity,Common Stock,Common Stock
+CREDICORP LTD,BAP,,Equity,Common Stock,Common Stock
+REPUBLIC SERVICES INC,RSG,,Equity,Common Stock,Common Stock
+HERSHEY CO/THE,HSY,,Equity,Common Stock,Common Stock
+JD.COM INC ADR,JD,,Equity,ADR,Depositary Receipt
+ON SEMICONDUCTOR,ON,,Equity,Common Stock,Common Stock
+TEVA PHARMACEUTICAL SP ADR,TEVA,,Equity,ADR,Depositary Receipt
+EMAAR PROPERTIES PJSC,,,,,
+SCB X PCL FOREIGN,,,,,
+IDEXX LABORATORIES INC,IDXX,,Equity,Common Stock,Common Stock
+AMERICAN WATER WORKS CO INC,AWK,,Equity,Common Stock,Common Stock
+WABTEC CORP,WAB,,Equity,Common Stock,Common Stock
+NVR INC,NVR,,Equity,Common Stock,Common Stock
+CHARTER COMMUNICATIONS INC A,CHTR,,Equity,Common Stock,Common Stock
+REGIONS FINANCIAL CORP,RF,,Equity,Common Stock,Common Stock
+COSTAR GROUP INC,CSGP,,Equity,Common Stock,Common Stock
+INTERPUBLIC GROUP OF COS INC,IPG,,Equity,Common Stock,Common Stock
+TAKE TWO INTERACTIVE SOFTWRE,TTWO,,Equity,Common Stock,Common Stock
+AGILENT TECHNOLOGIES INC,A,,Equity,Common Stock,Common Stock
+TD SYNNEX CORP,SNX,,Equity,Common Stock,Common Stock
+NRG ENERGY INC,NRG,,Equity,Common Stock,Common Stock
+VEEVA SYSTEMS INC CLASS A,VEEV,,Equity,Common Stock,Common Stock
+EXTRA SPACE STORAGE INC,EXR,,Equity,REIT,REIT
+PINTEREST INC  CLASS A,PINS,,Equity,Common Stock,Common Stock
+BANK OF CHINA LTD H,,,,,
+MTU AERO ENGINES AG,,,,,
+GAMING AND LEISURE PROPERTIE,GLPI,,Equity,REIT,REIT
+BEONE MEDICINES LTD ADR,ONC,,Equity,ADR,Depositary Receipt
+MARUBENI CORP,,,,,
+POWER CORP OF CANADA,,,,,
+GENERAL MILLS INC,GIS,,Equity,Common Stock,Common Stock
+VONOVIA SE,,,,,
+GARMIN LTD,GRMN,,Equity,Common Stock,Common Stock
+CHINA MERCHANTS BANK H,,,,,
+M & T BANK CORP,MTB,,Equity,Common Stock,Common Stock
+JAPAN TOBACCO INC,,,,,
+EQUITABLE HOLDINGS INC,EQH,,Equity,Common Stock,Common Stock
+NOMURA HOLDINGS INC,NMR,,Equity,ADR,Depositary Receipt
+SNAM SPA,,,,,
+REINSURANCE GROUP OF AMERICA,RGA,,Equity,Common Stock,Common Stock
+SIEMENS ENERGY AG,,,,,
+MONSTER BEVERAGE CORP,MNST,,Equity,Common Stock,Common Stock
+GEN DIGITAL INC,GEN,,Equity,Common Stock,Common Stock
+ULTRATECH CEMENT LTD,,,,,
+PURE STORAGE INC   CLASS A,PSTG,,Equity,Common Stock,Common Stock
+LARSEN & TOUBRO LTD,,,,,
+PERMIAN RESOURCES CORP,PR,,Equity,Common Stock,Common Stock
+GREAT WALL MOTOR CO LTD H,,,,,
+MODERNA INC,MRNA,,Equity,Common Stock,Common Stock
+NASPERS LTD N SHS,,,,,
+WESTERN DIGITAL CORP,WDC,,Equity,Common Stock,Common Stock
+TDK CORP,,,,,
+MONOLITHIC POWER SYSTEMS INC,MPWR,,Equity,Common Stock,Common Stock
+POWER GRID CORP OF INDIA LTD,,,,,
+RENESAS ELECTRONICS CORP,,,,,
+NOVONESIS (NOVOZYMES) B,,,,,
+ASAHI GROUP HOLDINGS LTD,,,,,
+ENPHASE ENERGY INC,ENPH,,Equity,Common Stock,Common Stock
+UNITED PARKS & RESORTS INC,PRKS,,Equity,Common Stock,Common Stock
+ARISTOCRAT LEISURE LTD,,,,,
+ADVANTEST CORP,,,,,
+PETROBRAS   PETROLEO BRAS PR,,,,,
+DSV A/S,,,,,
+AMUNDI FTSE MIB UCITS ETF DIST,,,,,
+NIPPON YUSEN KK,,,,,
+CONTINENTAL AG,,,,,
+CITIZENS FINANCIAL GROUP,CFG,,Equity,Common Stock,Common Stock
+CHUGAI PHARMACEUTICAL CO LTD,,,,,
+XCEL ENERGY INC,XEL,,Equity,Common Stock,Common Stock
+NIPPON STEEL CORP,,,,,
+BARRICK GOLD CORP,,,,,
+SNAP ON INC,SNA,,Equity,Common Stock,Common Stock
+RIVIAN AUTOMOTIVE INC A,RIVN,,Equity,Common Stock,Common Stock
+BROWN & BROWN INC,BRO,,Equity,Common Stock,Common Stock
+SONOVA HOLDING AG REG,,,,,
+PANASONIC HOLDINGS CORP,,,,,
+ANGLO AMERICAN PLC,,,,,
+DEUTSCHE BOERSE AG,,,,,
+BYD CO LTD H,,,,,
+FUJIFILM HOLDINGS CORP,,,,,
+FLUTTER ENTERTAINMENT PLC DI,FLUT,,Equity,Common Stock,Common Stock
+XYLEM INC,XYL,,Equity,Common Stock,Common Stock
+LEIDOS HOLDINGS INC,LDOS,,Equity,Common Stock,Common Stock
+PUBLIC SERVICE ENTERPRISE GP,PEG,,Equity,Common Stock,Common Stock
+QUANTA COMPUTER INC,,,,,
+ERSTE GROUP BANK AG,,,,,
+FAIRFAX FINANCIAL HLDGS LTD,,,,,
+DAIKIN INDUSTRIES LTD,,,,,
+EQUIFAX INC,EFX,,Equity,Common Stock,Common Stock
+OCCIDENTAL PETROLEUM CORP,OXY,,Equity,Common Stock,Common Stock
+SOFTBANK CORP,,,,,
+B3 SA BRASIL BOLSA BALCAO,JPVAN402,,Equity,Equity WRT,Warrant
+CBOE GLOBAL MARKETS INC,CBOE,,Equity,Common Stock,Common Stock
+EXPEDIA GROUP INC,EXPE,,Equity,Common Stock,Common Stock
+EQUITY RESIDENTIAL,EQR,,Equity,REIT,REIT
+FORTIVE CORP,FTV,,Equity,Common Stock,Common Stock
+UNIVERSAL MUSIC GROUP NV,,,,,
+GRUPO MEXICO SAB DE CV SER B,,,,,
+VALE SA,VALE,,Equity,ADR,Depositary Receipt
+DASSAULT SYSTEMES SE,,,,,
+SWISS RE AG,,,,,
+TOYOTA INDUSTRIES CORP,,,,,
+SEKISUI HOUSE LTD,,,,,
+FACTSET RESEARCH SYSTEMS INC,FDS,,Equity,Common Stock,Common Stock
+REPSOL SA,,,,,
+ENEOS HOLDINGS INC,,,,,
+OTP BANK PLC,,,,,
+ANGLOGOLD ASHANTI PLC,AU,,Equity,Common Stock,Common Stock
+LOBLAW COMPANIES LTD,,,,,
+SUN LIFE FINANCIAL INC,SLF,,Equity,Common Stock,Common Stock
+CELLNEX TELECOM SA,,,,,
+THE SAUDI NATIONAL BANK,,,,,
+NATIONAL BANK OF CANADA,,,,,
+FLEX LTD,FLEX,,Equity,Common Stock,Common Stock
+SUN HUNG KAI PROPERTIES,,,,,
+VICI PROPERTIES INC,VICI,,Equity,REIT,REIT
+GE HEALTHCARE TECHNOLOGY,GEHC,,Equity,Common Stock,Common Stock
+EDISON INTERNATIONAL,EIX,,Equity,Common Stock,Common Stock
+SUZUKI MOTOR CORP,,,,,
+ITAU UNIBANCO HOLDING S PREF,,,,,
+ORANGE,OBT,,Equity,Common Stock,Common Stock
+AXIS BANK LTD,,,,,
+BOC HONG KONG HOLDINGS LTD,,,,,
+FORTESCUE LTD,,,,,
+ASE TECHNOLOGY HOLDING CO LT,,,,,
+VODAFONE GROUP PLC,VOD,,Equity,ADR,Depositary Receipt
+WH GROUP LTD,,,,,
+KEYSIGHT TECHNOLOGIES IN,KEYS,,Equity,Common Stock,Common Stock
+DUN & BRADSTREET HOLDINGS IN,DNB,,Equity,Common Stock,Common Stock
+SS&C TECHNOLOGIES HOLDINGS,SSNC,,Equity,Common Stock,Common Stock
+FIFTH THIRD BANCORP,FITB,,Equity,Common Stock,Common Stock
+OTIS WORLDWIDE CORP,OTIS,,Equity,Common Stock,Common Stock
+INSULET CORP,PODD,,Equity,Common Stock,Common Stock
+EXPAND ENERGY CORP,EXE,,Equity,Common Stock,Common Stock
+KEYCORP,KEY,,Equity,Common Stock,Common Stock
+MURATA MANUFACTURING CO LTD,,,,,
+NUCOR CORP,NUE,,Equity,Common Stock,Common Stock
+ALNYLAM PHARMACEUTICALS INC,ALNY,,Equity,Common Stock,Common Stock
+TRADEWEB MARKETS INC CLASS A,TW,,Equity,Common Stock,Common Stock
+INVESCO LTD,IVZ,,Equity,Common Stock,Common Stock
+PRYSMIAN SPA,,,,,
+NOKIA OYJ,NOK,,Equity,ADR,Depositary Receipt
+ERICSSON LM B SHS,,,,,
+STERIS PLC,STE,,Equity,Common Stock,Common Stock
+BANCO BRADESCO SA PREF,,,,,
+PARTNERS GROUP HOLDING AG,,,,,
+DISCO CORP,,,,,
+DOMINO S PIZZA INC,,,,,
+KOTAK MAHINDRA BANK LTD,,,,,
+ARCHER DANIELS MIDLAND CO,ADM,,Equity,Common Stock,Common Stock
+DROPBOX INC CLASS A,DBX,,Equity,Common Stock,Common Stock
+FRANKLIN RESOURCES INC,BEN,,Equity,Common Stock,Common Stock
+ERICSSON (LM) TEL SP ADR,ERIC,,Equity,ADR,Depositary Receipt
+ASM INTERNATIONAL NV,,,,,
+KBC GROUP NV,,,,,
+RESONA HOLDINGS INC,,,,,
+ASSA ABLOY AB B,,,,,
+INTERACTIVE BROKERS GRO CL A,IBKR,,Equity,Common Stock,Common Stock
+DEVON ENERGY CORP,DVN,,Equity,Common Stock,Common Stock
+DAI ICHI LIFE HOLDINGS INC,,,,,
+EVEREST GROUP LTD,EG,,Equity,Common Stock,Common Stock
+FORTIS INC,FTS,,Equity,Common Stock,Common Stock
+EQT CORP,EQT,,Equity,Common Stock,Common Stock
+OTSUKA HOLDINGS CO LTD,,,,,
+HCL TECHNOLOGIES LTD,,,,,
+AVALONBAY COMMUNITIES INC,AVB,,Equity,REIT,REIT
+SBERBANK OF RUSSIA PJSC,,,,,
+TAPESTRY INC,TPR,,Equity,Common Stock,Common Stock
+SAAB AB B,,,,,
+WARNER MUSIC GROUP CORP CL A,WMG,,Equity,Common Stock,Common Stock
+MAKITA CORP,,,,,
+SIKA AG REG,,,,,
+HINDUSTAN UNILEVER LTD,,,,,
+DENSO CORP,,,,,
+BANK RAKYAT INDONESIA PERSER,,,,,
+CENTERPOINT ENERGY INC,CNP,,Equity,Common Stock,Common Stock
+MITSUBISHI ESTATE CO LTD,,,,,
+CREDIT AGRICOLE SA,,,,,
+MITSUI FUDOSAN CO LTD,,,,,
+TATA MOTORS LTD,,,,,
+DOCUSIGN INC,DOCU,,Equity,Common Stock,Common Stock
+INGERSOLL RAND INC,IR,,Equity,Common Stock,Common Stock
+VALE SA SP ADR,VALE,,Equity,ADR,Depositary Receipt
+WR BERKLEY CORP,WRB,,Equity,Common Stock,Common Stock
+IMPERIAL OIL LTD,IMO,,Equity,Common Stock,Common Stock
+BANK MANDIRI PERSERO TBK PT,,,,,
+BAYER AG REG,,,,,
+GRUPO FINANCIERO BANORTE O,,,,,
+LOGITECH INTERNATIONAL REG,LOGI,,Equity,Common Stock,Common Stock
+BUILDERS FIRSTSOURCE INC,BLDR,,Equity,Common Stock,Common Stock
+CTBC FINANCIAL HOLDING CO LT,,,,,
+ACCTON TECHNOLOGY CORP,,,,,
+LKQ CORP,LKQ,,Equity,Common Stock,Common Stock
+CENOVUS ENERGY INC,CVE,,Equity,Common Stock,Common Stock
+TEXAS PACIFIC LAND CORP,TPL,,Equity,Common Stock,Common Stock
+CF INDUSTRIES HOLDINGS INC,CF,,Equity,Common Stock,Common Stock
+SKANDINAVISKA ENSKILDA BAN A,,,,,
+MOSCOW EXCHANGE MICEX RTS PJ,,,,,
+NEXT PLC,,,,,
+ZILLOW GROUP INC   C,Z,,Equity,Common Stock,Common Stock
+ARAMARK,ARMK,,Equity,Common Stock,Common Stock
+CENTRAL JAPAN RAILWAY CO,,,,,
+WOODSIDE ENERGY GROUP LTD,WDS,,Equity,ADR,Depositary Receipt
+HARBOR PANAGORA DYNAMIC LARGE,,,,,
+SWEDBANK AB   A SHARES,,,,,
+ARGENX SE,ARGX,,Equity,ADR,Depositary Receipt
+HOLOGIC INC,HOLX,,Equity,Common Stock,Common Stock
+GENERALI,,,,,
+CATHAY FINANCIAL HOLDING CO,,,,,
+SMURFIT WESTROCK PLC,SW,,Equity,Common Stock,Common Stock
+CAMECO CORP,CCJ,,Equity,Common Stock,Common Stock
+ZIJIN MINING GROUP CO LTD H,,,,,
+SMITH & NEPHEW PLC,SNN,,Equity,ADR,Depositary Receipt
+COMMERZBANK AG,,,,,
+NUTRIEN LTD,NTR,,Equity,Common Stock,Common Stock
+DUPONT DE NEMOURS INC,DD,,Equity,Common Stock,Common Stock
+TERADYNE INC,TER,,Equity,Common Stock,Common Stock
+FUBON FINANCIAL HOLDING CO,,,,,
+INTERCONTINENTAL HOTELS GROU,,,,,
+C.H. ROBINSON WORLDWIDE INC,CHRW,,Equity,Common Stock,Common Stock
+VOLKSWAGEN AG PREF,,,,,
+NATIONAL BANK OF KUWAIT,,,,,
+HUNTINGTON BANCSHARES INC,HBAN,,Equity,Common Stock,Common Stock
+FRESENIUS SE & CO KGAA,,,,,
+FIRST SOLAR INC,FSLR,,Equity,Common Stock,Common Stock
+DANSKE BANK A/S,,,,,
+KUWAIT FINANCE HOUSE,,,,,
+INTACT FINANCIAL CORP,,,,,
+TYLER TECHNOLOGIES INC,TYL,,Equity,Common Stock,Common Stock
+FRANCO NEVADA CORP,FNV,,Equity,Common Stock,Common Stock
+AENA SME SA,,,,,
+INFORMA PLC,,,,,
+KYOCERA CORP,,,,,
+TRACTOR SUPPLY COMPANY,TSCO,,Equity,Common Stock,Common Stock
+WALMART DE MEXICO SAB DE CV,,,,,
+BURLINGTON STORES INC,BURL,,Equity,Common Stock,Common Stock
+AIR CANADA,,,,,
+MICHELIN (CGDE),,,,,
+PEMBINA PIPELINE CORP,PBA,,Equity,Common Stock,Common Stock
+WEYERHAEUSER CO,WY,,Equity,REIT,REIT
+PETROBRAS   PETROLEO BRAS,,,,,
+DNB BANK ASA,,,,,
+SSE PLC,,,,,
+AKAMAI TECHNOLOGIES INC,AKAM,,Equity,Common Stock,Common Stock
+NIPPON EXPRESS HOLDINGS INC,,,,,
+SUN PHARMACEUTICAL INDUS,,,,,
+ISHARES PLC   ISHARES CORE FTS,,,,,
+LEAR CORP,LEA,,Equity,Common Stock,Common Stock
+FOMENTO ECONOMICO MEX SP ADR,FMX,,Equity,ADR,Depositary Receipt
+CONAGRA BRANDS INC,CAG,,Equity,Common Stock,Common Stock
+STANLEY BLACK & DECKER INC,SWK,,Equity,Common Stock,Common Stock
+TELEDYNE TECHNOLOGIES INC,TDY,,Equity,Common Stock,Common Stock
+PTC INC,PTC,,Equity,Common Stock,Common Stock
+SUPER MICRO COMPUTER INC,SMCI,,Equity,Common Stock,Common Stock
+PAN PACIFIC INTERNATIONAL HO,,,,,
+FIRSTENERGY CORP,FE,,Equity,Common Stock,Common Stock
+FRESHPET INC,FRPT,,Equity,Common Stock,Common Stock
+FIRST CITIZENS BCSHS   CL A,FCNCA,,Equity,Common Stock,Common Stock
+DARLING INGREDIENTS INC,DAR,,Equity,Common Stock,Common Stock
+UNIVERSAL HEALTH SERVICES B,UHS,,Equity,Common Stock,Common Stock
+ISETAN MITSUKOSHI HOLDINGS L,,,,,
+IRON MOUNTAIN INC,IRM,,Equity,REIT,REIT
+WARNER BROS DISCOVERY INC,WBD,,Equity,Common Stock,Common Stock
+ABN AMRO BANK NV CVA,,,,,
+COTERRA ENERGY INC,CTRA,,Equity,Common Stock,Common Stock
+AGRICULTURAL BANK OF CHINA H,,,,,
+KUBOTA CORP,,,,,
+SODEXO SA,,,,,
+DOW INC,DOW,,Equity,Common Stock,Common Stock
+GLOBAL PAYMENTS INC,GPN,,Equity,Common Stock,Common Stock
+CARLISLE COS INC,CSL,,Equity,Common Stock,Common Stock
+ESSEX PROPERTY TRUST INC,ESS,,Equity,REIT,REIT
+VERISIGN INC,VRSN,,Equity,Common Stock,Common Stock
+AJINOMOTO CO INC,,,,,
+PACKAGING CORP OF AMERICA,PKG,,Equity,Common Stock,Common Stock
+TERUMO CORP,,,,,
+RAYMOND JAMES FINANCIAL INC,RJF,,Equity,Common Stock,Common Stock
+DOLLARAMA INC,,,,,
+ZEBRA TECHNOLOGIES CORP CL A,ZBRA,,Equity,Common Stock,Common Stock
+MOLINA HEALTHCARE INC,MOH,,Equity,Common Stock,Common Stock
+PETROCHINA CO LTD H,,,,,
+ASUSTEK COMPUTER INC,,,,,
+EAST JAPAN RAILWAY CO,,,,,
+STANDARD BANK GROUP LTD,,,,,
+BIOGEN INC,BIIB,,Equity,Common Stock,Common Stock
+FIDELITY NATIONAL FINANCIAL,FNF,,Equity,Common Stock,Common Stock
+BAXTER INTERNATIONAL INC,BAX,,Equity,Common Stock,Common Stock
+BOLIDEN AB,,,,,
+QATAR NATIONAL BANK,,,,,
+SCHINDLER HOLDING PART CERT,,,,,
+CHURCH & DWIGHT CO INC,CHD,,Equity,Common Stock,Common Stock
+REGAL REXNORD CORP,RRX,,Equity,Common Stock,Common Stock
+JAPAN POST HOLDINGS CO LTD,,,,,
+ABSA GROUP LTD,,,,,
+THOMSON REUTERS CORP,TRI,,Equity,Common Stock,Common Stock
+SGS SA REG,,,,,
+MANHATTAN ASSOCIATES INC,MANH,,Equity,Common Stock,Common Stock
+BAJAJ FINANCE LTD,,,,,
+BANCO DO BRASIL S.A.,,,,,
+CINCINNATI FINANCIAL CORP,CINF,,Equity,Common Stock,Common Stock
+MONGODB INC,MDB,,Equity,Common Stock,Common Stock
+KONINKLIJKE PHILIPS NV,PHG,,Equity,NY Reg Shrs,Depositary Receipt
+TEXTRON INC,TXT,,Equity,Common Stock,Common Stock
+FIRSTRAND LTD,,,,,
+ANTA SPORTS PRODUCTS LTD,,,,,
+GFL ENVIRONMENTAL INC SUB VT,GFL,,Equity,Common Stock,Common Stock
+WHEATON PRECIOUS METALS CORP,WPM,,Equity,Common Stock,Common Stock
+LENOVO GROUP LTD,,,,,
+SAUDI TELECOM CO,,,,,
+COCA COLA HBC AG DI,,,,,
+DTE ENERGY COMPANY,DTE,,Equity,Common Stock,Common Stock
+BROADRIDGE FINANCIAL SOLUTIO,BR,,Equity,Common Stock,Common Stock
+COCA COLA EUROPACIFIC PARTNE,CCEP,,Equity,Common Stock,Common Stock
+ALEXANDRIA REAL ESTATE EQUIT,ARE,,Equity,REIT,REIT
+DOVER CORP,DOV,,Equity,Common Stock,Common Stock
+VERALTO CORP,VLTO,,Equity,Common Stock,Common Stock
+ETERNAL LTD,,,,,
+TELEFONICA SA,TEF,,Equity,ADR,Depositary Receipt
+VULCAN MATERIALS CO,VMC,,Equity,Common Stock,Common Stock
+GUIDEWIRE SOFTWARE INC,GWRE,,Equity,Common Stock,Common Stock
+ICON PLC,ICLR,,Equity,Common Stock,Common Stock
+COLOPLAST B,,,,,
+STEEL DYNAMICS INC,STLD,,Equity,Common Stock,Common Stock
+ZIMMER BIOMET HOLDINGS INC,ZBH,,Equity,Common Stock,Common Stock
+SAUDI BASIC INDUSTRIES CORP,,,,,
+FOX CORP CLASS A,FOXA,,Equity,Common Stock,Common Stock
+AVIVA PLC,,,,,
+JOBY AVIATION INC,JOBY,,Equity,Common Stock,Common Stock
+SAP SE SPONSORED ADR,SAP,,Equity,ADR,Depositary Receipt
+CGI INC,GIB,,Equity,Common Stock,Common Stock
+ATLAS COPCO AB B SHS,,,,,
+BRIDGESTONE CORP,,,,,
+CMS ENERGY CORP,CMS,,Equity,Common Stock,Common Stock
+KELLANOVA,K,,Equity,Common Stock,Common Stock
+TECHNIPFMC PLC,FTI,,Equity,Common Stock,Common Stock
+ASHTEAD GROUP PLC,,,,,
+STMICROELECTRONICS NV,STM,,Equity,NY Reg Shrs,Depositary Receipt
+CHINA PETROLEUM & CHEMICAL H,,,,,
+DSM FIRMENICH AG,,,,,
+TRANSURBAN GROUP,,,,,
+ITAUSA SA,,,,,
+PICC PROPERTY & CASUALTY H,,,,,
+HEXAGON AB B SHS,,,,,
+SANLAM LTD,,,,,
+BUNGE GLOBAL SA,BG,,Equity,Common Stock,Common Stock
+TYSON FOODS INC CL A,TSN,,Equity,Common Stock,Common Stock
+RELIANCE INC,RS,,Equity,Common Stock,Common Stock
+MARTIN MARIETTA MATERIALS,MLM,,Equity,Common Stock,Common Stock
+HINDALCO INDUSTRIES LTD,,,,,
+ORIENTAL LAND CO LTD,,,,,
+INPEX CORP,,,,,
+ZSCALER INC,ZS,,Equity,Common Stock,Common Stock
+SYMBOTIC INC,SYM,,Equity,Common Stock,Common Stock
+SWISS LIFE HOLDING AG REG,,,,,
+UNI PRESIDENT ENTERPRISES CO,,,,,
+SYMRISE AG,,,,,
+EIFFAGE,,,,,
+EVOLUTION AB,,,,,
+SUNCORP GROUP LTD,,,,,
+MARKETAXESS HOLDINGS INC,MKTX,,Equity,Common Stock,Common Stock
+KAO CORP,,,,,
+COMMVAULT SYSTEMS INC,CVLT,,Equity,Common Stock,Common Stock
+DEMANT A/S,,,,,
+QUEST DIAGNOSTICS INC,DGX,,Equity,Common Stock,Common Stock
+ENGIE,,,,,
+LABCORP HOLDINGS INC,LH,,Equity,Common Stock,Common Stock
+SOUTHERN COPPER CORP,SCCO,,Equity,Common Stock,Common Stock
+MERCK KGAA,,,,,
+WIX.COM LTD,WIX,,Equity,Common Stock,Common Stock
+WATSCO INC,WSO,,Equity,Common Stock,Common Stock
+SANDVIK AB,,,,,
+GEELY AUTOMOBILE HOLDINGS LT,,,,,
+SHRIRAM FINANCE LTD,,,,,
+SUNNY OPTICAL TECH,,,,,
+AKER BP ASA,,,,,
+ULTA BEAUTY INC,ULTA,,Equity,Common Stock,Common Stock
+HYATT HOTELS CORP   CL A,H,,Equity,Common Stock,Common Stock
+NIDEC CORP,,,,,
+CHINA RESOURCES LAND LTD,,,,,
+WSP GLOBAL INC,,,,,
+TOURMALINE OIL CORP,,,,,
+VAIL RESORTS INC,MTN,,Equity,Common Stock,Common Stock
+MARUTI SUZUKI INDIA LTD,,,,,
+HF SINCLAIR CORP,DINO,,Equity,Common Stock,Common Stock
+INTERTEK GROUP PLC,,,,,
+SINGAPORE TELECOMMUNICATIONS,,,,,
+MARKEL GROUP INC,MKL,,Equity,Common Stock,Common Stock
+WEC ENERGY GROUP INC,WEC,,Equity,Common Stock,Common Stock
+LIBERTY MEDIA CORP FORMULA C,FWONK,,Equity,Tracking Stk,Common Stock
+MCCORMICK & CO NON VTG SHRS,MKC,,Equity,Common Stock,Common Stock
+BHARAT ELECTRONICS LTD,,,,,
+ON HOLDING AG CLASS A,ONON,,Equity,Common Stock,Common Stock
+THALES SA,,,,,
+SANDOZ GROUP AG,,,,,
+HAIER SMART HOME CO LTD H,,,,,
+UPM KYMMENE OYJ,,,,,
+BROOKFIELD ASSET MGMT A,BAM,,Equity,Common Stock,Common Stock
+RPM INTERNATIONAL INC,RPM,,Equity,Common Stock,Common Stock
+CK HUTCHISON HOLDINGS LTD,,,,,
+ESTEE LAUDER COMPANIES CL A,EL,,Equity,Common Stock,Common Stock
+SAUDI ARABIAN MINING CO,,,,,
+CORPAY INC,CPAY,,Equity,Common Stock,Common Stock
+FIRST ABU DHABI BANK PJSC,,,,,
+HEICO CORP CLASS A,HEI/A,,Equity,Common Stock,Common Stock
+COOPER COS INC/THE,COO,,Equity,Common Stock,Common Stock
+NTT DATA GROUP CORP,,,,,
+VEOLIA ENVIRONNEMENT,,,,,
+JABIL INC,JBL,,Equity,Common Stock,Common Stock
+PPL CORP,PPL,,Equity,Common Stock,Common Stock
+VENTAS INC,VTR,,Equity,REIT,REIT
+CLOROX COMPANY,CLX,,Equity,Common Stock,Common Stock
+BUNZL PLC,,,,,
+PKO BANK POLSKI SA,,,,,
+GLOBAL E ONLINE LTD,GLBE,,Equity,Common Stock,Common Stock
+GEBERIT AG REG,,,,,
+LAS VEGAS SANDS CORP,LVS,,Equity,Common Stock,Common Stock
+STATE BANK OF INDIA,,,,,
+ACWA POWER CO,,,,,
+ALCHIP TECHNOLOGIES LTD,,,,,
+CIMB GROUP HOLDINGS BHD,,,,,
+PRUDENTIAL PLC,PUK,,Equity,ADR,Depositary Receipt
+MIDEA GROUP CO LTD A,,,,,
+ABU DHABI ISLAMIC BANK,,,,,
+ESSITY AKTIEBOLAG B,,,,,
+RESTAURANT BRANDS INTERN,QSR,,Equity,Common Stock,Common Stock
+HEICO CORP,HEI,,Equity,Common Stock,Common Stock
+ITC LTD,,,,,
+NTPC LTD,,,,,
+ALUMINUM CORP OF CHINA LTD H,,,,,
+WEG SA,,,,,
+ASE TECHNOLOGY HOLDING  ADR,ASX,,Equity,ADR,Depositary Receipt
+YAGEO CORPORATION,,,,,
+ASTELLAS PHARMA INC,,,,,
+MEGA FINANCIAL HOLDING CO LT,,,,,
+PUIG BRANDS SA B,,,,,
+YUANTA FINANCIAL HOLDING CO,,,,,
+INTL FLAVORS & FRAGRANCES,IFF,,Equity,Common Stock,Common Stock
+JACKSON FINANCIAL INC A,JXN,,Equity,Common Stock,Common Stock
+ALBEMARLE CORP,ALB,,Equity,Common Stock,Common Stock
+FOMENTO ECONOMICO MEXICA UBD,,,,,
+SIEMENS HEALTHINEERS AG,,,,,
+HUBBELL INC,HUBB,,Equity,Common Stock,Common Stock
+FERROVIAL SE,FER,,Equity,Common Stock,Common Stock
+PENTAIR PLC,PNR,,Equity,Common Stock,Common Stock
+TELKOM INDONESIA PERSERO TBK,TLK,,Equity,ADR,Depositary Receipt
+QBE INSURANCE GROUP LTD,,,,,
+WOOLWORTHS GROUP LTD,,,,,
+BANK LEUMI LE ISRAEL,,,,,
+AMEREN CORPORATION,AEE,,Equity,Common Stock,Common Stock
+KERING,,,,,
+ALDAR PROPERTIES PJSC,,,,,
+AMERICAN FINANCIAL GROUP INC,AFG,,Equity,Common Stock,Common Stock
+AP MOLLER MAERSK A/S B,,,,,
+EMIRATES TELECOM GROUP CO,,,,,
+KONE OYJ B,,,,,
+KONINKLIJKE KPN NV,,,,,
+REALTEK SEMICONDUCTOR CORP,,,,,
+ISUZU MOTORS LTD,,,,,
+BALL CORP,BALL,,Equity,Common Stock,Common Stock
+EMIRATES NBD PJSC,,,,,
+H WORLD GROUP LTD ADR,HTHT,,Equity,ADR,Depositary Receipt
+PUBLIC BANK BERHAD,,,,,
+HANNOVER RUECK SE,,,,,
+LI AUTO INC CLASS A,,,,,
+MOLSON COORS BEVERAGE CO   B,TAP,,Equity,Common Stock,Common Stock
+CIPLA LTD,,,,,
+HEIDELBERG MATERIALS AG,,,,,
+PRINCIPAL FINANCIAL GROUP,PFG,,Equity,Common Stock,Common Stock
+UNITED MICROELECTRONICS CORP,UMC,,Equity,ADR,Depositary Receipt
+GALDERMA GROUP AG,,,,,
+TRENT LTD FOREIGN,,,,,
+COLES GROUP LTD,,,,,
+SANTOS LTD,,,,,
+INDIAN HOTELS CO LTD,,,,,
+NETEASE INC ADR,NTES,,Equity,ADR,Depositary Receipt
+INVITATION HOMES INC,INVH,,Equity,REIT,REIT
+BIM BIRLESIK MAGAZALAR AS,,,,,
+PETROLEO BRASILEIRO SPON ADR,PBR,,Equity,ADR,Depositary Receipt
+LEONARDO SPA,,,,,
+CHINA MERCHANTS BANK A,,,,,
+CAPITEC BANK HOLDINGS LTD,,,,,
+INTERNATIONAL PAPER CO,IP,,Equity,Common Stock,Common Stock
+ATMOS ENERGY CORP,ATO,,Equity,Common Stock,Common Stock
+AEON CO LTD,,,,,
+DRAFTKINGS INC CL A,DKNG,,Equity,Common Stock,Common Stock
+PLANET FITNESS INC   CL A,PLNT,,Equity,Common Stock,Common Stock
+ITAU UNIBANCO H SPON PRF ADR,ITUB,,Equity,ADR,Depositary Receipt
+PRIO SA,,,,,
+GLOBANT SA,GLOB,,Equity,Common Stock,Common Stock
+EVERSOURCE ENERGY,ES,,Equity,Common Stock,Common Stock
+CHINA SHENHUA ENERGY CO H,,,,,
+RWE AG,,,,,
+RED ROCK RESORTS INC CLASS A,RRR,,Equity,Common Stock,Common Stock
+INGREDION INC,INGR,,Equity,Common Stock,Common Stock
+COREBRIDGE FINANCIAL INC,CRBG,,Equity,Common Stock,Common Stock
+BWX TECHNOLOGIES INC,BWXT,,Equity,Common Stock,Common Stock
+CHUNGHWA TELECOM CO LTD,CHT,,Equity,ADR,Depositary Receipt
+LEGAL & GENERAL GROUP PLC,,,,,
+UNITED THERAPEUTICS CORP,UTHR,,Equity,Common Stock,Common Stock
+ASTRA INTERNATIONAL TBK PT,,,,,
+STRATEGIC EDUCATION INC,STRA,,Equity,Common Stock,Common Stock
+CIA SANEAMENTO BASICO DE SP,,,,,
+BAYCURRENT INC,,,,,
+HINDUSTAN AERONAUTICS LTD,,,,,
+ALIGN TECHNOLOGY INC,ALGN,,Equity,Common Stock,Common Stock
+CURTISS WRIGHT CORP,CW,,Equity,Common Stock,Common Stock
+E.SUN FINANCIAL HOLDING CO,,,,,
+WIWYNN CORP,,,,,
+CHINA LIFE INSURANCE CO H,,,,,
+GROUPE BRUXELLES LAMBERT NV,,,,,
+BERKSHIRE HATHAWAY INC CL A,BRK/A,,Equity,Common Stock,Common Stock
+SAMPO OYJ A SHS,,,,,
+JAMES HARDIE INDUSTRIES CDI,,,,,
+CHROMA ATE INC,,,,,
+TECK RESOURCES LTD CLS B,TECK,,Equity,Common Stock,Common Stock
+GENUINE PARTS CO,GPC,,Equity,Common Stock,Common Stock
+NEDBANK GROUP LTD,,,,,
+FORTUNE BRANDS INNOVATIONS I,FBIN,,Equity,Common Stock,Common Stock
+NOVATEK MICROELECTRONICS COR,,,,,
+KIMCO REALTY CORP,KIM,,Equity,REIT,REIT
+MGIC INVESTMENT CORP,MTG,,Equity,Common Stock,Common Stock
+F5 INC,FFIV,,Equity,Common Stock,Common Stock
+AMERICA MOVIL SAB DE C SER B,,,,,
+AFFILIATED MANAGERS GROUP,AMG,,Equity,Common Stock,Common Stock
+TATA STEEL LTD,,,,,
+AMCOR PLC,AMCR,,Equity,Common Stock,Common Stock
+SOJITZ CORP,,,,,
+KE HOLDINGS INC ADR,BEKE,,Equity,ADR,Depositary Receipt
+SBI LIFE INSURANCE CO LTD,,,,,
+WINGSTOP INC,WING,,Equity,Common Stock,Common Stock
+KAJIMA CORP,,,,,
+NISOURCE INC,NI,,Equity,Common Stock,Common Stock
+MALAYAN BANKING BHD,,,,,
+VIRTU FINANCIAL INC CLASS A,VIRT,,Equity,Common Stock,Common Stock
+ACS ACTIVIDADES CONS Y SERV,,,,,
+TWILIO INC   A,TWLO,,Equity,Common Stock,Common Stock
+INDUS TOWERS LTD,,,,,
+SUN COMMUNITIES INC,SUI,,Equity,REIT,REIT
+RICOH CO LTD,,,,,
+ACUITY INC,AYI,,Equity,Common Stock,Common Stock
+NOV INC,NOV,,Equity,Common Stock,Common Stock
+BANK PEKAO SA,,,,,
+A2A SPA,,,,,
+WEICHAI POWER CO LTD H,,,,,
+STRAUMANN HOLDING AG REG,,,,,
+TECH MAHINDRA LTD,,,,,
+QUEBECOR INC   CL B,,,,,
+SAUDI AWWAL BANK,,,,,
+AMBEV SA,ABEV,,Equity,ADR,Depositary Receipt
+KYNDRYL HOLDINGS INC,KD,,Equity,Common Stock,Common Stock
+AKBANK T.A.S.,,,,,
+SHOPRITE HOLDINGS LTD,,,,,
+OGE ENERGY CORP,OGE,,Equity,Common Stock,Common Stock
+SUMITOMO ELECTRIC INDUSTRIES,,,,,
+HORIZON ROBOTICS INC,,,,,
+LUPIN LTD,,,,,
+HEALTHPEAK PROPERTIES INC,DOC,,Equity,REIT,REIT
+AVERY DENNISON CORP,AVY,,Equity,Common Stock,Common Stock
+APTARGROUP INC,ATR,,Equity,Common Stock,Common Stock
+REDDIT INC CL A,RDDT,,Equity,Common Stock,Common Stock
+LOJAS RENNER S.A.,JPVAN400,,Equity,Equity WRT,Warrant
+EXELIXIS INC,EXEL,,Equity,Common Stock,Common Stock
+WULIANGYE YIBIN CO LTD A,,,,,
+BROTHER INDUSTRIES LTD,,,,,
+BB SEGURIDADE PARTICIPACOES,,,,,
+CELESTICA INC,CLS,,Equity,Common Stock,Common Stock
+ALLIANT ENERGY CORP,LNT,,Equity,Common Stock,Common Stock
+PANDORA A/S,,,,,
+SWISSCOM AG REG,,,,,
+GOLD FIELDS LTD,GFI,,Equity,ADR,Depositary Receipt
+CIRRUS LOGIC INC,CRUS,,Equity,Common Stock,Common Stock
+APOLLO HOSPITALS ENTERPRISE,,,,,
+BERKELEY GROUP HOLDINGS/THE,,,,,
+RIYAD BANK,,,,,
+QIFU TECHNOLOGY INC,,,,,
+VESTAS WIND SYSTEMS A/S,,,,,
+CROCS INC,CROX,,Equity,Common Stock,Common Stock
+SVENSKA HANDELSBANKEN A SHS,,,,,
+AKZO NOBEL N.V.,,,,,
+ETIHAD ETISALAT CO,,,,,
+CENTRAIS ELETRICAS BRASILIER,,,,,
+CHINA PACIFIC INSURANCE GR H,,,,,
+PERFORMANCE FOOD GROUP CO,PFGC,,Equity,Common Stock,Common Stock
+TENCENT MUSIC ENTERTAINM ADR,TME,,Equity,ADR,Depositary Receipt
+SINOPHARM GROUP CO H,,,,,
+AGEAS,,,,,
+BHARAT PETROLEUM CORP LTD,,,,,
+PEGATRON CORP,,,,,
+FLOWSERVE CORP,FLS,,Equity,Common Stock,Common Stock
+POWER FINANCE CORPORATION,,,,,
+JIANGSU HENGRUI PHARMACEUT A,,,,,
+KERRY GROUP PLC A,,,,,
+BANCO BRADESCO ADR,BBD,,Equity,ADR,Depositary Receipt
+SHIMANO INC,,,,,
+KUNLUN ENERGY CO LTD,,,,,
+M/I HOMES INC,MHO,,Equity,Common Stock,Common Stock
+LARGAN PRECISION CO LTD,,,,,
+GAIL INDIA LTD,,,,,
+CHAROEN POKPHAND FOOD FORGN,,,,,
+WIPRO LTD,WIT,,Equity,ADR,Depositary Receipt
+LIGHT & WONDER INC,LNW,,Equity,Common Stock,Common Stock
+YANGZIJIANG SHIPBUILDING,,,,,
+CITIC SECURITIES CO LTD H,,,,,
+DUBAI ISLAMIC BANK,,,,,
+BANK NEGARA INDONESIA PERSER,,,,,
+CLICKS GROUP LTD,,,,,
+QATAR ISLAMIC BANK,,,,,
+BPER BANCA SPA,,,,,
+HDFC BANK LTD ADR,HDB,,Equity,ADR,Depositary Receipt
+INTERGLOBE AVIATION LTD,,,,,
+REC LTD,,,,,
+ARAB NATIONAL BANK,,,,,
+ONO PHARMACEUTICAL CO LTD,,,,,
+WESTERN UNION CO,WU,,Equity,Common Stock,Common Stock
+SLM CORP,SLM,,Equity,Common Stock,Common Stock
+INCYTE CORP,INCY,,Equity,Common Stock,Common Stock
+ABU DHABI COMMERCIAL BANK,,,,,
+FIGS INC CLASS A,FIGS,,Equity,Common Stock,Common Stock
+KB HOME,KBH,,Equity,Common Stock,Common Stock
+TENAGA NASIONAL BHD,,,,,
+BEONE MEDICINES LTD,ONC,,Equity,ADR,Depositary Receipt
+MAX HEALTHCARE INSTITUTE LTD,,,,,
+ASIAN PAINTS LTD,,,,,
+FRESNILLO PLC,,,,,
+ORLEN SA,,,,,
+JIO FINANCIAL SERVICES LTD,,,,,
+RADIAN GROUP INC,RDN,,Equity,Common Stock,Common Stock
+HDFC ASSET MANAGEMENT CO LTD,,,,,
+CUMMINS INDIA LTD,,,,,
+BIDVEST GROUP LTD,,,,,
+AES CORP,AES,,Equity,Common Stock,Common Stock
+AMBEV SA ADR,ABEV,,Equity,ADR,Depositary Receipt
+POP MART INTERNATIONAL GROUP,,,,,
+LONGFOR GROUP HOLDINGS LTD,,,,,
+ALINMA BANK,,,,,
+NEW ORIENTAL EDUCATION & TEC,,,,,
+DAVITA INC,DVA,,Equity,Common Stock,Common Stock
+RAIA DROGASIL SA,,,,,
+SINOPAC FINANCIAL HOLDINGS,,,,,
+FIRST FINANCIAL HOLDING CO,,,,,
+HERO MOTOCORP LTD,,,,,
+HAVELLS INDIA LTD,,,,,
+TURK HAVA YOLLARI AO,,,,,
+DR. REDDY S LABORATORIES,,,,,
+CHOLAMANDALAM INVESTMENT AND,,,,,
+GRUPO AEROPORT DEL SURESTE B,,,,,
+JAZZ PHARMACEUTICALS PLC,JAZZ,,Equity,Common Stock,Common Stock
+PVH CORP,PVH,,Equity,Common Stock,Common Stock
+GODREJ PROPERTIES LTD,,,,,
+WISTRON CORP,,,,,
+CHINA CITIC BANK CORP LTD H,,,,,
+HDFC LIFE INSURANCE CO LTD,,,,,
+CP ALL PCL NVDR,,,,,
+NOBLE CORP PLC,NE,,Equity,Common Stock,Common Stock
+UNIPOL ASSICURAZIONI SPA,,,,,
+NONGFU SPRING CO LTD H,,,,,
+JARDINE MATHESON HOLDINGS,,,,,
+THE FOSCHINI GROUP LTD,,,,,
+TREEHOUSE FOODS INC,THS,,Equity,Common Stock,Common Stock
+CHEWY INC  CLASS A,CHWY,,Equity,Common Stock,Common Stock
+TINGYI (CAYMAN ISLN) HLDG CO,,,,,
+OIL & NATURAL GAS CORP LTD,,,,,
+ROYAL GOLD INC,RGLD,,Equity,Common Stock,Common Stock
+SUMITOMO FORESTRY CO LTD,,,,,
+BAJAJ AUTO LTD,,,,,
+KANZHUN LTD   ADR,BZ,,Equity,ADR,Depositary Receipt
+TOLL BROTHERS INC,TOL,,Equity,Common Stock,Common Stock
+ALUMINUM CORP OF CHINA LTD A,,,,,
+FIRST INDUSTRIAL REALTY TR,FR,,Equity,REIT,REIT
+SINO BIOPHARMACEUTICAL,,,,,
+MTN GROUP LTD,,,,,
+CEMEX SAB CPO,,,,,
+OSAKA GAS CO LTD,,,,,
+REPLIGEN CORP,RGEN,,Equity,Common Stock,Common Stock
+SERVICE CORP INTERNATIONAL,SCI,,Equity,Common Stock,Common Stock
+INPOST SA,,,,,
+NESTLE INDIA LTD,,,,,
+RALPH LAUREN CORP,RL,,Equity,Common Stock,Common Stock
+CHINA RESOURCES GAS GROUP LT,,,,,
+EQUATORIAL ENERGIA SA   ORD,,,,,
+MOWI ASA,,,,,
+BOOT BARN HOLDINGS INC,BOOT,,Equity,Common Stock,Common Stock
+KGI FINANCIAL HOLDING CO LTD,,,,,
+COLGATE PALMOLIVE (INDIA),,,,,
+ASSURANT INC,AIZ,,Equity,Common Stock,Common Stock
+ASAHI KASEI CORP,,,,,
+BANCO BTG PACTUAL SA UNIT,,,,,
+JM SMUCKER CO/THE,SJM,,Equity,Common Stock,Common Stock
+EMBRAER SA,ERJ,,Equity,ADR,Depositary Receipt
+CASEY S GENERAL STORES INC,,,,,
+MAXIMUS INC,MMS,,Equity,Common Stock,Common Stock
+ANTERO RESOURCES CORP,AR,,Equity,Common Stock,Common Stock
+CITIC SECURITIES CO A,,,,,
+PETRONET LNG LTD,,,,,
+ASPEN PHARMACARE HOLDINGS LT,,,,,
+COAL INDIA LTD,,,,,
+BANCO DE CHILE,BCH,,Equity,ADR,Depositary Receipt
+ENERGIZER HOLDINGS INC,ENR,,Equity,Common Stock,Common Stock
+MIDEA GROUP CO LTD H,,,,,
+EVERGREEN MARINE CORP LTD,,,,,
+BOUYGUES SA,,,,,
+FUJI ELECTRIC CO LTD,,,,,
+TORRENT PHARMACEUTICALS LTD,,,,,
+DIVI S LABORATORIES LTD,,,,,
+WUXI BIOLOGICS CAYMAN INC,,,,,
+CARREFOUR SA,,,,,
+NATIONAL BANK OF GREECE,,,,,
+CITIC LTD,,,,,
+VARUN BEVERAGES LTD,,,,,
+DAITO TRUST CONSTRUCT CO LTD,,,,,
+PERSISTENT SYSTEMS LTD,,,,,
+PIRAEUS FINANCIAL HOLDINGS S,,,,,
+TAIWAN COOPERATIVE FINANCIAL,,,,,
+NARI TECHNOLOGY CO LTD A,,,,,
+TAYLOR MORRISON HOME CORP,TMHC,,Equity,Common Stock,Common Stock
+BANK OF BARODA,,,,,
+STIFEL FINANCIAL CORP,SF,,Equity,Common Stock,Common Stock
+BANK ALBILAD,,,,,
+BOISE CASCADE CO,BCC,,Equity,Common Stock,Common Stock
+ALLISON TRANSMISSION HOLDING,ALSN,,Equity,Common Stock,Common Stock
+JD LOGISTICS INC,,,,,
+BID CORP LTD,,,,,
+SINGAPORE EXCHANGE LTD,,,,,
+STOCKLAND,,,,,
+KIMBERLY CLARK DE MEXICO A,,,,,
+PRO MEDICUS LTD,,,,,
+WUXI APPTEC CO LTD H,,,,,
+ADANI PORTS AND SPECIAL ECON,,,,,
+HOSHIZAKI CORP,,,,,
+VODACOM GROUP LTD,,,,,
+GMR AIRPORTS LTD,,,,,
+ELM CO,,,,,
+HEALTHEQUITY INC,HQY,,Equity,Common Stock,Common Stock
+ANHUI CONCH CEMENT CO LTD H,,,,,
+AGCO CORP,AGCO,,Equity,Common Stock,Common Stock
+ASIA VITAL COMPONENTS,,,,,
+XPENG INC   CLASS A SHARES,,,,,
+SHIONOGI & CO LTD,,,,,
+KODIAK GAS SERVICES INC,KGS,,Equity,Common Stock,Common Stock
+TERNIUM SA SPONSORED ADR,TX,,Equity,ADR,Depositary Receipt
+MOL HUNGARIAN OIL AND GAS PL,,,,,
+GRASIM INDUSTRIES LTD,,,,,
+IDEMITSU KOSAN CO LTD,,,,,
+BANK OF COMMUNICATIONS CO H,,,,,
+ALLY FINANCIAL INC,ALLY,,Equity,Common Stock,Common Stock
+SABIC AGRI NUTRIENTS CO,,,,,
+BYD ELECTRONIC INTL CO LTD,,,,,
+UNITED TRACTORS TBK PT,,,,,
+CHINA YANGTZE POWER CO LTD A,,,,,
+POU CHEN,,,,,
+DIPLOMA PLC,,,,,
+INTL CONTAINER TERM SVCS INC,,,,,
+PING AN BANK CO LTD A,,,,,
+PEGASYSTEMS INC,PEGA,,Equity,Common Stock,Common Stock
+VEDANTA LTD,VEDL,,Equity,ADR,Depositary Receipt
+SHENZHEN MINDRAY BIO MEDIC A,,,,,
+HUA NAN FINANCIAL HOLDINGS C,,,,,
+SUMITOMO MITSUI TRUST GROUP,,,,,
+MR PRICE GROUP LTD,,,,,
+GALAXY ENTERTAINMENT GROUP L,,,,,
+BIRKENSTOCK HOLDING PLC,BIRK,,Equity,Common Stock,Common Stock
+DELTA ELECTRONICS THAI FORGN,,,,,
+SEKISUI CHEMICAL CO LTD,,,,,
+EICHER MOTORS LTD,,,,,
+THE CAMPBELL S COMPANY,,,,,
+MACNICA HOLDINGS INC,,,,,
+SYLVAMO CORP,SLVM,,Equity,Common Stock,Common Stock
+SUZLON ENERGY LTD,,,,,
+BAJAJ FINSERV LTD,,,,,
+PTT EXPLOR & PROD PCL NVDR,,,,,
+TATA POWER CO LTD,,,,,
+BENTLEY SYSTEMS INC CLASS B,BSY,,Equity,Common Stock,Common Stock
+CHINA MENGNIU DAIRY CO,,,,,
+POWSZECHNY ZAKLAD UBEZPIECZE,,,,,
+JEFFERIES FINANCIAL GROUP IN,JEF,,Equity,Common Stock,Common Stock
+AMDOCS LTD,DOX,,Equity,Common Stock,Common Stock
+CEMEX SAB SPONS ADR PART CER,CX,,Equity,ADR,Depositary Receipt
+INTERNATIONAL GAMES SYSTEM C,,,,,
+E INK HOLDINGS INC,,,,,
+BLUE OWL CAPITAL INC,OWL,,Equity,Common Stock,Common Stock
+TONGCHENG TRAVEL HOLDINGS LT,,,,,
+CHINA STEEL CORP,,,,,
+CENTRAL PATTANA PCL NVDR,,,,,
+JBS SA,JPM229,,Equity,Equity WRT,Warrant
+TERRENO REALTY CORP,TRNO,,Equity,REIT,REIT
+IPG PHOTONICS CORP,IPGP,,Equity,Common Stock,Common Stock
+DR SULAIMAN AL HABIB MEDICAL,,,,,
+ALMARAI CO,,,,,
+BERRY GLOBAL GROUP INC,,,,,
+BYD CO LTD  A,,,,,
+SUZANO SA,SUZ,,Equity,ADR,Depositary Receipt
+GRUPO AEROPORT DEL PACIFIC B,,,,,
+WANT WANT CHINA HOLDINGS LTD,,,,,
+BANK HAPOALIM BM,,,,,
+PB FINTECH LTD,,,,,
+TOYOTA TSUSHO CORP,,,,,
+PERSIMMON PLC,,,,,
+DLF LTD,,,,,
+BANK OF IRELAND GROUP PLC,,,,,
+KASIKORNBANK PCL NVDR,,,,,
+EUROBANK ERGASIAS SERVICES A,,,,,
+NORTHERN STAR RESOURCES LTD,,,,,
+DIXON TECHNOLOGIES INDIA LTD,,,,,
+EASTGROUP PROPERTIES INC,EGP,,Equity,REIT,REIT
+DELTA ELECTRONICS THAI NVDR,,,,,
+CHINA RESOURCES POWER HOLDIN,,,,,
+NOVA LTD,NVMI,,Equity,Common Stock,Common Stock
+INNER MONGOLIA YILI INDUS A,,,,,
+SHENZHOU INTERNATIONAL GROUP,,,,,
+CYTOKINETICS INC,CYTK,,Equity,Common Stock,Common Stock
+RITHM CAPITAL CORP,RITM,,Equity,REIT,REIT
+KINGFISHER PLC,,,,,
+JAPAN POST BANK CO LTD,,,,,
+KBR INC,KBR,,Equity,Common Stock,Common Stock
+HEINEKEN HOLDING NV,,,,,
+BIPROGY INC,,,,,
+DENTSPLY SIRONA INC,XRAY,,Equity,Common Stock,Common Stock
+AVENUE SUPERMARTS LTD,,,,,
+KIRBY CORP,KEX,,Equity,Common Stock,Common Stock
+CEZ AS,,,,,
+MARKS & SPENCER GROUP PLC,,,,,
+CHINA RESOURCES BEVERAGE HOL,,,,,
+HAIDILAO INTERNATIONAL HOLDI,,,,,
+NVENT ELECTRIC PLC,NVT,,Equity,Common Stock,Common Stock
+CARPENTER TECHNOLOGY,CRS,,Equity,Common Stock,Common Stock
+EMEMORY TECHNOLOGY INC,,,,,
+TCC GROUP HOLDINGS CO LTD,,,,,
+TELEKOM MALAYSIA BHD,,,,,
+IMPALA PLATINUM HOLDINGS LTD,,,,,
+OVINTIV INC,OVV,,Equity,Common Stock,Common Stock
+EMPIRE CO LTD  A,,,,,
+CHINA TOWER CORP LTD H,,,,,
+DUOLINGO,DUOL,,Equity,Common Stock,Common Stock
+COMPAL ELECTRONICS,,,,,
+VIBRA ENERGIA SA,,,,,
+MERIT MEDICAL SYSTEMS INC,MMSI,,Equity,Common Stock,Common Stock
+OOREDOO QPSC,,,,,
+LITE ON TECHNOLOGY CORP,,,,,
+TAIWAN MOBILE CO LTD,,,,,
+PIDILITE INDUSTRIES LTD,,,,,
+IND & COMM BK OF CHINA A,,,,,
+SIEMENS LTD,,,,,
+NISSAN MOTOR CO LTD,,,,,
+ABB INDIA LTD,,,,,
+CACI INTERNATIONAL INC  CL A,CACI,,Equity,Common Stock,Common Stock
+PROCORE TECHNOLOGIES INC,PCOR,,Equity,Common Stock,Common Stock
+GENMAB A/S,GMAB,,Equity,ADR,Depositary Receipt
+CROWN HOLDINGS INC,CCK,,Equity,Common Stock,Common Stock
+TAISHIN FINANCIAL HOLDING,,,,,
+JSW STEEL LTD,,,,,
+NNN REIT INC,NNN,,Equity,REIT,REIT
+MAKEMYTRIP LTD,MMYT,,Equity,Common Stock,Common Stock
+UPL LTD,,,,,
+DYNATRACE INC,DT,,Equity,Common Stock,Common Stock
+ARROW ELECTRONICS INC,ARW,,Equity,Common Stock,Common Stock
+TENET HEALTHCARE CORP,THC,,Equity,Common Stock,Common Stock
+BDO UNIBANK INC,,,,,
+TATA CONSUMER PRODUCTS LTD,,,,,
+CHINA OVERSEAS LAND & INVEST,,,,,
+GEA GROUP AG,,,,,
+ASSURED GUARANTY LTD,AGO,,Equity,Common Stock,Common Stock
+ARMSTRONG WORLD INDUSTRIES,AWI,,Equity,Common Stock,Common Stock
+INFO EDGE INDIA LTD,,,,,
+TVS MOTOR CO LTD,,,,,
+IA FINANCIAL CORP INC,,,,,
+JANUS HENDERSON GROUP PLC,JHG,,Equity,Common Stock,Common Stock
+SEI INVESTMENTS COMPANY,SEIC,,Equity,Common Stock,Common Stock
+ADNOC DRILLING CO PJSC,,,,,
+KINGSOFT CORP LTD,,,,,
+AVNET INC,AVT,,Equity,Common Stock,Common Stock
+BRITANNIA INDUSTRIES LTD,,,,,
+T&D HOLDINGS INC,,,,,
+CAL MAINE FOODS INC,CALM,,Equity,Common Stock,Common Stock
+PTT PCL NVDR,,,,,
+GERDAU SA PREF,,,,,
+BILIBILI INC CLASS Z,,,,,
+DISCOVERY LTD,,,,,
+BRITISH AMERICAN TOB SP ADR,BTI,,Equity,ADR,Depositary Receipt
+BOX INC CLASS A,BOX,,Equity,Common Stock,Common Stock
+MGM RESORTS INTERNATIONAL,MGM,,Equity,Common Stock,Common Stock
+CHART INDUSTRIES INC,GTLS,,Equity,Common Stock,Common Stock
+BXP INC,BXP,,Equity,REIT,REIT
+INDUSTRIES QATAR,,,,,
+MAZDA MOTOR CORP,,,,,
+HOTAI MOTOR COMPANY LTD,,,,,
+LY CORP,,,,,
+INNOVENT BIOLOGICS INC,,,,,
+CARVANA CO,CVNA,,Equity,Common Stock,Common Stock
+WILLSCOT HOLDINGS CORP,WSC,,Equity,Common Stock,Common Stock
+ENN ENERGY HOLDINGS LTD,,,,,
+AIB GROUP PLC,,,,,
+FUYAO GLASS INDUSTRY GROUP A,,,,,
+PENUMBRA INC,PEN,,Equity,Common Stock,Common Stock
+ONTO INNOVATION INC,ONTO,,Equity,Common Stock,Common Stock
+SEIKO EPSON CORP,,,,,
+PING AN INSURANCE GROUP CO A,,,,,
+SUNGROW POWER SUPPLY CO LT A,,,,,
+CK ASSET HOLDINGS LTD,,,,,
+UNIBAIL RODAMCO WESTFIELD,,,,,
+VOLTRONIC POWER TECHNOLOGY,,,,,
+COSCO SHIPPING HOLDINGS CO H,,,,,
+GRUMA S.A.B. B,,,,,
+LUXSHARE PRECISION INDUSTR A,,,,,
+NITTO DENKO CORP,,,,,
+ALFA LAVAL AB,,,,,
+GLOBALWAFERS CO LTD,,,,,
+AIR LIQUIDE SA,,,,,
+UNIMICRON TECHNOLOGY CORP,,,,,
+PTT EXPLORATION & PROD FOR,,,,,
+HENGAN INTL GROUP CO LTD,,,,,
+AGC INC,,,,,
+MACERICH CO/THE,MAC,,Equity,REIT,REIT
+VIPSHOP HOLDINGS LTD   ADR,VIPS,,Equity,ADR,Depositary Receipt
+AEGON LTD,AEG,,Equity,NY Reg Shrs,Depositary Receipt
+ZIJIN MINING GROUP CO LTD A,,,,,
+UNITED SPIRITS LTD,,,,,
+MITSUBISHI HC CAPITAL INC,,,,,
+MARICO LTD,,,,,
+AUTOLIV INC,ALV,,Equity,Common Stock,Common Stock
+PRESIDENT CHAIN STORE CORP,,,,,
+RICHTER GEDEON NYRT,,,,,
+NN GROUP NV,,,,,
+SOC QUIMICA Y MINERA CHILE B,,,,,
+SERES GROUP CO L A,,,,,
+OMV AG,,,,,
+SKF AB B SHARES,,,,,
+BIO RAD LABORATORIES A,BIO,,Equity,Common Stock,Common Stock
+QORVO INC,QRVO,,Equity,Common Stock,Common Stock
+YAMAHA MOTOR CO LTD,,,,,
+RENAISSANCERE HOLDINGS LTD,RNR,,Equity,Common Stock,Common Stock
+NAURA TECHNOLOGY GROUP CO A,,,,,
+COCA COLA ICECEK AS,,,,,
+FUYAO GLASS INDUSTRY GROUP H,,,,,
+SAMVARDHANA MOTHERSON INTERN,,,,,
+JD HEALTH INTERNATIONAL INC,,,,,
+DOUGLAS EMMETT INC,DEI,,Equity,REIT,REIT
+TRIMBLE INC,TRMB,,Equity,Common Stock,Common Stock
+HARMONY GOLD MINING CO LTD,HMY,,Equity,ADR,Depositary Receipt
+KE HOLDINGS INC CL A,,,,,
+CHINA RESOURCES BEER HOLDING,,,,,
+SUBARU CORP,,,,,
+CP ALL PCL FOREIGN,,,,,
+CHAILEASE HOLDING CO LTD,,,,,
+BANQUE SAUDI FRANSI,,,,,
+SASOL LTD,SSL,,Equity,ADR,Depositary Receipt
+CLP HOLDINGS LTD,,,,,
+GAP INC/THE,GAP,,Equity,Common Stock,Common Stock
+CSPC PHARMACEUTICAL GROUP LT,,,,,
+ADVANCED INFO SERVICE FOREIG,,,,,
+SHIN KONG FINANCIAL HOLDING,,,,,
+PRESS METAL ALUMINIUM HOLDIN,,,,,
+LI NING CO LTD,,,,,
+CHEMOURS CO/THE,CC,,Equity,Common Stock,Common Stock
+ORKLA ASA,,,,,
+WESTON (GEORGE) LTD,,,,,
+TELKOM INDONESIA PERSERO ADR,TLK,,Equity,ADR,Depositary Receipt
+INDUSTRIAS PENOLES SAB DE CV,,,,,
+YAPI VE KREDI BANKASI,,,,,
+GODREJ CONSUMER PRODUCTS LTD,,,,,
+GUANGXI LIUGONG MACHINERY A,,,,,
+YANBU NATIONAL PETROCHEMICAL,,,,,
+OPEN TEXT CORP,OTEX,,Equity,Common Stock,Common Stock
+ADVANTECH CO LTD,,,,,
+SANTANDER BANK POLSKA SA,,,,,
+ENN NATURAL GAS CO LTD A,,,,,
+CANADIAN TIRE CORP CLASS A,,,,,
+YTL POWER INTERNATIONAL BHD,,,,,
+DIDI GLOBAL INC,,,,,
+INDRA SISTEMAS SA,,,,,
+FIRST HORIZON CORP,FHN,,Equity,Common Stock,Common Stock
+BANGKOK DUSIT MED SERVI NVDR,,,,,
+TALABAT HOLDING PLC,,,,,
+FIRST QUANTUM MINERALS LTD,,,,,
+SECURITAS AB B SHS,,,,,
+DCC PLC,,,,,
+ICICI LOMBARD GENERAL INSURA,,,,,
+GILDAN ACTIVEWEAR INC,GIL,,Equity,Common Stock,Common Stock
+PHARMAESSENTIA CORP,,,,,
+AKESO INC,,,,,
+FAR EASTONE TELECOMM CO LTD,,,,,
+TEXAS ROADHOUSE INC,TXRH,,Equity,Common Stock,Common Stock
+DINO POLSKA SA,,,,,
+ARM HOLDINGS PLC ADR,ARM,,Equity,ADR,Depositary Receipt
+KOBE STEEL LTD,,,,,
+CG POWER AND INDUSTRIAL SOLU,,,,,
+CENTRICA PLC,,,,,
+AMKOR TECHNOLOGY INC,AMKR,,Equity,Common Stock,Common Stock
+AUTOHOME INC ADR,ATHM,,Equity,ADR,Depositary Receipt
+LOCALIZA RENT A CAR,,,,,
+POSTAL SAVINGS BANK OF CHI H,,,,,
+NEXSTAR MEDIA GROUP INC,NXST,,Equity,Common Stock,Common Stock
+LODHA DEVELOPERS LTD,,,,,
+NAN YA PLASTICS CORP,,,,,
+LTIMINDTREE LTD,,,,,
+MONOTARO CO LTD,,,,,
+HINDUSTAN PETROLEUM CORP,,,,,
+VICINITY CENTRES,,,,,
+MERITAGE HOMES CORP,MTH,,Equity,Common Stock,Common Stock
+ADVANCED INFO SERVICE NVDR,,,,,
+SAINSBURY (J) PLC,,,,,
+CHUBU ELECTRIC POWER CO INC,,,,,
+CHINA HONGQIAO GROUP LTD,,,,,
+ETSY INC,ETSY,,Equity,Common Stock,Common Stock
+EQUITY LIFESTYLE PROPERTIES,ELS,,Equity,REIT,REIT
+CNH INDUSTRIAL NV,CNH,,Equity,Common Stock,Common Stock
+ROHTO PHARMACEUTICAL CO LTD,,,,,
+ADT INC,ADT,,Equity,Common Stock,Common Stock
+THE SHANGHAI COMMERCIAL & SA,,,,,
+GREAT WEST LIFECO INC,,,,,
+GAMUDA BHD,,,,,
+HIROSE ELECTRIC CO LTD,,,,,
+GIGABYTE TECHNOLOGY CO LTD,,,,,
+TSINGTAO BREWERY CO LTD H,,,,,
+TERADATA CORP,TDC,,Equity,Common Stock,Common Stock
+JSC KASPI.KZ ADR,KSPI,,Equity,ADR,Depositary Receipt
+MITSUBISHI CHEMICAL GROUP CO,,,,,
+INDIAN OIL CORP LTD,,,,,
+CHINA COMMUNICATIONS SERVI H,,,,,
+XP INC   CLASS A,XP,,Equity,Common Stock,Common Stock
+BUPA ARABIA FOR COOPERATIVE,,,,,
+ALBERTSONS COS INC   CLASS A,ACI,,Equity,Common Stock,Common Stock
+WARRIOR MET COAL INC,HCC,,Equity,Common Stock,Common Stock
+RYDER SYSTEM INC,R,,Equity,Common Stock,Common Stock
+LPP SA,,,,,
+SHARKNINJA INC,SN,,Equity,Common Stock,Common Stock
+ZTO EXPRESS CAYMAN INC,ZTO,,Equity,ADR,Depositary Receipt
+SAIA INC,SAIA,,Equity,Common Stock,Common Stock
+SANKYO CO LTD,,,,,
+UFP INDUSTRIES INC,UFPI,,Equity,Common Stock,Common Stock
+DR. REDDY S LABORATORIES ADR,,,,,
+FAR EASTERN NEW CENTURY CORP,,,,,
+NEPI ROCKCASTLE N.V.,,,,,
+NEWMARKET CORP,NEU,,Equity,Common Stock,Common Stock
+SCOUT24 SE,,,,,
+CORCEPT THERAPEUTICS INC,CORT,,Equity,Common Stock,Common Stock
+ALPHA SERVICES AND HOLDINGS,,,,,
+CHINA TAIPING INSURANCE HOLD,,,,,
+SM PRIME HOLDINGS INC,,,,,
+TUBE INVESTMENTS OF INDIA LT,,,,,
+ZOZO INC,,,,,
+PEOPLE S INSURANCE CO GROU H,,,,,
+HONGKONG LAND HOLDINGS LTD,,,,,
+CHENG SHIN RUBBER IND CO LTD,,,,,
+ARCA CONTINENTAL SAB DE CV,,,,,
+BANGKOK BANK PUBLIC CO NVDR,,,,,
+ADANI ENTERPRISES LTD,,,,,
+YANG MING MARINE TRANSPORT,,,,,
+KONGSBERG GRUPPEN ASA,,,,,
+CCR SA,,,,,
+TREX COMPANY INC,TREX,,Equity,Common Stock,Common Stock
+KGHM POLSKA MIEDZ SA,,,,,
+AL RAYAN BANK,,,,,
+TAL EDUCATION GROUP  ADR,TAL,,Equity,ADR,Depositary Receipt
+ACADEMY SPORTS & OUTDOORS IN,ASO,,Equity,Common Stock,Common Stock
+SYENSQO SA,,,,,
+COCA COLA FEMSA SAB DE CV,KOF,,Equity,ADR,Depositary Receipt
+CYBERARK SOFTWARE LTD/ISRAEL,CYBR,,Equity,Common Stock,Common Stock
+STAG INDUSTRIAL INC,STAG,,Equity,REIT,REIT
+AMERICA MOVIL SAB DE CV,AMX,,Equity,ADR,Depositary Receipt
+REMGRO LTD,,,,,
+KOMERCNI BANKA AS,,,,,
+SF HOLDING CO H,,,,,
+DASSAULT AVIATION SA,,,,,
+SCREEN HOLDINGS CO LTD,,,,,
+LIBERTY GLOBAL LTD A,LBTYA,,Equity,Common Stock,Common Stock
+BANK OF THE PHILIPPINE ISLAN,,,,,
+SUMMIT MATERIALS INC  CL A,,,,,
+EVA AIRWAYS CORP,,,,,
+EOPTOLINK TECHNOLOGY INC L A,,,,,
+CHINA RESOURCES MIXC LIFESTY,,,,,
+OKTA INC,OKTA,,Equity,Common Stock,Common Stock
+GREE ELECTRIC APPLIANCES I A,,,,,
+BANK OF NINGBO CO LTD  A,,,,,
+SUMBER ALFARIA TRIJAYA TBK P,,,,,
+MAPLEBEAR INC,CART,,Equity,Common Stock,Common Stock
+BRF SA,,,,,
+SWIRE PACIFIC LTD   CL A,,,,,
+FORMOSA PLASTICS CORP,,,,,
+ROSNEFT OIL CO PJSC,,,,,
+POLYCAB INDIA LTD,,,,,
+EPIROC AB A,,,,,
+TUPRAS TURKIYE PETROL RAFINE,,,,,
+RIYADH CABLES GROUP CO,,,,,
+AUROBINDO PHARMA LTD,,,,,
+BILIBILI INC SPONSORED ADR,BILI,,Equity,ADR,Depositary Receipt
+VOLTAS LTD,,,,,
+AIRPORTS OF THAILAND PCL FOR,,,,,
+SILERGY CORP,,,,,
+FAR EAST HORIZON LTD,,,,,
+MUELLER INDUSTRIES INC,MLI,,Equity,Common Stock,Common Stock
+CELANESE CORP,CE,,Equity,Common Stock,Common Stock
+COMMERCIAL BANK PSQC,,,,,
+JAPAN EXCHANGE GROUP INC,,,,,
+KOC HOLDING AS,,,,,
+RYOHIN KEIKAKU CO LTD,,,,,
+BSE LTD,,,,,
+BRIXMOR PROPERTY GROUP INC,BRX,,Equity,REIT,REIT
+MICRO STAR INTERNATIONAL CO,,,,,
+GOTO GOJEK TOKOPEDIA TBK PT,,,,,
+RECKITT BENCKISER GROUP PLC,,,,,
+CGN POWER CO LTD H,,,,,
+CHINA GALAXY SECURITIES CO H,,,,,
+INVENTEC CORP,,,,,
+JINDAL STEEL & POWER LTD,,,,,
+SOUTHWEST AIRLINES CO,LUV,,Equity,Common Stock,Common Stock
+ALLEGRO.EU SA,,,,,
+TIS INC,,,,,
+SUMCO CORP,,,,,
+EYEBRIGHT MEDICAL TECHNOLO A,,,,,
+IHH HEALTHCARE BHD,,,,,
+GRUPO FINANCIERO INBURSA O,,,,,
+JARDINE CYCLE & CARRIAGE LTD,,,,,
+CHINA SHENHUA ENERGY CO A,,,,,
+INVESTOR AB A SHS,,,,,
+INTERMEDIATE CAPITAL GROUP,,,,,
+TALANX AG,,,,,
+OPAP SA,,,,,
+GENPACT LTD,G,,Equity,Common Stock,Common Stock
+BHARAT FORGE LTD,,,,,
+SCB X PCL NVDR,,,,,
+CHINA MEDICAL SYSTEM HOLDING,,,,,
+RUMO SA,,,,,
+METRO INC/CN,,,,,
+ZTO EXPRESS CAYMAN INC ADR,ZTO,,Equity,ADR,Depositary Receipt
+YELP INC,YELP,,Equity,Common Stock,Common Stock
+IRIDIUM COMMUNICATIONS INC,IRDM,,Equity,Common Stock,Common Stock
+DERWENT LONDON PLC,,,,,
+QANTAS AIRWAYS LTD,,,,,
+AGRICULTURAL BANK OF CHINA A,,,,,
+CHANDRA ASRI PACIFIC TBK PT,,,,,
+FOXCONN INDUSTRIAL INTERNE A,,,,,
+GRUPO AEROPORTUARIO PAC ADR,PAC,,Equity,ADR,Depositary Receipt
+SEB SA,,,,,
+JENTECH PRECISION INDUSTRIAL,,,,,
+AAC TECHNOLOGIES HOLDINGS IN,,,,,
+PEPKOR HOLDINGS LTD,,,,,
+ADANI POWER LTD,,,,,
+SANWA HOLDINGS CORP,,,,,
+AMBUJA CEMENTS LTD,,,,,
+MISC BHD,,,,,
+PTT PCL/FOREIGN,,,,,
+ACER INC,ACERW,,Equity,Equity WRT,Warrant
+YANKUANG ENERGY GROUP CO H,,,,,
+METLEN ENERGY & METALS SA,,,,,
+SAUDI ELECTRICITY CO,,,,,
+KINROSS GOLD CORP,KGC,,Equity,Common Stock,Common Stock
+WAAREE ENERGIES LTD,,,,,
+GLOBALFOUNDRIES INC,GFS,,Equity,Common Stock,Common Stock
+BANKINTER SA,,,,,
+AIRTAC INTERNATIONAL GROUP,,,,,
+PHOENIX MILLS LTD,,,,,
+YAMATO HOLDINGS CO LTD,,,,,
+FALABELLA SA,,,,,
+OFFSHORE OIL ENGINEERING A,,,,,
+NOMURA REAL ESTATE HOLDINGS,,,,,
+BOSIDENG INTL HLDGS LTD,,,,,
+ARCBEST CORP,ARCB,,Equity,Common Stock,Common Stock
+SOCIONEXT INC,,,,,
+GLOBAL UNICHIP CORP,,,,,
+CATCHER TECHNOLOGY CO LTD,,,,,
+GRUPO BIMBO SAB  SERIES A,,,,,
+BORGWARNER INC,BWA,,Equity,Common Stock,Common Stock
+SINOTRUK HONG KONG LTD,,,,,
+EASTROC BEVERAGE GROUP CO  A,,,,,
+MRF LTD,,,,,
+ZIONS BANCORP NA,ZION,,Equity,Common Stock,Common Stock
+SM INVESTMENTS CORP,,,,,
+AIRPORTS OF THAILAND PC NVDR,,,,,
+CIA ENERGETICA MINAS GER PRF,,,,,
+FDJ UNITED,,,,,
+INNOLUX CORP,,,,,
+PAGE INDUSTRIES LTD,,,,,
+CHIBA BANK LTD/THE,,,,,
+SCIENCE APPLICATIONS INTE,SAIC,,Equity,Common Stock,Common Stock
+ISRAEL DISCOUNT BANK A,,,,,
+AFCONS INFRASTUCTURE LTD,,,,,
+CD PROJEKT SA,,,,,
+AMMAN MINERAL INTERNASIONAL,,,,,
+EPAM SYSTEMS INC,EPAM,,Equity,Common Stock,Common Stock
+TAISEI CORP,,,,,
+SUPREME INDUSTRIES LTD,,,,,
+SANKYU INC,,,,,
+REDE D OR SAO LUIZ SA,,,,,
+LIFE HEALTHCARE GROUP HOLDIN,,,,,
+ENGIE BRASIL ENERGIA SA,,,,,
+BAJAJ HOLDINGS AND INVESTMEN,,,,,
+ABU DHABI NATIONAL OIL CO FO,,,,,
+RESONAC HOLDINGS CORP,,,,,
+KINGDEE INTERNATIONAL SFTWR,,,,,
+KIRIN HOLDINGS CO LTD,,,,,
+NIO INC CLASS A,,,,,
+NABTESCO CORP,,,,,
+TOYO SUISAN KAISHA LTD,,,,,
+EAST MONEY INFORMATION CO A,,,,,
+SUMITOMO HEAVY INDUSTRIES,,,,,
+CHANG HWA COMMERCIAL BANK,,,,,
+SRF LTD,,,,,
+OBAYASHI CORP,,,,,
+TEVA PHARMACEUTICAL IND LTD,,,,,
+TURKIYE IS BANKASI C,,,,,
+MARUWA CO LTD,,,,,
+PRESTIGE ESTATE PROJ FOR,,,,,
+MPHASIS LTD,,,,,
+PARK HOTELS & RESORTS INC,PK,,Equity,REIT,REIT
+CHARLES RIVER LABORATORIES,CRL,,Equity,Common Stock,Common Stock
+SURGERY PARTNERS INC,SGRY,,Equity,Common Stock,Common Stock
+MANKIND PHARMA LTD,,,,,
+PETRONAS GAS BHD,,,,,
+BIZLINK HOLDING INC,,,,,
+YOKOHAMA RUBBER CO LTD,,,,,
+APL APOLLO TUBES LTD,,,,,
+TREASURY WINE ESTATES LTD,,,,,
+LOGISTA INTEGRAL SA,,,,,
+ASSOCIATED BRITISH FOODS PLC,,,,,
+SHUTTERSTOCK INC,SSTK,,Equity,Common Stock,Common Stock
+QATAR GAS TRANSPORT(NAKILAT),,,,,
+ASHOK LEYLAND LTD,,,,,
+SMOORE INTERNATIONAL HOLDING,,,,,
+PHOTRONICS INC,PLAB,,Equity,Common Stock,Common Stock
+DENTSU GROUP INC,,,,,
+ARCOSA INC,ACA,,Equity,Common Stock,Common Stock
+KLABIN SA   UNIT,,,,,
+INDUSTRIAL BANK CO LTD  A,,,,,
+PETRONAS CHEMICALS GROUP BHD,,,,,
+TELEFONICA BRASIL S.A.,VIV,,Equity,ADR,Depositary Receipt
+CELCOMDIGI BHD,,,,,
+REINET INVESTMENTS SCA,,,,,
+WPG HOLDINGS LTD,,,,,
+HUAYU AUTOMOTIVE SYSTEMS  A,,,,,
+EASTMAN CHEMICAL CO,EMN,,Equity,Common Stock,Common Stock
+ARC RESOURCES LTD,,,,,
+HULIC CO LTD,,,,,
+COMPUTERSHARE LTD,,,,,
+SCORPIO TANKERS INC,STNG,,Equity,Common Stock,Common Stock
+BAWAG GROUP AG,,,,,
+BUREAU VERITAS SA,,,,,
+WOOLWORTHS HOLDINGS LTD,,,,,
+KALYAN JEWELLERS INDIA LTD,,,,,
+ASHLAND INC,ASH,,Equity,Common Stock,Common Stock
+TORRENT POWER LTD,,,,,
+CENCOSUD SA,,,,,
+AMMB HOLDINGS BHD,,,,,
+MITSUI E&S CO LTD,,,,,
+CHINA STATE CONSTRUCTION INT,,,,,
+MAPFRE SA,,,,,
+SOLAR INDUSTRIES INDIA LTD,,,,,
+YES BANK LTD,,,,,
+BANCO SANTANDER CHILE,BSAC,,Equity,ADR,Depositary Receipt
+H&E EQUIPMENT SERVICES INC,,,,,
+CARTER S INC,,,,,
+WHIRLPOOL CORP,WHR,,Equity,Common Stock,Common Stock
+NATIONAL STORAGE AFFILIATES,NSA,,Equity,REIT,REIT
+SEGRO PLC,,,,,
+COMMERCIAL INTERNATIONAL BAN,,,,,
+OLD MUTUAL LTD,,,,,
+ASTERA LABS INC,ALAB,,Equity,Common Stock,Common Stock
+ORACLE FINANCIAL SERVICES,,,,,
+HELLENIC TELECOMMUN ORGANIZA,,,,,
+HUATAI SECURITIES CO LTD A,,,,,
+JUMBO SA,,,,,
+HONG LEONG BANK BERHAD,,,,,
+GCL TECHNOLOGY HOLDINGS LTD,,,,,
+NATIONAL FUEL GAS CO,NFG,,Equity,Common Stock,Common Stock
+HENDERSON LAND DEVELOPMENT,,,,,
+AYALA LAND INC,,,,,
+TURKCELL ILETISIM HIZMET AS,TKC,,Equity,ADR,Depositary Receipt
+BANGKOK DUSIT MED SERVICE F,,,,,
+SENTINELONE INC  CLASS A,S,,Equity,Common Stock,Common Stock
+INDUSIND BANK LTD,,,,,
+PI INDUSTRIES LTD,,,,,
+VALLOUREC SA,,,,,
+DABUR INDIA LTD,,,,,
+OUTSURANCE GROUP LTD,,,,,
+SG HOLDINGS CO LTD,,,,,
+GRUPO CARSO SAB DE CV SER A1,,,,,
+VANGUARD INTERNATIONAL SEMI,,,,,
+COMPUTER AGE MANAGEMENT SERV,,,,,
+JUBILANT FOODWORKS LTD,,,,,
+SUNDARAM FINANCE LTD,,,,,
+GRAND CANYON EDUCATION INC,LOPE,,Equity,Common Stock,Common Stock
+NEXON CO LTD,,,,,
+REVVITY INC,RVTY,,Equity,Common Stock,Common Stock
+ASIA CEMENT CORP,,,,,
+CORE & MAIN INC CLASS A,CNM,,Equity,Common Stock,Common Stock
+B2GOLD CORP,BTG,,Equity,Common Stock,Common Stock
+SANRIO CO LTD,,,,,
+CO FOR COOPERATIVE INSURANCE,,,,,
+WPP PLC,WPP,,Equity,ADR,Depositary Receipt
+MATCH GROUP INC,MTCH,,Equity,Common Stock,Common Stock
+HANSOH PHARMACEUTICAL GROUP,,,,,
+ECLAT TEXTILE COMPANY LTD,,,,,
+JSW ENERGY LTD,,,,,
+OBEROI REALTY LTD,,,,,
+MOBILE TELECOMMUNICATIONS CO,,,,,
+CRRC CORP LTD   H,,,,,
+VICTORY CAPITAL HOLDING   A,VCTR,,Equity,Common Stock,Common Stock
+PETROCHINA CO LTD A,,,,,
+ROGERS COMMUNICATIONS INC B,RCI,,Equity,Common Stock,Common Stock
+ORGANON & CO,OGN,,Equity,Common Stock,Common Stock
+CHINA PACIFIC INSURANCE GR A,,,,,
+SHIBAURA MECHATRONICS CORP,,,,,
+CAR GROUP LTD,,,,,
+ZYDUS LIFESCIENCES LTD,,,,,
+CHINA MERCHANTS PORT HOLDING,,,,,
+TRUST FIBRA UNO,,,,,
+ARGENX SE  ADR,ARGX,,Equity,ADR,Depositary Receipt
+NISHI NIPPON FINANCIAL HOLDI,,,,,
+ASELSAN ELEKTRONIK SANAYI,,,,,
+TAIWAN BUSINESS BANK,,,,,
+LATTICE SEMICONDUCTOR CORP,LSCC,,Equity,Common Stock,Common Stock
+CLEAN HARBORS INC,CLH,,Equity,Common Stock,Common Stock
+OSHKOSH CORP,OSK,,Equity,Common Stock,Common Stock
+AGL ENERGY LTD,,,,,
+QATAR INTERNATIONAL ISLAMIC,,,,,
+PARKLAND CORP,,,,,
+PENSKE AUTOMOTIVE GROUP INC,PAG,,Equity,Common Stock,Common Stock
+HAIER SMART HOME CO LTD A,,,,,
+SAUDI TADAWUL GROUP HOLDING,,,,,
+HYGON INFORMATION TECHNOLO A,,,,,
+CHINA MINSHENG BANKING COR H,,,,,
+FINECOBANK SPA,,,,,
+GAMES WORKSHOP GROUP PLC,,,,,
+DOXIMITY INC CLASS A,DOCS,,Equity,Common Stock,Common Stock
+SWIGGY LTD,,,,,
+YAMATO KOGYO CO LTD,,,,,
+SOPRA STERIA GROUP,,,,,
+TOSOH CORP,,,,,
+FORMOSA CHEMICALS & FIBRE,,,,,
+TOTVS SA,,,,,
+SCSK CORP,,,,,
+HACI OMER SABANCI HOLDING,,,,,
+JFE HOLDINGS INC,,,,,
+JUNIPER NETWORKS INC,,,,,
+SAUDI RESEARCH & MEDIA GROUP,,,,,
+BANCO DE SABADELL SA,,,,,
+RLI CORP,RLI,,Equity,Common Stock,Common Stock
+HARVEY NORMAN HOLDINGS LTD,,,,,
+YTL CORP BHD,,,,,
+MITSUI OSK LINES LTD,,,,,
+SYNNEX TECHNOLOGY INTL CORP,,,,,
+BANCO COMERCIAL PORTUGUES R,,,,,
+AYALA CORPORATION,,,,,
+POSTAL SAVINGS BANK OF CHI A,,,,,
+CMOC GROUP LTD H,,,,,
+BANDAI NAMCO HOLDINGS INC,,,,,
+SHREE CEMENT LTD,,,,,
+UNUM GROUP,UNM,,Equity,Common Stock,Common Stock
+NEW CHINA LIFE INSURANCE C H,,,,,
+SUNRISE COMMUNICAT CL A,,,,,
+AUO CORP,,,,,
+UPWORK INC,UPWK,,Equity,Common Stock,Common Stock
+COCA COLA FEMSA SAB SP ADR,KOF,,Equity,ADR,Depositary Receipt
+YOKOGAWA ELECTRIC CORP,,,,,
+ICICI PRUDENTIAL LIFE INSURA,,,,,
+BANCO BRADESCO S.A.,BBD,,Equity,ADR,Depositary Receipt
+TATA ELXSI LTD,,,,,
+HOST HOTELS & RESORTS INC,HST,,Equity,REIT,REIT
+AMUNDI SA,,,,,
+NIO INC ADR,NIO,,Equity,ADR,Depositary Receipt
+GUANGDONG INVESTMENT LTD,,,,,
+NUTANIX INC   A,NTNX,,Equity,Common Stock,Common Stock
+GRUPO AEROPORTUARIO DEL CENT,,,,,
+SBI HOLDINGS INC,,,,,
+NHPC LTD,,,,,
+TOKYO TATEMONO CO LTD,,,,,
+MANPOWERGROUP INC,MAN,,Equity,Common Stock,Common Stock
+BANK OF CHENGDU CO LTD A,,,,,
+SONA BLW PRECISION FORGINGS,,,,,
+KINGSPAN GROUP PLC,,,,,
+TIETOEVRY OYJ,,,,,
+BANCO BILBAO VIZCAYA SP ADR,BBVA,,Equity,ADR,Depositary Receipt
+EDGEWELL PERSONAL CARE CO,EPC,,Equity,Common Stock,Common Stock
+BOUBYAN BANK K.S.C,,,,,
+ASMPT LTD,,,,,
+PUNJAB NATIONAL BANK,,,,,
+CHINA LONGYUAN POWER GROUP H,,,,,
+HENAN PINGGAO ELECTRIC CO A,,,,,
+LINK REIT,,,,,
+CHINA FEIHE LTD,,,,,
+BALKRISHNA INDUSTRIES LTD,,,,,
+HARLEY DAVIDSON INC,HOG,,Equity,Common Stock,Common Stock
+VALTERRA PLATINUM LIMITED,,,,,
+NATIONAL STORAGE REIT,NSA,,Equity,REIT,REIT
+GULF ENERGY DEVELOPM FOREIGN,,,,,
+ALFA S.A.B. A,,,,,
+RAKUTEN BANK LTD,,,,,
+IBIDEN CO LTD,,,,,
+MUTHOOT FINANCE LTD,,,,,
+CHINA CONSTRUCTION BANK A,,,,,
+MEG ENERGY CORP,,,,,
+IDFC FIRST BANK LTD,,,,,
+PUBLIC POWER CORP,,,,,
+WENDEL,,,,,
+BOSCH LTD,,,,,
+MISUMI GROUP INC,,,,,
+GUOCO GROUP LTD,,,,,
+OTSUKA CORP,,,,,
+RECORDATI INDUSTRIA CHIMICA,,,,,
+RAIFFEISEN BANK INTERNATIONA,,,,,
+HIKARI TSUSHIN INC,,,,,
+TOYO TIRE CORP,,,,,
+SIAM CEMENT PCL NVDR,,,,,
+CHINA COAL ENERGY CO H,,,,,
+BANK OF COMMUNICATIONS CO A,,,,,
+WISE PLC   A,,,,,
+CHINA INTERNATIONAL CAPITA H,,,,,
+ASTRAL LTD,,,,,
+KEYERA CORP,,,,,
+APA CORP,APA,,Equity,Common Stock,Common Stock
+KOITO MANUFACTURING CO LTD,,,,,
+ALAMOS GOLD INC CLASS A,AGI,,Equity,Common Stock,Common Stock
+SHANGHAI PUDONG DEVEL BANK A,,,,,
+BEIJING SHANGHAI HIGH SPE A,,,,,
+PERSEUS MINING LTD,,,,,
+CHINA LIFE INSURANCE CO A,,,,,
+GULF ENERGY DEVELOPMENT NVDR,,,,,
+EVERGY INC,EVRG,,Equity,Common Stock,Common Stock
+ALAMTRI RESOURCES INDONESIA,,,,,
+ADTALEM GLOBAL EDUCATION INC,ATGE,,Equity,Common Stock,Common Stock
+CHINA OILFIELD SERVICES H,,,,,
+ADANI GREEN ENERGY LTD,,,,,
+BHARAT HEAVY ELECTRICALS,,,,,
+TELEFLEX INC,TFX,,Equity,Common Stock,Common Stock
+ORIGIN ENERGY LTD,,,,,
+CHAMBAL FERTILISERS & CHEM,,,,,
+LEGEND BIOTECH CORP ADR,LEGN,,Equity,ADR,Depositary Receipt
+FOCUS MEDIA INFORMATION TE A,,,,,
+ALKEM LABORATORIES LTD,,,,,
+AUTONATION INC,AN,,Equity,Common Stock,Common Stock
+SUMITOMO CHEMICAL CO LTD,,,,,
+NMDC LTD,,,,,
+COHERENT CORP,COHR,,Equity,Common Stock,Common Stock
+NOVO NORDISK A/S SPONS ADR,NVO,,Equity,ADR,Depositary Receipt
+GXO LOGISTICS INC,GXO,,Equity,Common Stock,Common Stock
+KANSAI PAINT CO LTD,,,,,
+HIKMA PHARMACEUTICALS PLC,,,,,
+ALIBABA HEALTH INFORMATION T,,,,,
+AIR WATER INC,,,,,
+SILICON MOTION TECHNOL ADR,SIMO,,Equity,ADR,Depositary Receipt
+SONIC HEALTHCARE LTD,,,,,
+TENARIS SA,TS,,Equity,ADR,Depositary Receipt
+BANCO DE CREDITO E INVERSION,,,,,
+RAIL VIKAS NIGAM LTD,,,,,
+BANCOLOMBIA SA PREF,,,,,
+KILROY REALTY CORP,KRC,,Equity,REIT,REIT
+BANCO BPM SPA,,,,,
+BALFOUR BEATTY PLC,,,,,
+ESAB CORP,ESAB,,Equity,Common Stock,Common Stock
+ORICA LTD,,,,,
+STANLEY ELECTRIC CO LTD,,,,,
+OIL INDIA LTD,,,,,
+YIFENG PHARMACY CHAIN CO L A,,,,,
+POPULAR INC,BPOP,,Equity,Common Stock,Common Stock
+TOEI CO LTD,,,,,
+MAN GROUP PLC/JERSEY,,,,,
+TEIJIN LTD,,,,,
+GALP ENERGIA SGPS SA,,,,,
+DAIWA SECURITIES GROUP INC,,,,,
+CAMBRICON TECHNOLOGIES A,,,,,
+EMPRESAS COPEC SA,,,,,
+CHINA UNITED NETWORK A,,,,,
+VOESTALPINE AG,,,,,
+BT GROUP PLC,,,,,
+UNITED MICROELECTRON SP ADR,UMC,,Equity,ADR,Depositary Receipt
+CREDIT SAISON CO LTD,,,,,
+STEADFAST GROUP LTD,,,,,
+CONCORDIA FINANCIAL GROUP LT,,,,,
+FORTUNE ELECTRIC CO LTD,,,,,
+MANILA ELECTRIC COMPANY,,,,,
+HORIBA LTD,,,,,
+TELEPERFORMANCE,,,,,
+HKT TRUST AND HKT LTD SS,,,,,
+TIM SA,TIMB,,Equity,ADR,Depositary Receipt
+JCHX MINING MANAGEMENT CO  A,,,,,
+BANK AL JAZIRA,,,,,
+MAGNA INTERNATIONAL INC,MGA,,Equity,Common Stock,Common Stock
+METROPOLITAN BANK & TRUST,,,,,
+LENS TECHNOLOGY CO LTD A,,,,,
+ONEMAIN HOLDINGS INC,OMF,,Equity,Common Stock,Common Stock
+BRINK S CO/THE,,,,,
+YARA INTERNATIONAL ASA,,,,,
+DAQO NEW ENERGY CORP ADR,DQ,,Equity,ADR,Depositary Receipt
+AU SMALL FINANCE BANK LTD,,,,,
+CRRC CORP LTD A,,,,,
+RINGCENTRAL INC CLASS A,RNG,,Equity,Common Stock,Common Stock
+DIC CORP,,,,,
+YADEA GROUP HOLDINGS LTD,,,,,
+JINDAL STAINLESS LTD,,,,,
+BRADY CORPORATION   CL A,BRC,,Equity,Common Stock,Common Stock
+SIBANYE STILLWATER LTD,SBSW,,Equity,ADR,Depositary Receipt
+WYNN RESORTS LTD,WYNN,,Equity,Common Stock,Common Stock
+GRUPO AEROPORTUARIO SUR ADR,ASR,,Equity,ADR,Depositary Receipt
+BANCA MEDIOLANUM SPA,,,,,
+BLUE STAR LTD,,,,,
+KOBE BUSSAN CO LTD,,,,,
+NITORI HOLDINGS CO LTD,,,,,
+COPA HOLDINGS SA CLASS A,CPA,,Equity,Common Stock,Common Stock
+KUMBA IRON ORE LTD,,,,,
+SEVERSTAL PJSC,,,,,
+TRUE CORP PCL/NEW NVDR,,,,,
+HASEKO CORP,,,,,
+LINGYI ITECH GUANGDONG CO  A,,,,,
+WHITEHAVEN COAL LTD,,,,,
+KURARAY CO LTD,,,,,
+NICHIREI CORP,,,,,
+SAUDI INVESTMENT BANK/THE,,,,,
+CHINA STATE CONSTRUCTION  A,,,,,
+CARLYLE GROUP INC/THE,CG,,Equity,Common Stock,Common Stock
+FORTUM OYJ,,,,,
+MITSUI MINING & SMELTING CO,,,,,
+HUANENG POWER INTL INC H,,,,,
+RB GLOBAL INC,RBA,,Equity,Common Stock,Common Stock
+GLOBAL SHIP LEASE INC CL A,GSL,,Equity,Common Stock,Common Stock
+SUNWAY BHD,,,,,
+B&M EUROPEAN VALUE RETAIL SA,,,,,
+BRENNTAG SE,,,,,
+WISETECH GLOBAL LTD,,,,,
+PORTO SEGURO SA,,,,,
+KUALA LUMPUR KEPONG BHD,,,,,
+SOUTH BOW CORP,SOBO,,Equity,Common Stock,Common Stock
+MONTAGE TECHNOLOGY CO LTD A,,,,,
+ORIENT OVERSEAS INTL LTD,,,,,
+RHB BANK BHD,,,,,
+SPECTRIS PLC,,,,,
+SAHARA INTERNATIONAL PETROCH,,,,,
+COSMOS PHARMACEUTICAL CORP,,,,,
+HOKKOKU FINANCIAL HOLDINGS I,,,,,
+ZHEN DING TECHNOLOGY HOLDING,,,,,
+SITC INTERNATIONAL HOLDINGS,,,,,
+SYDBANK A/S,,,,,
+SUZUKEN CO LTD,,,,,
+NINGBO SANXING MEDICAL CO  A,,,,,
+QUIMICA Y MINERA CHIL SP ADR,SQM,,Equity,ADR,Depositary Receipt
+AMPLIFON SPA,,,,,
+CHINA GAS HOLDINGS LTD,,,,,
+NAHDI MEDICAL CO,,,,,
+NCR ATLEOS CORP,NATL,,Equity,Common Stock,Common Stock
+ZTE CORP H,,,,,
+JAPAN STEEL WORKS LTD,,,,,
+HUATAI SECURITIES CO LTD H,,,,,
+JARIR MARKETING CO,,,,,
+QATAR FUEL QSC,,,,,
+VALMET OYJ,,,,,
+AMN HEALTHCARE SERVICES INC,AMN,,Equity,Common Stock,Common Stock
+DEUTSCHE LUFTHANSA REG,,,,,
+TOKYO GAS CO LTD,,,,,
+SANTEN PHARMACEUTICAL CO LTD,,,,,
+SEIBU HOLDINGS INC,,,,,
+REXEL SA,,,,,
+KANSAI ELECTRIC POWER CO INC,,,,,
+HAITONG SECURITIES CO LTD H,,,,,
+BIOMERIEUX,,,,,
+GPT GROUP,,,,,
+TFI INTERNATIONAL INC,TFII,,Equity,Common Stock,Common Stock
+WANHUA CHEMICAL GROUP CO  A,,,,,
+DAICEL CORP,,,,,
+SHANXI XINGHUACUN FEN WINE A,,,,,
+SANSIRI PUBLIC CO LTD FORGN,,,,,
+FINNING INTERNATIONAL INC,,,,,
+SHIMADZU CORP,,,,,
+SERCO GROUP PLC,,,,,
+DANAOS CORP,DAC,,Equity,Common Stock,Common Stock
+ADNOC LOGISTICS & SERVICES,,,,,
+CHINA AIRLINES LTD,,,,,
+CONTAINER CORP OF INDIA LTD,,,,,
+PROLOGIS PROPERTY MEXICO SA,,,,,
+SEINO HOLDINGS CO LTD,,,,,
+MESAIEED PETROCHEMICAL HOLDI,,,,,
+ULTRAPAR PARTICIPACOES SA,UGP,,Equity,ADR,Depositary Receipt
+NINGBO ORIENT WIRES & CABL A,,,,,
+CHINA MOBILE LTD A,,,,,
+AXCELIS TECHNOLOGIES INC,ACLS,,Equity,Common Stock,Common Stock
+GUESS? INC,GES,,Equity,Common Stock,Common Stock
+MALAYSIA AIRPORTS HLDGS BHD,,,,,
+ZHEJIANG EXPRESSWAY CO H,,,,,
+SCHINDLER HOLDING AG REG,,,,,
+BROOKFIELD RENEWABLE CORP,BEPC,,Equity,Common Stock,Common Stock
+GRAPHIC PACKAGING HOLDING CO,GPK,,Equity,Common Stock,Common Stock
+SD GUTHRIE BHD,,,,,
+YIHAI INTERNATIONAL HOLDING,,,,,
+SALLY BEAUTY HOLDINGS INC,SBH,,Equity,Common Stock,Common Stock
+MOUWASAT MEDICAL SERVICES CO,,,,,
+INNER MONGOLIA YITAI COAL B,,,,,
+CHINA PETROLEUM & CHEMICAL A,,,,,
+BANCOLOMBIA SA,,,,,
+ATKORE INC,ATKR,,Equity,Common Stock,Common Stock
+NEXTRACKER INC CL A,NXT,,Equity,Common Stock,Common Stock
+HANG SENG BANK LTD,,,,,
+SPROUT SOCIAL INC   CLASS A,SPT,,Equity,Common Stock,Common Stock
+QATAR ELECTRICITY & WATER CO,,,,,
+VARONIS SYSTEMS INC,VRNS,,Equity,Common Stock,Common Stock
+EVOLUTION MINING LTD,,,,,
+INDOFOOD SUKSES MAKMUR TBK P,,,,,
+VODAFONE IDEA LTD,,,,,
+CHINA NATIONAL BUILDING MA H,,,,,
+SBI CARDS & PAYMENT SERVICES,,,,,
+CHAROEN POKPHAND INDONESI PT,,,,,
+ENACT HOLDINGS INC,ACT,,Equity,Common Stock,Common Stock
+S F HOLDING CO LTD A,,,,,
+SNAP INC A,SNAP,,Equity,Common Stock,Common Stock
+ADP,ADP,,Equity,Common Stock,Common Stock
+BUMRUNGRAD HOSPITAL FOREIGN,,,,,
+EXXARO RESOURCES LTD,,,,,
+DAR AL ARKAN REAL ESTATE DEV,,,,,
+PLUXEE NV,,,,,
+POWERTECH TECHNOLOGY INC,,,,,
+CHOLAMANDALAM FINANCIAL HOLD,,,,,
+TOHO CO LTD,,,,,
+SHAANXI COAL INDUSTRY CO L A,,,,,
+HIMAX TECHNOLOGIES INC ADR,HIMX,,Equity,ADR,Depositary Receipt
+DR LAL PATHLABS LTD,,,,,
+JOLLIBEE FOODS CORP,,,,,
+MATSON INC,MATX,,Equity,Common Stock,Common Stock
+SHANGHAI RURAL COMMERCIAL  A,,,,,
+UNION BANK OF INDIA,,,,,
+ZHAOJIN MINING INDUSTRY   H,,,,,
+CHINA RAILWAY GROUP LTD H,,,,,
+ASR NEDERLAND NV,,,,,
+INTERFACE INC,TILE,,Equity,Common Stock,Common Stock
+SEIREN CO LTD,,,,,
+COSCO SHIPPING HOLDINGS CO A,,,,,
+IOI CORP BHD,,,,,
+SUNDRUG CO LTD,,,,,
+INDIAN RAILWAY CATERING & TO,,,,,
+TOKYO OHKA KOGYO CO LTD,,,,,
+FENG TAY ENTERPRISE CO LTD,,,,,
+LOEWS CORP,L,,Equity,Common Stock,Common Stock
+LATAM AIRLINES GROUP SA,LTM,,Equity,ADR,Depositary Receipt
+HACHIJUNI BANK LTD/THE,,,,,
+CHONGQING BREWERY CO A,,,,,
+ZHEJIANG LEAPMOTOR TECHNOLOG,,,,,
+COMMERCIAL INTL BANK GDR REG,,,,,
+XINYI SOLAR HOLDINGS LTD,,,,,
+GULF BANK,,,,,
+DASHENLIN PHARMACEUTICAL G A,,,,,
+KURITA WATER INDUSTRIES LTD,,,,,
+POLYUS PJSC,,,,,
+HAITIAN INTERNATIONAL HLDGS,,,,,
+CIA DE MINAS BUENAVENTUR ADR,BVN,,Equity,ADR,Depositary Receipt
+KAWASAKI KISEN KAISHA LTD,,,,,
+JAPAN POST INSURANCE CO LTD,,,,,
+FOSHAN HAITIAN FLAVOURING  A,,,,,
+ENEL CHILE SA,ENIC,,Equity,ADR,Depositary Receipt
+TATA COMMUNICATIONS LTD,,,,,
+ENEL AMERICAS SA,ENIA-R,,Equity,Right,Right
+77 BANK LTD/THE,,,,,
+ROCKWOOL A/S B SHS,,,,,
+JIANGSU ZHONGTIAN TECHNOLO A,,,,,
+PAYCOR HCM INC,,,,,
+DMG MORI CO LTD,,,,,
+TAIHEIYO CEMENT CORP,,,,,
+AMERICAN ASSETS TRUST INC,AAT,,Equity,REIT,REIT
+MULTIPLY GROUP,,,,,
+ENDEAVOUR GROUP LTD/AUSTRALI,,,,,
+MUYUAN FOODS CO LTD A,,,,,
+LUZHOU LAOJIAO CO LTD A,,,,,
+ADMIRAL GROUP PLC,,,,,
+LAUREATE EDUCATION INC,LAUR,,Equity,Common Stock,Common Stock
+KANEKA CORP,,,,,
+MBANK SA,,,,,
+BARCLAYS PLC SPONS ADR,BCS,,Equity,ADR,Depositary Receipt
+XIAMEN FARATRONIC CO LTD A,,,,,
+GIANT BIOGENE HOLDING CO LTD,,,,,
+BANK OF CHINA LTD A,,,,,
+ZHUZHOU CRRC TIMES ELECTRI H,,,,,
+MONDAY.COM LTD,MNDY,,Equity,Common Stock,Common Stock
+INDUTRADE AB,,,,,
+CHINA RUYI HOLDINGS LTD,,,,,
+PERRIGO CO PLC,PRGO,,Equity,Common Stock,Common Stock
+CANARA BANK,,,,,
+K S HOLDINGS CORP,,,,,
+WARTSILA OYJ ABP,,,,,
+KYUDENKO CORP,,,,,
+DUKHAN BANK,,,,,
+ALTEN SA,,,,,
+FERROTEC CORP,,,,,
+KYOWA KIRIN CO LTD,,,,,
+COMPANHIA PARANAENSE  PREF B,,,,,
+PICC HOLDING CO A,,,,,
+BANGKOK BANK PCL FOREIGN REG,,,,,
+SOLVENTUM CORP,SOLV,,Equity,Common Stock,Common Stock
+CHINA NATIONAL NUCLEAR POW A,,,,,
+PIRELLI & C SPA,,,,,
+MAXIS BHD,,,,,
+CHINA TELECOM CORP LTD DM  A,,,,,
+CHINA POWER INTERNATIONAL,,,,,
+INTERCONEXION ELECTRICA SA,,,,,
+INARI AMERTRON BHD,,,,,
+STONECO LTD A,STNE,,Equity,Common Stock,Common Stock
+IIDA GROUP HOLDINGS CO LTD,,,,,
+KALBE FARMA TBK PT,,,,,
+PALADIN ENERGY LTD,,,,,
+BEIJING ENTERPRISES HLDGS,,,,,
+BETHEL AUTOMOTIVE SAFETY S A,,,,,
+EREGLI DEMIR VE CELIK FABRIK,,,,,
+NATURA &CO HOLDING SA,,,,,
+IZUMI CO LTD,,,,,
+NEBIUS GROUP NV,NBIS,,Equity,Common Stock,Common Stock
+WAREHOUSES DE PAUW SCA,,,,,
+GREGGS PLC,,,,,
+ADDTECH AB B SHARES,,,,,
+MEDIOBANCA SPA,,,,,
+LION FINANCE GROUP PLC,,,,,
+MYCRONIC AB,,,,,
+INTL CONSOLIDATED AIRLINE DI,,,,,
+JIANGXI COPPER CO LTD H,,,,,
+MODEC INC,,,,,
+CVC CAPITAL PARTNERS PLC,,,,,
+QL RESOURCES BHD,,,,,
+CHINA EVERBRIGHT BANK CO A,,,,,
+GENTING BHD,,,,,
+NIEN MADE ENTERPRISE CO LTD,,,,,
+HALMA PLC,,,,,
+SOLVAY SA,,,,,
+ASPEN TECHNOLOGY INC,,,,,
+TAIWAN HIGH SPEED RAIL CORP,,,,,
+GROCERY OUTLET HOLDING CORP,GO,,Equity,Common Stock,Common Stock
+ARCADIS NV,,,,,
+LINCOLN NATIONAL CORP,LNC,,Equity,Common Stock,Common Stock
+BANK OF SUZHOU CO LTD A,,,,,
+RUENTEX DEVELOPMENT CO LTD,,,,,
+WALSIN LIHWA CORP,,,,,
+HUMANWELL HEALTHCARE GROUP A,,,,,
+FORD OTOMOTIV SANAYI AS,,,,,
+GENTING SINGAPORE LTD,,,,,
+SAL SAUDI LOGISTICS SERVICES,,,,,
+BANK OF JIANGSU CO LTD A,,,,,
+PPB GROUP BERHAD,,,,,
+AXIATA GROUP BERHAD,,,,,
+BUMRUNGRAD HOSPITAL PCL NVDR,,,,,
+POSTE ITALIANE SPA,,,,,
+HARBIN PHARMACEUTICAL GRP A,,,,,
+TIAN DI SCIENCE & TECHNOLO A,,,,,
+QUALYS INC,QLYS,,Equity,Common Stock,Common Stock
+ARABIAN INTERNET & COMMUNICA,,,,,
+JAPAN PETROLEUM EXPLORATION,,,,,
+GUNMA BANK LTD/THE,,,,,
+HUA HONG SEMICONDUCTOR LTD,,,,,
+HAPVIDA PARTICIPACOES E INVE,,,,,
+BEIJING KINGSOFT OFFICE SO A,,,,,
+GRUPO COMERCIAL CHEDRAUI SA,,,,,
+LASERTEC CORP,,,,,
+SHANGHAI HUAFON ALUMINIUM  A,,,,,
+JERONIMO MARTINS,,,,,
+KAWASAKI HEAVY INDUSTRIES,,,,,
+CHINA CSSC HOLDINGS LTD A,,,,,
+BOC AVIATION LTD,,,,,
+GRAB HOLDINGS LTD   CL A,GRAB,,Equity,Common Stock,Common Stock
+CHOW TAI FOOK JEWELLERY GROU,,,,,
+ARKEMA,,,,,
+PLDT INC,PHI,,Equity,ADR,Depositary Receipt
+WAN HAI LINES LTD,,,,,
+MABANEE CO KPSC,,,,,
+EURAZEO SE,,,,,
+KRUNG THAI BANK PUB CO FOREI,,,,,
+BARWA REAL ESTATE CO,,,,,
+CAMDEN PROPERTY TRUST,CPT,,Equity,REIT,REIT
+SUPCON TECHNOLOGY CO LTD A,,,,,
+THAI UNION GROUP PCL NVDR,,,,,
+TATA CHEMICALS LTD,,,,,
+NESTE OYJ,,,,,
+NESTLE (MALAYSIA) BERHAD,,,,,
+INTOUCH HOLDINGS PCL NVDR,,,,,
+AMERICANA RESTAURANTS INTERN,,,,,
+EMPRESAS CMPC SA,,,,,
+PROMOTORA Y OPERADORA DE INF,,,,,
+INDOFOOD CBP SUKSES MAKMUR T,,,,,
+SYSMEX CORP,,,,,
+WYNDHAM HOTELS & RESORTS INC,WH,,Equity,Common Stock,Common Stock
+MINOR INTERNATIONAL PCL NVDR,,,,,
+SINFONIA TECHNOLOGY CO LTD,,,,,
+PROSPERITY BANCSHARES INC,PB,,Equity,Common Stock,Common Stock
+ADES HOLDING CO,,,,,
+ALLEGRO MICROSYSTEMS INC,ALGM,,Equity,Common Stock,Common Stock
+MINOR INTERNATIONAL PCL FOR,,,,,
+SAIC MOTOR CORP LTD A,,,,,
+BAOSHAN IRON & STEEL CO A,,,,,
+TURK SISE VE CAM FABRIKALARI,,,,,
+BEIJING ENTERPRISES WATER GR,,,,,
+ADEKA CORP,,,,,
+GENTING MALAYSIA BHD,,,,,
+BOE TECHNOLOGY GROUP CO LT A,,,,,
+CENTRAIS ELETRICAS BRAS PR B,,,,,
+HANGZHOU HIKVISION DIGITAL A,,,,,
+INTOUCH HOLDINGS PCL F,,,,,
+AIR ASTANA JSC   GDR,,,,,
+SAUDI IND INVESTMENT GROUP,,,,,
+BARRATT REDROW PLC,,,,,
+KYUSHU FINANCIAL GROUP INC,,,,,
+ORG TECHNOLOGY CO LTD A,,,,,
+FULL TRUCK ALLIANCE  SPN ADR,YMM,,Equity,ADR,Depositary Receipt
+RINGKJOEBING LANDBOBANK A/S,,,,,
+MASTERBRAND INC,MBC,,Equity,Common Stock,Common Stock
+THERMAX LTD FOREIGN,,,,,
+OMNIVISION INTEGRATED CIRCUI,,,,,
+BANCOLOMBIA S.A. SPONS ADR,,,,,
+BKW AG,,,,,
+MIZRAHI TEFAHOT BANK LTD,,,,,
+MACY S INC,,,,,
+COSAN SA,CSAN,,Equity,ADR,Depositary Receipt
+BEKAERT NV,,,,,
+SHANDONG WEIGAO GP MEDICAL H,,,,,
+GENWORTH FINANCIAL INC,GNW,,Equity,Common Stock,Common Stock
+HENGYI PETROCHEMICAL CO  A,,,,,
+CAIXA SEGURIDADE PARTICIPACO,,,,,
+SHANGHAI ZI JIANG ENTERPRI A,,,,,
+YASKAWA ELECTRIC CORP,,,,,
+KEMPER CORP,KMPR,,Equity,Common Stock,Common Stock
+CAPRI HOLDINGS LTD,CPRI,,Equity,Common Stock,Common Stock
+NIPPON SHINYAKU CO LTD,,,,,
+GMS INC,,,,,
+CHINA VANKE CO LTD H,,,,,
+ZTE CORP A,,,,,
+STERLING INFRASTRUCTURE INC,STRL,,Equity,Common Stock,Common Stock
+HUADONG MEDICINE CO LTD A,,,,,
+TREND MICRO INC,,,,,
+CHORD ENERGY CORP,CHRD,,Equity,Common Stock,Common Stock
+WUXI APPTEC CO LTD A,,,,,
+SIAM CEMENT PUB CO FOR REG,,,,,
+MONETA MONEY BANK AS,,,,,
+MR DIY GROUP M BHD,,,,,
+USS CO LTD,,,,,
+SAUDI ARAMCO BASE OIL CO,,,,,
+GENSCRIPT BIOTECH CORP,,,,,
+HEMNET GROUP AB,,,,,
+ALIOR BANK SA,,,,,
+SAIPEM SPA,,,,,
+DALLAH HEALTHCARE CO,,,,,
+BELLRING BRANDS INC,BRBR,,Equity,Common Stock,Common Stock
+SUZHOU TFC OPTICAL COMMUNI A,,,,,
+CHINA LITERATURE LTD,,,,,
+SAIZERIYA CO LTD,,,,,
+GUOTAI HAITONG SECURITIES CO,,,,,
+DELHIVERY LTD,,,,,
+POTLATCHDELTIC CORP,PCH,,Equity,REIT,REIT
+ZHONGSHENG GROUP HOLDINGS,,,,,
+ENERGISA SA UNITS,,,,,
+TOPPAN HOLDINGS INC,,,,,
+SUNWODA ELECTRONIC CO LTD A,,,,,
+CENTRAL RETAIL CORP FOREIGN,,,,,
+DAI NIPPON PRINTING CO LTD,,,,,
+FOSUN INTERNATIONAL LTD,,,,,
+JIANGSU EXPRESS CO LTD H,,,,,
+HITHINK ROYALFLUSH INFORMA A,,,,,
+AL RAJHI CO FOR CO OPERATIVE,,,,,
+GITLAB INC CL A,GTLB,,Equity,Common Stock,Common Stock
+ANHUI GUJING DISTILLERY CO B,,,,,
+CHINA YANGTZE POWE REG S,,,,,
+DAQIN RAILWAY CO LTD  A,,,,,
+CHINA MINSHENG BANKING A,,,,,
+SANY HEAVY INDUSTRY CO LTD A,,,,,
+CENTRAL PATTANA PUB CO FOREI,,,,,
+SIGNIFY NV,,,,,
+EISAI CO LTD,,,,,
+KNORR BREMSE AG,,,,,
+MANAPPURAM FINANCE LTD,,,,,
+CHINA MERCHANTS SECURITIES A,,,,,
+ALROSA PJSC,,,,,
+STORA ENSO OYJ R SHS,,,,,
+SCENTRE GROUP,,,,,
+BUDIMEX,,,,,
+MMG LTD,,,,,
+BESTECHNIC SHANGHAI CO LTD A,,,,,
+ENERSYS,ENS,,Equity,Common Stock,Common Stock
+CHAROEN POKPHAND FOODS NVDR,,,,,
+SAUDI KAYAN PETROCHEMICAL CO,,,,,
+HAPPINET CORP,,,,,
+DXC TECHNOLOGY CO,DXC,,Equity,Common Stock,Common Stock
+NEWELL BRANDS INC,NWL,,Equity,Common Stock,Common Stock
+ADMA BIOLOGICS INC,ADMA,,Equity,Common Stock,Common Stock
+BELLSYSTEM24 HOLDINGS INC,,,,,
+KONECRANES OYJ,,,,,
+CHINA RESOURCES PHARMACEUTIC,,,,,
+ALPHA METALLURGICAL RESOURCE,AMR,,Equity,Common Stock,Common Stock
+ZHONGJI INNOLIGHT CO LTD A,,,,,
+TRUE CORP PCL/NEW FOREIGN,,,,,
+SIME DARBY BERHAD,,,,,
+PETRONAS DAGANGAN BHD,,,,,
+BARITO PACIFIC TBK PT,,,,,
+IVANHOE MINES LTD CL A,,,,,
+ROUND ONE CORP,,,,,
+KLAVIYO INC A,KVYO,,Equity,Common Stock,Common Stock
+WIENERBERGER AG,,,,,
+HUNTSMAN CORP,HUN,,Equity,Common Stock,Common Stock
+SHANDONG GOLD MINING CO LT H,,,,,
+PRIMO BRANDS CORP,PRMB,,Equity,Common Stock,Common Stock
+SHANGHAI FUDAN MICROELE DO A,,,,,
+LAMB WESTON HOLDINGS INC,LW,,Equity,Common Stock,Common Stock
+PGE SA,,,,,
+SHIZUOKA FINANCIAL GROUP INC,,,,,
+NINGXIA BAOFENG ENERGY GRO A,,,,,
+SUMITOMO REALTY & DEVELOPMEN,,,,,
+WERNER ENTERPRISES INC,WERN,,Equity,Common Stock,Common Stock
+CENTURY COMMUNITIES INC,CCS,,Equity,Common Stock,Common Stock
+MORINAGA MILK INDUSTRY CO,,,,,
+PEGASUS HAVA TASIMACILIGI AS,,,,,
+CHENG DE LOLO CO LTD A,,,,,
+SHENZHEN SUNLORD ELECTRONI A,,,,,
+4IMPRINT GROUP PLC,,,,,
+C&D INTERNATIONAL INVESTMENT,,,,,
+KYOTO FINANCIAL GROUP INC,,,,,
+IMCD NV,,,,,
+ORASURE TECHNOLOGIES INC,OSUR,,Equity,Common Stock,Common Stock
+H.U. GROUP HOLDINGS INC,,,,,
+FUJI MEDIA HOLDINGS INC,,,,,
+ZOOMINFO TECHNOLOGIES INC,GTM,,Equity,Common Stock,Common Stock
+BOYD GAMING CORP,BYD,,Equity,Common Stock,Common Stock
+RIO TINTO PLC SPON ADR,RIO,,Equity,ADR,Depositary Receipt
+ANTOFAGASTA PLC,,,,,
+HANGZHOU OXYGEN PLANT GROU A,,,,,
+BANK OF BEIJING CO LTD  A,,,,,
+BANK OF SHANGHAI CO LTD A,,,,,
+TRAVELSKY TECHNOLOGY LTD H,,,,,
+JIANGSU YUYUE MEDICAL EQU A,,,,,
+SALIK CO PJSC,,,,,
+RUSH STREET INTERACTIVE INC,RSI,,Equity,Common Stock,Common Stock
+EBARA CORP,,,,,
+NATURGY ENERGY GROUP SA,,,,,
+DOUBLEVERIFY HOLDINGS INC,DV,,Equity,Common Stock,Common Stock
+ANHUI HONGLU STEEL CONSTRU A,,,,,
+UNILEVER INDONESIA TBK PT,,,,,
+CHINA RAILWAY GROUP LTD A,,,,,
+CENTRE TESTING INTL GROUP A,,,,,
+MOBILE TELESYSTEMS PUBLIC JO,,,,,
+INTERNATIONAL MONEY EXPRESS,IMXI,,Equity,Common Stock,Common Stock
+SASA POLYESTER SANAYI,,,,,
+CHINA TOURISM GROUP DUTY F A,,,,,
+SHIMIZU CORP,,,,,
+FORTNOX AB,,,,,
+COCHLEAR LTD,,,,,
+CMOC GROUP LTD A,,,,,
+ZHANGZHOU PIENTZEHUANG PHA A,,,,,
+EVONIK INDUSTRIES AG,,,,,
+CHINA EVERBRIGHT BANK CO L H,,,,,
+OPPEIN HOME GROUP INC A,,,,,
+ENCOMPASS HEALTH CORP,EHC,,Equity,Common Stock,Common Stock
+IMI PLC,,,,,
+HUAXIA BANK CO LTD A,,,,,
+JET2 PLC,,,,,
+KYUSHU ELECTRIC POWER CO INC,,,,,
+ATOSS SOFTWARE SE,,,,,
+AMERICAN WOODMARK CORP,AMWD,,Equity,Common Stock,Common Stock
+NEW YORK TIMES CO A,NYT,,Equity,Common Stock,Common Stock
+FOX CORP CLASS B,FOX,,Equity,Common Stock,Common Stock
+HENGLI PETROCHEMICAL CO L A,,,,,
+CLEARWAY ENERGY INC A,CWEN/A,,Equity,Common Stock,Common Stock
+CHINA GALAXY SECURITIES CO A,,,,,
+SDIC POWER HOLDINGS CO LTD A,,,,,
+CHINA THREE GORGES RENEWAB A,,,,,
+JIANGSU YANGHE DISTILLERY A,,,,,
+FORESTAR GROUP INC,FOR,,Equity,Common Stock,Common Stock
+AP MOLLER MAERSK A/S A,,,,,
+MINISO GROUP HOLDING LTD ADR,MNSO,,Equity,ADR,Depositary Receipt
+LONGI GREEN ENERGY TECHNOL A,,,,,
+SM ENERGY CO,SM,,Equity,Common Stock,Common Stock
+CHONGQING CHANGAN AUTOMOB A,,,,,
+TRELLEBORG AB B SHS,,,,,
+AVICHINA INDUSTRY & TECH H,,,,,
+TORO CO,TTC,,Equity,Common Stock,Common Stock
+FUJIKURA LTD,,,,,
+TCS GROUP HOLDING GDR REG S,,,,,
+NORTH PACIFIC BANK LTD,,,,,
+KID ASA,,,,,
+HERA SPA,,,,,
+AIER EYE HOSPITAL GROUP CO A,,,,,
+EMAAR DEVELOPMENT PJSC,,,,,
+NPC INC,,,,,
+PHINIA INC,PHIN,,Equity,Common Stock,Common Stock
+HISENSE HOME APPLIANCES GR H,,,,,
+SHENWAN HONGYUAN GROUP CO A,,,,,
+TCL TECHNOLOGY GROUP CORP A,,,,,
+MINISO GROUP HOLDING LTD,MNSO,,Equity,ADR,Depositary Receipt
+HOEGH AUTOLINERS ASA,,,,,
+AECC AVIATION POWER CO A,,,,,
+TOKAI RIKA CO LTD,,,,,
+IFLYTEK CO LTD   A,,,,,
+CPFL ENERGIA SA,,,,,
+POLY DEVELOPMENTS AND HOLD A,,,,,
+NCC LTD,,,,,
+MIZUNO CORP,,,,,
+AJ BELL PLC,,,,,
+SHENZHEN TRANSSION HOLDING A,,,,,
+JTEKT CORP,,,,,
+KRUNG THAI BANK   NVDR,,,,,
+HYPERA SA,,,,,
+TOEI ANIMATION CO LTD,,,,,
+UACJ CORP,,,,,
+WENS FOODSTUFF GROUP CO L A,,,,,
+BANK OF NANJING CO LTD  A,,,,,
+AIR LEASE CORP,AL,,Equity,Common Stock,Common Stock
+SHANGHAI PHARMACEUTICALS H,,,,,
+GOERTEK INC  A,,,,,
+GENEDX HOLDINGS CORP,WGSWW,,Equity,Equity WRT,Warrant
+UNIVERSAL ROBINA CORP,,,,,
+SSAB AB A SHARES,,,,,
+UL SOLUTIONS INC   CLASS A,ULS,,Equity,Common Stock,Common Stock
+YUNNAN BAIYAO GROUP CO LTD A,,,,,
+ESSENT GROUP LTD,ESNT,,Equity,Common Stock,Common Stock
+POWER & WATER UTILITY CO FOR,,,,,
+HAITONG SECURITIES CO LTD A,,,,,
+COSCO SHIPPING ENERGY TRAN H,,,,,
+GLORY LTD,CHR,,Equity,Common Stock,Common Stock
+X 5 RETAIL GROUP NV REGS GDR,,,,,
+AIMA TECHNOLOGY GROUP CO L A,,,,,
+NINGBO DEYE TECHNOLOGY CO  A,,,,,
+XPENG INC   ADR,XPEV,,Equity,ADR,Depositary Receipt
+OKUMA CORP,,,,,
+ADVANCED MICRO FABRICATION A,,,,,
+KUANG CHI TECHNOLOGIES CO A,,,,,
+SHANGHAI BAOSIGHT SOFTWARE B,,,,,
+H&R BLOCK INC,HRB,,Equity,Common Stock,Common Stock
+CNOOC LTD A,,,,,
+EMPYREAN TECHNOLOGY CO LTD A,,,,,
+ADVANCED PETROCHEMICALS CO,,,,,
+CP AXTRA PCL FOREIGN,,,,,
+CSC FINANCIAL CO LTD A,,,,,
+SPDR S&P BIOTECH ETF,XBI,,Equity,ETP,Mutual Fund
+TG THERAPEUTICS INC,TGTX,,Equity,Common Stock,Common Stock
+CIA SIDERURGICA NACIONAL SA,SID,,Equity,ADR,Depositary Receipt
+FUJIAN EXPRESSWAY DEVELOPM A,,,,,
+NEW CHINA LIFE INSURANCE C A,,,,,
+THAI BEVERAGE PCL,,,,,
+XCMG CONSTRUCTION MACHIN A,,,,,
+CONCENTRIX CORP,CNXC,,Equity,Common Stock,Common Stock
+TENNANT CO,TNC,,Equity,Common Stock,Common Stock
+MEIJI HOLDINGS CO LTD,,,,,
+WEICHAI POWER CO LTD A,,,,,
+NIPPON KAYAKU CO LTD,,,,,
+BIOMARIN PHARMACEUTICAL INC,BMRN,,Equity,Common Stock,Common Stock
+TONGWEI CO LTD A,,,,,
+NISSHIN OILLIO GROUP LTD/THE,,,,,
+MERDEKA COPPER GOLD TBK PT,,,,,
+CIMPRESS PLC,CMPR,,Equity,Common Stock,Common Stock
+KONAMI GROUP CORP,,,,,
+INDEPENDENT BANK CORP/MA,INDB,,Equity,Common Stock,Common Stock
+HUADIAN POWER INTL CORP A,,,,,
+POWER CONSTRUCTION CORP OF A,,,,,
+NINGBO TUOPU GROUP CO LTD A,,,,,
+HOCHTIEF AG,,,,,
+RIKEN KEIKI CO LTD,,,,,
+GF SECURITIES CO LTD A,,,,,
+SHANGHAI UNITED IMAGING HE A,,,,,
+BUZZI SPA,,,,,
+EVE ENERGY CO LTD A,,,,,
+ZHEJIANG CHINA COMMODITIES A,,,,,
+TEEKAY TANKERS LTD CLASS A,TNK,,Equity,Common Stock,Common Stock
+ANHUI CONCH CEMENT CO LTD A,,,,,
+TOMY COMPANY LTD,,,,,
+PARAMOUNT GLOBAL CLASS B,,,,,
+COCA COLA BOTTLERS JAPAN HOL,,,,,
+ROBERT HALF INC,RHI,,Equity,Common Stock,Common Stock
+INDAH KIAT PULP & PAPER TBK,,,,,
+PERELLA WEINBERG PARTNERS,PWP,,Equity,Common Stock,Common Stock
+WORTHINGTON STEEL INC,WS,,Equity,Common Stock,Common Stock
+VISHAY INTERTECHNOLOGY INC,VSH,,Equity,Common Stock,Common Stock
+TOHOKU ELECTRIC POWER CO INC,,,,,
+GOODYEAR TIRE & RUBBER CO,GT,,Equity,Common Stock,Common Stock
+PAR PACIFIC HOLDINGS INC,PARR,,Equity,Common Stock,Common Stock
+DRAX GROUP PLC,,,,,
+CHINA MERCHANTS EXPRESSWAY A,,,,,
+BETSSON AB B,,,,,
+RONGSHENG PETROCHEMICAL CO A,,,,,
+KRUNGTHAI CARD PCL NVDR,,,,,
+CHINA JUSHI CO LTD  A,,,,,
+SHOALS TECHNOLOGIES GROUP  A,SHLS,,Equity,Common Stock,Common Stock
+SICHUAN CHUANTOU ENERGY CO A,,,,,
+AVEPOINT INC,AVPT,,Equity,Common Stock,Common Stock
+ANHUI GUANGXIN AGROCHEMICA A,,,,,
+GAMMA COMMUNICATIONS PLC,,,,,
+CHACHA FOOD CO LTD A,,,,,
+CHESAPEAKE UTILITIES CORP,CPK,,Equity,Common Stock,Common Stock
+H.B. FULLER CO.,FUL,,Equity,Common Stock,Common Stock
+AVARY HOLDING SHENZHEN CO  A,,,,,
+CHINA INTERNATIONAL CAPTAL A,,,,,
+CHINA MERCHANTS SHEKOU IND A,,,,,
+HOME PRODUCT CENTER PCL NVDR,,,,,
+COLUMBIA BANKING SYSTEM INC,COLB,,Equity,Common Stock,Common Stock
+GEOVIS TECHNOLOGY CO LTD A,,,,,
+HENAN SHUANGHUI INVESTMENT A,,,,,
+FUGRO NV,,,,,
+SICHUAN SWELLFUN CO LTD A,,,,,
+WEBSTER FINANCIAL CORP,WBS,,Equity,Common Stock,Common Stock
+BANK OF HANGZHOU CO LTD A,,,,,
+GAZPROM PJSC,,,,,
+KOHLS CORP,KSS,,Equity,Common Stock,Common Stock
+PIPER SANDLER COS,PIPR,,Equity,Common Stock,Common Stock
+SHANGHAI ELECTRIC GRP CO L A,,,,,
+QINGHAI SALT LAKE INDUSTRY A,,,,,
+ADNOC GAS PLC,,,,,
+BRUNSWICK CORP,BC,,Equity,Common Stock,Common Stock
+STRIDE INC,LRN,,Equity,Common Stock,Common Stock
+LIVZON PHARMACEUTICAL GROU A,,,,,
+INTER & CO INC   CL A,INTR,,Equity,Common Stock,Common Stock
+NICE LTD,NICE,,Equity,ADR,Depositary Receipt
+JAPAN LIFELINE CO LTD,,,,,
+AISIN CORP,,,,,
+COFORGE LIMITED,,,,,
+THE UNITED LABORATORIES INTE,,,,,
+ESSENTIAL UTILITIES INC,WTRG,,Equity,Common Stock,Common Stock
+INDUSTRIVARDEN AB C SHS,,,,,
+GE VERNOVA T&D INDIA LTD,,,,,
+PERUSAHAAN GAS NEGARA TBK PT,,,,,
+CHINA NORTHERN RARE EARTH  A,,,,,
+RIGHTMOVE PLC,,,,,
+YUNNAN ALUMINIUM CO LTD A,,,,,
+KINDOM DEVELOPMENT CO LTD,,,,,
+SMITH & NEPHEW PLC  SPON ADR,SNN,,Equity,ADR,Depositary Receipt
+SAILUN GROUP CO LTD A,,,,,
+ALAMO GROUP INC,ALG,,Equity,Common Stock,Common Stock
+ONE 97 COMMUNICATIONS LTD,,,,,
+PTT GLOBAL CHEMICAL PCL NVDR,,,,,
+BEIJING WANTAI BIOLOGICAL A,,,,,
+COROMANDEL INTERNATIONAL LTD,,,,,
+CHINA EDUCATION GROUP HOLDIN,,,,,
+PLAYTECH PLC,,,,,
+NEXANS SA,,,,,
+DUBAI ELECTRICITY & WATER AU,,,,,
+XEROX HOLDINGS CORP,XRX,,Equity,Common Stock,Common Stock
+SEMTECH CORP,SMTC,,Equity,Common Stock,Common Stock
+KONICA MINOLTA INC,,,,,
+GUANGDONG HAID GROUP CO A,,,,,
+ELITE MATERIAL CO LTD,,,,,
+YUTONG BUS CO LTD A,,,,,
+BANGKOK EXPRESSWAY AND M FOR,,,,,
+AGILITY,THY,,Equity,ETP,Mutual Fund
+ORIENT SECURITIES CO LTD A,,,,,
+POOL CORP,POOL,,Equity,Common Stock,Common Stock
+CENTRAL PACIFIC FINANCIAL CO,CPF,,Equity,Common Stock,Common Stock
+FORTIS HEALTHCARE LTD,,,,,
+JIANGSU HENGLI HYDRAULIC C A,,,,,
+NEUROCRINE BIOSCIENCES INC,NBIX,,Equity,Common Stock,Common Stock
+FTAI AVIATION LTD,FTAI,,Equity,Common Stock,Common Stock
+CNOOC ENERGY TECHNOLOGY &  A,,,,,
+JACK HENRY & ASSOCIATES INC,JKHY,,Equity,Common Stock,Common Stock
+AMERICOLD REALTY TRUST INC,COLD,,Equity,REIT,REIT
+GD POWER DEVELOPMENT CO  A,,,,,
+INDORAMA VENTURES PCL NVDR,,,,,
+SHANDONG GOLD MINING CO LT A,,,,,
+MATSUKIYOCOCOKARA & CO,,,,,
+NGK INSULATORS LTD,,,,,
+SENSIENT TECHNOLOGIES CORP,SXT,,Equity,Common Stock,Common Stock
+JG SUMMIT HOLDINGS INC,,,,,
+RYMAN HOSPITALITY PROPERTIES,RHP,,Equity,REIT,REIT
+BAIDU INC  SPON ADR,BIDU,,Equity,ADR,Depositary Receipt
+KINGBOARD HOLDINGS LTD,,,,,
+ANHUI JIANGHUAI AUTO GROUP A,,,,,
+SEACOAST BANKING CORP/FL,SBCF,,Equity,Common Stock,Common Stock
+WESCO INTERNATIONAL INC,WCC,,Equity,Common Stock,Common Stock
+SIMILARWEB LTD,SMWB,,Equity,Common Stock,Common Stock
+ROYAL UNIBREW,,,,,
+US FOODS HOLDING CORP,USFD,,Equity,Common Stock,Common Stock
+AZELIS GROUP NV,,,,,
+INTERPARFUMS INC,IPAR,,Equity,Common Stock,Common Stock
+CHINA ENERGY ENGINEERING C A,,,,,
+CMST DEVELOPMENT CO LTD A,,,,,
+ROKU INC,ROKU,,Equity,Common Stock,Common Stock
+CGN PWR CO LTD,,,,,
+CUSHMAN & WAKEFIELD PLC,CWK,,Equity,Common Stock,Common Stock
+ZHEJIANG JIULI HI TECH A,,,,,
+FIRST AMERICAN FINANCIAL,FAF,,Equity,Common Stock,Common Stock
+WUS PRINTED CIRCUIT KUNSHA A,,,,,
+INNER MONGOLIA BAOTOU STE A,,,,,
+TRAVEL   LEISURE CO,TNL,,Equity,Common Stock,Common Stock
+NANYA TECHNOLOGY CORP,,,,,
+FOOD & LIFE COMPANIES LTD,,,,,
+KING SLIDE WORKS CO LTD,,,,,
+SINGAPORE AIRLINES LTD,,,,,
+CULLEN/FROST BANKERS INC,CFR,,Equity,Common Stock,Common Stock
+TBEA CO LTD A,,,,,
+UNO MINDA LTD,,,,,
+TMBTHANACHART BANK P FOREIGN,,,,,
+LOTES CO LTD,,,,,
+HENAN SHENHUO COAL & POWER A,,,,,
+FSN E COMMERCE VENTURES LTD,,,,,
+MAMA S CREATIONS INC,,,,,
+POWERFLEET INC,AIOT,,Equity,Common Stock,Common Stock
+YUNNAN YUNTIANHUA CO A,,,,,
+PATANJALI FOODS LTD,,,,,
+SOHGO SECURITY SERVICES CO,,,,,
+GREEN BRICK PARTNERS INC,GRBK,,Equity,Common Stock,Common Stock
+GUOSEN SECURITIES CO LTD A,,,,,
+SHENZHEN INOVANCE TECHNOLO A,,,,,
+SHANXI COKING COAL ENERGY A,,,,,
+DUNELM GROUP PLC,,,,,
+BANGCHAK CORP PCL FOREIGN,,,,,
+ENSIGN GROUP INC/THE,ENSG,,Equity,Common Stock,Common Stock
+CHINA SOUTHERN AIRLINES CO A,,,,,
+ALARM.COM HOLDINGS INC,ALRM,,Equity,Common Stock,Common Stock
+CAREDX INC,CDNA,,Equity,Common Stock,Common Stock
+CALIWAY BIOPHARMACEUTICALS C,,,,,
+QUALITAS CONTROLADORA SAB CV,,,,,
+ORIX JREIT INC,,,,,
+MEARS GROUP PLC,,,,,
+CHINA VANKE CO LTD  A,,,,,
+NINGBO RONBAY NEW ENERGY T A,,,,,
+ANHUI GUJING DISTILLERY CO A,,,,,
+CONVATEC GROUP PLC,,,,,
+PAPA JOHN S INTL INC,,,,,
+ZHEJIANG NHU CO LTD A,,,,,
+NEW HOPE LIUHE CO LTD A,,,,,
+TRUSCO NAKAYAMA CORP,,,,,
+360 SECURITY TECHNOLOGY IN A,,,,,
+KASUMIGASEKI CAPITAL CO LTD,,,,,
+TSUBURAYA FIELDS HOLDINGS IN,,,,,
+FOX FACTORY HOLDING CORP,FOXF,,Equity,Common Stock,Common Stock
+YANKUANG ENERGY GROUP CO A,,,,,
+RANGE INTELLIGENT COMPUTI A,,,,,
+NIPPON TELEVISION HOLDINGS,,,,,
+MARUHA NICHIRO CORP,,,,,
+SEGA SAMMY HOLDINGS INC,,,,,
+MORNINGSTAR INC,MORN,,Equity,Common Stock,Common Stock
+DIODES INC,DIOD,,Equity,Common Stock,Common Stock
+REXFORD INDUSTRIAL REALTY IN,REXR,,Equity,REIT,REIT
+QUAKER CHEMICAL CORPORATION,KWR,,Equity,Common Stock,Common Stock
+SEMBCORP INDUSTRIES LTD,,,,,
+VOPAK,,,,,
+CARGURUS INC,CARG,,Equity,Common Stock,Common Stock
+IEIT SYSTEMS CO LTD A,,,,,
+IPSOS,,,,,
+LAOBAIXING PHARMACY CHAIN A,,,,,
+FMC CORP,FMC,,Equity,Common Stock,Common Stock
+JINKO SOLAR CO LTD A,,,,,
+TAIHEI DENGYO KAISHA LTD,,,,,
+ANADOLU EFES BIRACILIK VE,,,,,
+KRONES AG,,,,,
+HUNTINGTON INGALLS INDUSTRIE,HII,,Equity,Common Stock,Common Stock
+LIMBACH HOLDINGS INC,LMB,,Equity,Common Stock,Common Stock
+EVERBRIGHT SECURITIE CO  A,,,,,
+TAG IMMOBILIEN AG,,,,,
+KING YUAN ELECTRONICS CO LTD,,,,,
+CHINA CITIC BANK CORP LTD A,,,,,
+PATTERSON UTI ENERGY INC,PTEN,,Equity,Common Stock,Common Stock
+HOME PRODUCT CENTER PCL FOR,,,,,
+SULZER AG REG,,,,,
+MEDIPAL HOLDINGS CORP,,,,,
+TOYODA GOSEI CO LTD,,,,,
+EXOR NV,,,,,
+WESTGOLD RESOURCES LTD,,,,,
+HUANENG POWER INTL INC A,,,,,
+NOMURA RESEARCH INSTITUTE LT,,,,,
+GLACIER BANCORP INC,GBCI,,Equity,Common Stock,Common Stock
+GREIF INC CL A,GEF,,Equity,Common Stock,Common Stock
+INFORICH INC,,,,,
+FURUKAWA ELECTRIC CO LTD,,,,,
+NETSTREIT CORP,NTST,,Equity,REIT,REIT
+ADVANCED DRAINAGE SYSTEMS IN,WMS,,Equity,Common Stock,Common Stock
+ZHEJIANG ZHENENG ELECTRIC A,,,,,
+GIGADEVICE SEMICONDUCTO CL A,,,,,
+AIR CHINA LTD A,,,,,
+RADNET INC,RDNT,,Equity,Common Stock,Common Stock
+PTT GLOBAL CHEMICAL PCL FOR,,,,,
+THAI OIL PCL FOREIGN,,,,,
+AAR CORP,AIR,,Equity,Common Stock,Common Stock
+T M G HOLDING,,,,,
+HOME BANCSHARES INC,HOMB,,Equity,Common Stock,Common Stock
+GALENICA AG,,,,,
+SWCC CORP,,,,,
+SKY PERFECT JSAT HOLDINGS,,,,,
+OPERADORA DE SITES MEX  A 1,,,,,
+LUKOIL PJSC,,,,,
+SATELLITE CHEMICAL CO LTD A,,,,,
+LOTTOMATICA GROUP SPA,,,,,
+FREENET AG,,,,,
+COHEN & STEERS INC,CNS,,Equity,Common Stock,Common Stock
+ZHEJIANG JUHUA CO A,,,,,
+LUNDIN MINING CORP,,,,,
+PANTAI INDAH KAPUK DUA TBK P,,,,,
+FOUNDER SECURITIES CO LTD A,,,,,
+SCANSOURCE INC,SCSC,,Equity,Common Stock,Common Stock
+VF CORP,VFC,,Equity,Common Stock,Common Stock
+ORION OYJ CLASS B,,,,,
+HAINAN AIRLINES HOLDING CO A,,,,,
+DAISHI HOKUETSU FINANCIAL GR,,,,,
+ASICS CORP,,,,,
+PARK24 CO LTD,,,,,
+AIR NEW ZEALAND LTD,,,,,
+ATRICURE INC,ATRC,,Equity,Common Stock,Common Stock
+SHANGHAI BAOSIGHT SOFTWARE A,,,,,
+RYERSON HOLDING CORP,RYI,,Equity,Common Stock,Common Stock
+WIPRO LTD ADR,WIT,,Equity,ADR,Depositary Receipt
+ASPEED TECHNOLOGY INC,,,,,
+SONOCO PRODUCTS CO,SON,,Equity,Common Stock,Common Stock
+ZABKA GROUP SA,,,,,
+HAMILTON LANE INC CLASS A,HLNE,,Equity,Common Stock,Common Stock
+BUMI RESOURCES MINERALS TBK,,,,,
+FUJITSU GENERAL LTD,,,,,
+CHINA PUBLISHING & MEDIA C A,,,,,
+UNISPLENDOUR CORP LTD A,,,,,
+PTT OIL & RETAIL BUS FOREIGN,,,,,
+GREAT WALL MOTOR CO LTD A,,,,,
+NORWEGIAN AIR SHUTTLE AS,,,,,
+ASMEDIA TECHNOLOGY INC,,,,,
+LEMAITRE VASCULAR INC,LMAT,,Equity,Common Stock,Common Stock
+MSC INDUSTRIAL DIRECT CO A,MSM,,Equity,Common Stock,Common Stock
+SENIOR PLC,,,,,
+MODINE MANUFACTURING CO,MOD,,Equity,Common Stock,Common Stock
+GOODRX HOLDINGS INC CLASS A,GDRX,,Equity,Common Stock,Common Stock
+ZHONGJIN GOLD CORP A,,,,,
+CHINA RESOURCES MICROELECT A,,,,,
+IDACORP INC,IDA,,Equity,Common Stock,Common Stock
+BANGKOK EXPRESSWAY NVDR,,,,,
+KINSALE CAPITAL GROUP INC,KNSL,,Equity,Common Stock,Common Stock
+JIANGSU EASTERN SHENGHONG  A,,,,,
+CP AXTRA PCL NVDR,,,,,
+HAFNIA LTD,HAFN,,Equity,Common Stock,Common Stock
+CHINA RESOURCES SANJIU MED A,,,,,
+NIPPON AVIONICS CO LTD,,,,,
+SICHUAN KELUN PHARMACEUTIC A,,,,,
+CHONGQING ZHIFEI BIOLOGICA A,,,,,
+ROBINHOOD MARKETS INC   A,HOOD,,Equity,Common Stock,Common Stock
+ENDEAVOUR MINING PLC,,,,,
+CECO ENVIRONMENTAL CORP,CECO,,Equity,Common Stock,Common Stock
+CHINA ZHESHANG BANK CO LTD A,,,,,
+TELIA CO AB,,,,,
+DENA CO LTD,,,,,
+HELLO GROUP INC  SPN ADR,MOMO,,Equity,ADR,Depositary Receipt
+ANEKA TAMBANG TBK,,,,,
+MIURA CO LTD,,,,,
+JP HOLDINGS INC,CTMB,,Equity,Common Stock,Common Stock
+HOKUHOKU FINANCIAL GROUP INC,,,,,
+KDX REALTY INVESTMENT CORP,,,,,
+IPSEN,,,,,
+SPROUTS FARMERS MARKET INC,SFM,,Equity,Common Stock,Common Stock
+KALTURA INC,KLTR,,Equity,Common Stock,Common Stock
+NATERA INC,NTRA,,Equity,Common Stock,Common Stock
+DAISEKI ECO. SOLUTION CO LTD,,,,,
+ULTRAGENYX PHARMACEUTICAL IN,RARE,,Equity,Common Stock,Common Stock
+SONY GROUP CORP   SP ADR,SONY,,Equity,ADR,Depositary Receipt
+MEIHUA HOLDINGS GROUP CO  A,,,,,
+EASTERN CO SAE,,,,,
+ACERINOX SA,,,,,
+ASTRA INDUSTRIAL GROUP,,,,,
+OSAKA TITANIUM TECHNOLOGIES,,,,,
+CRITEO SA SPON ADR,CRTO,,Equity,ADR,Depositary Receipt
+MAGNERA CORP,MAGN,,Equity,Common Stock,Common Stock
+RAKUTEN GROUP INC,,,,,
+WINTIME ENERGY GROUP CO L A,,,,,
+JCET GROUP CO LTD A,,,,,
+NS SOLUTIONS CORP,,,,,
+SAWAI GROUP HOLDINGS CO LTD,,,,,
+NEW HOPE CORP LTD,,,,,
+VALMONT INDUSTRIES,VMI,,Equity,Common Stock,Common Stock
+ENOVIS CORP,ENOV,,Equity,Common Stock,Common Stock
+METALLURGICAL CORP OF CHIN A,,,,,
+BLUESCOPE STEEL LTD,,,,,
+HEALTHCARE REALTY TRUST INC,HR,,Equity,REIT,REIT
+YAMAMI CO,,,,,
+GUANGZHOU KDT MACHINERY CO A,,,,,
+STANDEX INTERNATIONAL CORP,SXI,,Equity,Common Stock,Common Stock
+BANQUE CANTONALE VAUDOIS REG,,,,,
+JIANGZHONG PHARMACEUTICAL A,,,,,
+HENKEL AG & CO KGAA,,,,,
+J FRONT RETAILING CO LTD,,,,,
+LANDSTAR SYSTEM INC,LSTR,,Equity,Common Stock,Common Stock
+SCHNEIDER NATIONAL INC CL B,SNDR,,Equity,Common Stock,Common Stock
+CRA INTERNATIONAL INC,CRAI,,Equity,Common Stock,Common Stock
+CHAOZHOU THREE CIRCLE GROU A,,,,,
+HUAIBEI MINING HOLDINGS CO A,,,,,
+SAGE GROUP PLC/THE,,,,,
+NIHON M&A CENTER HOLDINGS IN,,,,,
+WINTRUST FINANCIAL CORP,WTFC,,Equity,Common Stock,Common Stock
+NPK INTERNATIONAL INC,NPKI,,Equity,Common Stock,Common Stock
+JB HI FI LTD,,,,,
+CHUGIN FINANCIAL GROUP INC,,,,,
+MARTINREA INTERNATIONAL INC,,,,,
+CHURCHILL DOWNS INC,CHDN,,Equity,Common Stock,Common Stock
+TETRA TECH INC,TTEK,,Equity,Common Stock,Common Stock
+THK CO LTD,,,,,
+WINGARC1ST INC,,,,,
+SEALED AIR CORP,SEE,,Equity,Common Stock,Common Stock
+NOVOLIPETSK STEEL PJSC,,,,,
+DELUXE CORP,DLX,,Equity,Common Stock,Common Stock
+SBI SUMISHIN NET BANK LTD,,,,,
+SANAN OPTOELECTRONICS CO L A,,,,,
+TOYO SEIKAN GROUP HOLDINGS L,,,,,
+RENAULT SA,,,,,
+RORZE CORP,,,,,
+SHANGHAI PHARMACEUTICALS A,,,,,
+KYUSHU LEASING SERVICE CO,,,,,
+TOYOTA BOSHOKU CORP,,,,,
+GANFENG LITHIUM GROUP CO L A,,,,,
+BABCOCK INTL GROUP PLC,,,,,
+MATADOR RESOURCES CO,MTDR,,Equity,Common Stock,Common Stock
+CALAVO GROWERS INC,CVGW,,Equity,Common Stock,Common Stock
+THOR INDUSTRIES INC,THO,,Equity,Common Stock,Common Stock
+SHENNAN CIRCUITS CO LTD A,,,,,
+BW LPG LTD,BWLP,,Equity,Common Stock,Common Stock
+UNIGROUP GUOXIN MICROELECT A,,,,,
+FRESENIUS MEDICAL CARE AG,FMS,,Equity,ADR,Depositary Receipt
+BELLWAY PLC,,,,,
+SIMPLO TECHNOLOGY CO LTD,,,,,
+UBICOM HOLDINGS INC,,,,,
+TECHNOLOGY ONE LTD,,,,,
+SKYWARD SPECIALTY INSURANCE,SKWD,,Equity,Common Stock,Common Stock
+SWISSQUOTE GROUP HOLDING REG,,,,,
+TSINGTAO BREWERY CO LTD A,,,,,
+SPRING AIRLINES CO LTD A,,,,,
+NORTHEAST BANK,NBN,,Equity,Common Stock,Common Stock
+LIGAND PHARMACEUTICALS,LGND,,Equity,Common Stock,Common Stock
+GONEO GROUP CO LTD A,,,,,
+UIPATH INC   CLASS A,PATH,,Equity,Common Stock,Common Stock
+HA SUSTAINABLE INFRASTRUCTUR,HASI,,Equity,Common Stock,Common Stock
+ARGAN INC,AGX,,Equity,Common Stock,Common Stock
+AGREE REALTY CORP,ADC,,Equity,REIT,REIT
+SHENZHEN NEW INDUSTRIES BI A,,,,,
+ISOFTSTONE INFORMATION TEC A,,,,,
+NAGANO KEIKI CO LTD,,,,,
+COMFORT SYSTEMS USA INC,FIX,,Equity,Common Stock,Common Stock
+KANEMATSU CORP,,,,,
+FUKUOKA FINANCIAL GROUP INC,,,,,
+TOP GLOVE CORP BHD,,,,,
+DORIAN LPG LTD,LPG,,Equity,Common Stock,Common Stock
+MABUCHI MOTOR CO LTD,,,,,
+REGIS RESOURCES LTD,,,,,
+CHEMOMETEC A/S,,,,,
+CEMENTOS ARGOS SA,,,,,
+SHANGHAI FOSUN PHARMACEUTI A,,,,,
+INDUSTRIAL SECURITIES CO A,,,,,
+ELIS SA,,,,,
+KION GROUP AG,,,,,
+LUMENTUM HOLDINGS INC,LITE,,Equity,Common Stock,Common Stock
+FISHER & PAYKEL HEALTHCARE C,,,,,
+GENIUS SPORTS LTD,GENI,,Equity,Common Stock,Common Stock
+SOLIDCORE RESOURCES PLC,,,,,
+BROOKFIELD INFRASTRUCTURE A,BIPC,,Equity,Common Stock,Common Stock
+PORTLAND GENERAL ELECTRIC CO,POR,,Equity,Common Stock,Common Stock
+TORAY INDUSTRIES INC,,,,,
+YIHAI KERRY ARAWANA HOLDIN A,,,,,
+CHINA NATIONAL CHEMICAL A,,,,,
+IMEIK TECHNOLOGY DEVELOPME A,,,,,
+CIA SANEAMENTO MINAS GERAIS,,,,,
+JIANGSU KING S LUCK BREWER A,,,,,
+SHANGHAI RAAS BLOOD PRODUC A,,,,,
+TRIPOD TECHNOLOGY CORP,,,,,
+NATURAL GAS SERVICES GROUP,NGS,,Equity,Common Stock,Common Stock
+CHINA EASTERN AIRLINES CO A,,,,,
+TAMRON CO LTD,,,,,
+CUBESMART,CUBE,,Equity,REIT,REIT
+RUSSEL METALS INC,,,,,
+PSP SWISS PROPERTY AG REG,,,,,
+HUANENG LANCANG RIVER HYDR A,,,,,
+YUE YUEN INDUSTRIAL HLDG,,,,,
+HUNDSUN TECHNOLOGIES INC A,,,,,
+LINCOLN EDUCATIONAL SERVICES,LINC,,Equity,Common Stock,Common Stock
+STEPAN CO,SCL,,Equity,Common Stock,Common Stock
+STAR BULK CARRIERS CORP,SBLK,,Equity,Common Stock,Common Stock
+CELLEBRITE DI LTD,CLBT,,Equity,Common Stock,Common Stock
+NATIONAL SILICON INDUSTRY  A,,,,,
+SDIC CAPITAL CO LTD A,,,,,
+EURONEXT NV,,,,,
+WESTERN MINING CO  A,,,,,
+BEIJING TONG REN TANG CO A,,,,,
+HUIZHOU DESAY SV AUTOMOTIV A,,,,,
+INVESTAR HOLDING CORP,ISTR,,Equity,Common Stock,Common Stock
+MEBUKI FINANCIAL GROUP INC,,,,,
+OZON HOLDINGS PLC   ADR,,,,,
+TOWER SEMICONDUCTOR LTD,TSEM,,Equity,Common Stock,Common Stock
+TOAST INC CLASS A,TOST,,Equity,Common Stock,Common Stock
+AMALGAMATED FINANCIAL CORP,AMAL,,Equity,Common Stock,Common Stock
+GAZTRANSPORT ET TECHNIGA SA,,,,,
+RELO GROUP INC,,,,,
+ACCESS CO LTD,,,,,
+BLEND LABS INC A,BLND,,Equity,Common Stock,Common Stock
+MEDPACE HOLDINGS INC,MEDP,,Equity,Common Stock,Common Stock
+H2O AMERICA,HTO,,Equity,Common Stock,Common Stock
+POWER INTEGRATIONS INC,POWI,,Equity,Common Stock,Common Stock
+OBIC CO LTD,,,,,
+SIEYUAN ELECTRIC CO LTD A,,,,,
+LITTELFUSE INC,LFUS,,Equity,Common Stock,Common Stock
+VTB BANK PJSC,,,,,
+TMBTHANACHART BANK PCL NVDR,,,,,
+INMOBILIARIA COLONIAL SOCIMI,,,,,
+CNPC CAPITAL CO LTD A,,,,,
+HANOVER INSURANCE GROUP INC/,THG,,Equity,Common Stock,Common Stock
+PREMIER FOODS PLC,,,,,
+SHENGYI TECHNOLOGY CO LTD  A,,,,,
+GLOBAL SECURITY EXPERTS INC,,,,,
+SUZHOU DONGSHAN PRECISION A,,,,,
+CHEMED CORP,CHE,,Equity,Common Stock,Common Stock
+NIPPON SIGNAL COMPANY LTD,,,,,
+SUMITOMO METAL MINING CO LTD,,,,,
+MAXSCEND MICROELECTRONICS  A,,,,,
+CAPCOM CO LTD,,,,,
+KULICKE & SOFFA INDUSTRIES,KLIC,,Equity,Common Stock,Common Stock
+HUAGONG TECH CO LTD A,,,,,
+LIAONING PORT CO LTD A,,,,,
+MAREX GROUP PLC,MRX,,Equity,Common Stock,Common Stock
+ZOOMLION HEAVY INDUSTRY S A,,,,,
+ZANGGE MINING CO LTD A,,,,,
+CHINA MERCHANTS ENERGY  A,,,,,
+STROEER SE & CO KGAA,,,,,
+MUELLER WATER PRODUCTS INC A,MWA,,Equity,Common Stock,Common Stock
+LABORATORIOS FARMACEUTICOS R,,,,,
+MEDIAALPHA INC CLASS A,MAX,,Equity,Common Stock,Common Stock
+TOKYO KEIKI INC,,,,,
+FUJI SEAL INTERNATIONAL INC,,,,,
+TELE2 AB B SHS,,,,,
+AUSTEVOLL SEAFOOD ASA,,,,,
+QUADIENT SA,,,,,
+SWEETGREEN INC   CLASS A,SG,,Equity,Common Stock,Common Stock
+NORDSON CORP,NDSN,,Equity,Common Stock,Common Stock
+ROCHE HOLDING AG BR,,,,,
+ZHEJIANG CHINT ELECTRICS A,,,,,
+TONGFU MICROELECTRONIC CO A,,,,,
+OPTORUN CO LTD,,,,,
+VENTIA SERVICES GROUP PTY LT,,,,,
+ZHEJIANG DAHUA TECHNOLOGY A,,,,,
+HIBIYA ENGINEERING LTD,,,,,
+GRAINCORP LTD A,,,,,
+BGC GROUP INC A,BGC,,Equity,Common Stock,Common Stock
+BEIJING NEW BUILDING MATER A,,,,,
+EVN AG,,,,,
+JOYY INC ADR,JOYY,,Equity,ADR,Depositary Receipt
+APERAM,,,,,
+ALKAMI TECHNOLOGY INC,ALKT,,Equity,Common Stock,Common Stock
+RYOBI LTD,,,,,
+CYBERTRUST JAPAN CO LTD,,,,,
+TKH GROUP NV DUTCH CERT,,,,,
+SANGETSU CORP,,,,,
+SHANDONG HUALU HENGSHENG A,,,,,
+ARDMORE SHIPPING CORP,ASC,,Equity,Common Stock,Common Stock
+TOPBUILD CORP,BLD,,Equity,Common Stock,Common Stock
+TELENOR ASA,,,,,
+FURUYA METAL CO LTD,,,,,
+ANKER INNOVATIONS TECHNOLO A,,,,,
+PRIMERICA INC,PRI,,Equity,Common Stock,Common Stock
+PENTA OCEAN CONSTRUCTION CO,,,,,
+VAALCO ENERGY INC,EGY,,Equity,Common Stock,Common Stock
+BREAD FINANCIAL HOLDINGS INC,BFH,,Equity,Common Stock,Common Stock
+YTO EXPRESS GROUP CO LTD A,,,,,
+HEXCEL CORP,HXL,,Equity,Common Stock,Common Stock
+YEALINK NETWORK TECHNOLOGY A,,,,,
+S POOL INC,,,,,
+SHANDONG NANSHAN ALUMINUM A,,,,,
+FIRST BANCORP PUERTO RICO,FBP,,Equity,Common Stock,Common Stock
+SEIKO ELECTRIC CO LTD,,,,,
+JIANGSU FINANCIAL LEASING A,,,,,
+NORTHERN DATA AG,,,,,
+AMNEAL PHARMACEUTICALS INC,AMRX,,Equity,Common Stock,Common Stock
+INTERNATIONAL WORKPLACE GROU,,,,,
+ZHESHANG SECURITIES CO LTD A,,,,,
+SERIA CO LTD,,,,,
+XINJIANG DAQO NEW ENERGY C A,,,,,
+H LUNDBECK A/S,,,,,
+SUN COUNTRY AIRLINES HOLDING,SNCY,,Equity,Common Stock,Common Stock
+GUANGZHOU AUTOMOBILE GROUP A,,,,,
+MASIMO CORP,MASI,,Equity,Common Stock,Common Stock
+SPIRE INC,SR,,Equity,Common Stock,Common Stock
+NCAB GROUP AB,,,,,
+ZHEJIANG HUAYOU COBALT CO  A,,,,,
+SILTRONIC AG,,,,,
+SENSATA TECHNOLOGIES HOLDING,ST,,Equity,Common Stock,Common Stock
+PIOTECH INC A,,,,,
+MANGO EXCELLENT MEDIA CO L A,,,,,
+SEZZLE INC,SEZL,,Equity,Common Stock,Common Stock
+TIANQI LITHIUM CORP A,,,,,
+QINETIQ GROUP PLC,,,,,
+RS GROUP PLC,,,,,
+ANRITSU CORP,,,,,
+FIT HON TENG LTD,,,,,
+YAMADA HOLDINGS CO LTD,,,,,
+SAN IN GODO BANK LTD/THE,,,,,
+PTT OIL & RETAIL BUSINE NVDR,,,,,
+UNIVERSAL DISPLAY CORP,OLED,,Equity,Common Stock,Common Stock
+CAPITAL CITY BANK GROUP INC,CCBG,,Equity,Common Stock,Common Stock
+INDEPENDENT BANK CORP   MICH,IBCP,,Equity,Common Stock,Common Stock
+GUANGHUI ENERGY CO LTD A,,,,,
+COMSYS HOLDINGS CORP,,,,,
+NORTHERN OIL AND GAS INC,NOG,,Equity,Common Stock,Common Stock
+OFG BANCORP,OFG,,Equity,Common Stock,Common Stock
+ELECTRIC POWER DEVELOPMENT C,,,,,
+ENTERPRISE FINANCIAL SERVICE,EFSC,,Equity,Common Stock,Common Stock
+HUGO BOSS AG   ORD,,,,,
+UNIFIRST CORP/MA,UNF,,Equity,Common Stock,Common Stock
+DAIICHIKOSHO CO LTD,,,,,
+EVERCORE INC   A,EVR,,Equity,Common Stock,Common Stock
+UNITED CO RUSAL INTERNATIONA,,,,,
+INNER MONGOLIA DIAN TOU EN A,,,,,
+HLA GROUP CORP L A,,,,,
+DAITO PHARMACEUTICAL CO LTD,,,,,
+BAIC BLUEPARK NEW ENERGY   A,,,,,
+VIMEO INC,VMEO,,Equity,Common Stock,Common Stock
+NIPPON BUILDING FUND INC,,,,,
+BURBERRY GROUP PLC,,,,,
+RATIONAL AG,,,,,
+COGNEX CORP,CGNX,,Equity,Common Stock,Common Stock
+CHONGQING RURAL COMMERCIAL A,,,,,
+SITIO ROYALTIES CORP A,,,,,
+HISCOX LTD,,,,,
+UNICHARM CORP,,,,,
+IBSTOCK PLC,,,,,
+U.S. PHYSICAL THERAPY INC,USPH,,Equity,Common Stock,Common Stock
+KOHOKU KOGYO CO LTD,,,,,
+INNER MONGOLIA JUNZHENG EN A,,,,,
+EIZO CORP,,,,,
